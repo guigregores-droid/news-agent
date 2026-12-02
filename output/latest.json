@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-02T18:13:08.259Z",
+  "geradoEm": "2026-12-02T22:29:39.413Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "A 1ª fase da regulação de criptoativos no Brasil acabou, mas a batalha regulatória não",
-      "url": "https://exame.com/future-of-money/a-1a-fase-da-regulacao-de-criptoativos-no-brasil-acabou-mas-a-batalha-regulatoria-nao/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-02T18:11:55.000Z",
-      "resumo": "A primeira fase da regulação de criptoativos no Brasil foi concluída, estabelecendo mais de 50 normas obrigatórias, novas exigências de cibersegurança, padrão contábil Cosif e exigindo que um terço dos pedidos tenham pendências resolvidas.",
-      "porQueImporta": "A regulação de criptoativos afeta empresas, investidores e a segurança cibernética no Brasil, impactando o mercado financeiro e a economia digital.",
+      "titulo": "Lula se reúne nesta quarta com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-02T20:40:14.000Z",
+      "resumo": "O presidente Lula se reúne com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal, visando responsabilidade fiscal como condição para crescimento sustentável.",
+      "porQueImporta": "Decisões sobre ajuste fiscal afetam a inflação, juros e crescimento econômico do Brasil.",
       "nota": 9
     },
     {
-      "titulo": "Tombo no PIB: desaceleração do setor de serviços foi principal surpresa negativa, diz secretaria",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/02/tombo-no-pib-desaceleracao-do-setor-de-servicos-foi-principal-surpresa-negativa-diz-secretaria.ghtml",
+      "titulo": "Senado aprova PEC do Fundo Constitucional do DF; texto reafirma papel federal de custear segurança pública da capital",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/02/senado-aprova-pec-do-fundo-constitucional-do-df.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-02T15:11:54.000Z",
-      "resumo": "O PIB do Brasil recuou 0,4% no terceiro trimestre de 2026, abaixo das projeções do governo, com a principal surpresa negativa sendo a desaceleração do setor de serviços.",
-      "porQueImporta": "A desaceleração do setor de serviços reduz o crescimento econômico, influenciando decisões de política monetária e o poder de compra dos consumidores.",
+      "publicadoEm": "2026-12-02T20:09:28.000Z",
+      "resumo": "O Senado aprovou em primeiro turno a PEC que muda regras do Fundo Constitucional do DF, reafirmando papel federal de custear segurança pública da capital.",
+      "porQueImporta": "A PEC do Fundo Constitucional do DF altera a forma de custeio da segurança pública na capital, impactando orçamento federal e estadual.",
       "nota": 8
     },
     {
-      "titulo": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "fonte": "CNBC Economy",
-      "publicadoEm": "2026-12-02T08:28:24.000Z",
-      "resumo": "A Austrália registrou crescimento de 1,9% no terceiro trimestre de 2023, a mais baixa em mais de um ano, o que complica a decisão do banco central de continuar a aperfeiçoar a política monetária para conter a inflação.",
-      "porQueImporta": "O crescimento mais baixo da Austrália pode sinalizar pressões globais sobre a inflação e a política monetária, afetando investidores e mercados internacionais.",
+      "titulo": "‘Não tem saída, o Brasil tem que negociar’, diz Rubens Barbosa sobre crise com os EUA",
+      "url": "https://exame.com/mundo/nao-tem-saida-o-brasil-tem-que-negociar-diz-rubens-barbosa-sobre-crise-com-os-eua/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-02T18:41:13.000Z",
+      "resumo": "Ex-embaixador Rubens Barbosa afirma que o Brasil deve negociar com os EUA, pois a relação bilateral vive pior momento em 200 anos e exige canal direto com a Casa Branca.",
+      "porQueImporta": "A crise com os EUA pode influenciar políticas externas, comércio e relações de investimento do Brasil.",
       "nota": 7
     }
   ]

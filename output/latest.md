@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 02/12/2026, 15:13 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 02/12/2026, 19:29 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. A 1ª fase da regulação de criptoativos no Brasil acabou, mas a batalha regulatória não
+## 1. Lula se reúne nesta quarta com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal
 
-A primeira fase da regulação de criptoativos no Brasil foi concluída, estabelecendo mais de 50 normas obrigatórias, novas exigências de cibersegurança, padrão contábil Cosif e exigindo que um terço dos pedidos tenham pendências resolvidas.
+O presidente Lula se reúne com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal, visando responsabilidade fiscal como condição para crescimento sustentável.
 
-**Por que importa:** A regulação de criptoativos afeta empresas, investidores e a segurança cibernética no Brasil, impactando o mercado financeiro e a economia digital.
+**Por que importa:** Decisões sobre ajuste fiscal afetam a inflação, juros e crescimento econômico do Brasil.
 
-Nota 9/10 · Exame · 02/12/2026, 15:11 · [Ler matéria](https://exame.com/future-of-money/a-1a-fase-da-regulacao-de-criptoativos-no-brasil-acabou-mas-a-batalha-regulatoria-nao/)
+Nota 9/10 · G1 Economia · 02/12/2026, 17:40 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml)
 
-## 2. Tombo no PIB: desaceleração do setor de serviços foi principal surpresa negativa, diz secretaria
+## 2. Senado aprova PEC do Fundo Constitucional do DF; texto reafirma papel federal de custear segurança pública da capital
 
-O PIB do Brasil recuou 0,4% no terceiro trimestre de 2026, abaixo das projeções do governo, com a principal surpresa negativa sendo a desaceleração do setor de serviços.
+O Senado aprovou em primeiro turno a PEC que muda regras do Fundo Constitucional do DF, reafirmando papel federal de custear segurança pública da capital.
 
-**Por que importa:** A desaceleração do setor de serviços reduz o crescimento econômico, influenciando decisões de política monetária e o poder de compra dos consumidores.
+**Por que importa:** A PEC do Fundo Constitucional do DF altera a forma de custeio da segurança pública na capital, impactando orçamento federal e estadual.
 
-Nota 8/10 · G1 Economia · 02/12/2026, 12:11 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/02/tombo-no-pib-desaceleracao-do-setor-de-servicos-foi-principal-surpresa-negativa-diz-secretaria.ghtml)
+Nota 8/10 · G1 Economia · 02/12/2026, 17:09 · [Ler matéria](https://g1.globo.com/df/distrito-federal/noticia/2026/12/02/senado-aprova-pec-do-fundo-constitucional-do-df.ghtml)
 
-## 3. Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates
+## 3. ‘Não tem saída, o Brasil tem que negociar’, diz Rubens Barbosa sobre crise com os EUA
 
-A Austrália registrou crescimento de 1,9% no terceiro trimestre de 2023, a mais baixa em mais de um ano, o que complica a decisão do banco central de continuar a aperfeiçoar a política monetária para conter a inflação.
+Ex-embaixador Rubens Barbosa afirma que o Brasil deve negociar com os EUA, pois a relação bilateral vive pior momento em 200 anos e exige canal direto com a Casa Branca.
 
-**Por que importa:** O crescimento mais baixo da Austrália pode sinalizar pressões globais sobre a inflação e a política monetária, afetando investidores e mercados internacionais.
+**Por que importa:** A crise com os EUA pode influenciar políticas externas, comércio e relações de investimento do Brasil.
 
-Nota 7/10 · CNBC Economy · 02/12/2026, 05:28 · [Ler matéria](https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html)
+Nota 7/10 · Exame · 02/12/2026, 15:41 · [Ler matéria](https://exame.com/mundo/nao-tem-saida-o-brasil-tem-que-negociar-diz-rubens-barbosa-sobre-crise-com-os-eua/)
