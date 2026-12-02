@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-02T18:09:39.509Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Petrobras vê reação do mercado como temporária após eleição: ‘Toda eleição gera um turbilhão’, diz Magda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/02/petrobras-magda-chambriard-fala-sobre-dividendos-eleicao.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-02T17:03:26.000Z",
+      "resumo": "A presidente da Petrobras, Magda Chambriard, afirmou que a reação negativa do mercado após a eleição é temporária, destacando que toda eleição gera turbulência nos investimentos.",
+      "porQueImporta": "A reação do mercado à eleição pode afetar a confiança dos investidores e a estabilidade da Petrobras, influenciando o setor de energia e a economia brasileira.",
+      "nota": 9
+    },
+    {
+      "titulo": "Congresso começa análise de MP do 'imposto do pecado'; governo precisa de aprovação até o fim do ano",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/02/congresso-comeca-analise-de-mp-do-imposto-do-pecado-governo-precisa-de-aprovacao-ate-o-fim-do-ano.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-02T17:45:30.000Z",
+      "resumo": "O Congresso iniciou a análise de um projeto de lei que cria o imposto do pecado, definindo alíquotas para produtos considerados nocivos e exigindo aprovação até o fim do ano.",
+      "porQueImporta": "O imposto do pecado pode gerar novas receitas para o governo e impactar setores como tabaco, álcool e jogos, alterando a carga tributária e a política econômica.",
+      "nota": 8
+    },
+    {
+      "titulo": "Private companies added 76,000 jobs in November, close to expectations",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-02T15:25:52.000Z",
+      "resumo": "Segundo o relatório ADP, empresas privadas adicionaram 76.000 empregos em novembro, próximo das expectativas, servindo como precursor para o levantamento de empregos do Bureau of Labor Statistics.",
+      "porQueImporta": "O crescimento de empregos privados reflete a saúde do mercado de trabalho e pode influenciar decisões de política monetária e fiscal no Brasil.",
+      "nota": 7
+    }
+  ]
+}

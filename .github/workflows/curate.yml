@@ -1,0 +1,48 @@
+name: curadoria
+
+on:
+  schedule:
+    # 03:07, 09:07, 15:07 e 21:07 UTC = 00:07, 06:07, 12:07 e 18:07 em Brasília.
+    # Minuto 7 (e não 0) porque o início da hora é o horário mais congestionado do GitHub.
+    - cron: "7 3,9,15,21 * * *"
+  workflow_dispatch: # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write # necessário para commitar a pasta output/
+
+concurrency:
+  group: curadoria
+  cancel-in-progress: false
+
+jobs:
+  curar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Rodar a curadoria
+        run: npx tsx src/curate.ts
+        env:
+          LLM_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          # Opcional: defina LLM_MODEL em Settings > Secrets and variables > Actions > Variables
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+
+      - name: Salvar resultado no repositório
+        run: |
+          git config user.name "news-agent[bot]"
+          git config user.email "news-agent@users.noreply.github.com"
+          git add output
+          if git diff --cached --quiet; then
+            echo "Nada novo para salvar."
+          else
+            git commit -m "curadoria $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
