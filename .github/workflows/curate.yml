@@ -4,7 +4,7 @@ on:
   schedule:
     # 03:07, 09:07, 15:07 e 21:07 UTC = 00:07, 06:07, 12:07 e 18:07 em Brasília.
     # Minuto 7 (e não 0) porque o início da hora é o horário mais congestionado do GitHub.
-    - cron: "7 3,9,15,21 * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch: # permite rodar manualmente pela aba Actions
 
 permissions:
