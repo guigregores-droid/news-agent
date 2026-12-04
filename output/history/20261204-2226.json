@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-04T22:26:11.123Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
+      "url": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-04T22:25:27.000Z",
+      "resumo": "A Nvidia adiou a entrega do relatório 10-Q do terceiro trimestre fiscal, apesar de já ter divulgado os resultados em 17 de novembro.",
+      "porQueImporta": "Atraso na divulgação de resultados da Nvidia pode afetar decisões de investidores e expectativas de mercado nos EUA.",
+      "nota": 9
+    },
+    {
+      "titulo": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-04T22:18:27.000Z",
+      "resumo": "A cúpula do Mercosul concluiu sem resolver divergências entre Lula e Milei sobre negociações fora do bloco, mantendo a incerteza nas relações comerciais.",
+      "porQueImporta": "Decisões do Mercosul influenciam comércio e políticas econômicas dos países membros, impactando investidores e empresas regionais.",
+      "nota": 8
+    },
+    {
+      "titulo": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-04T21:14:42.000Z",
+      "resumo": "As ações da Nvidia despencaram e os mercados dos EUA caíram devido a preocupações contínuas sobre inteligência artificial e questões regulatórias.",
+      "porQueImporta": "Queda nas ações da Nvidia e nos mercados dos EUA reflete preocupações sobre IA e pode sinalizar ajustes em setores de tecnologia.",
+      "nota": 8
+    }
+  ]
+}

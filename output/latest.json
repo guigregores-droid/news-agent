@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-04T21:00:33.161Z",
+  "geradoEm": "2026-12-04T22:26:11.123Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs",
-      "url": "https://www.infomoney.com.br/mercados/dolar-ajuste-fiscal-crivel-no-brasil-pode-fazer-moeda-cair-a-r-545-aponta-goldman-sachs/",
+      "titulo": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
+      "url": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-04T20:56:29.000Z",
-      "resumo": "Goldman Sachs estima que um ajuste fiscal credível no Brasil pode fazer o dólar cair a R$5,45, enquanto um ajuste insuficiente pode reintroduzir prêmio de risco.",
-      "porQueImporta": "Um ajuste fiscal credível pode fortalecer o real, reduzindo custos de financiamento e inflação.",
+      "publicadoEm": "2026-12-04T22:25:27.000Z",
+      "resumo": "A Nvidia adiou a entrega do relatório 10-Q do terceiro trimestre fiscal, apesar de já ter divulgado os resultados em 17 de novembro.",
+      "porQueImporta": "Atraso na divulgação de resultados da Nvidia pode afetar decisões de investidores e expectativas de mercado nos EUA.",
       "nota": 9
     },
     {
-      "titulo": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
+      "titulo": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-04T18:26:09.000Z",
-      "resumo": "A balança comercial brasileira registrou superávit de US$7,66 bilhões em novembro, 33% maior que o mesmo mês do ano anterior.",
-      "porQueImporta": "O superávit comercial reflete a competitividade das exportações brasileiras e influencia o câmbio e a balança de pagamentos.",
+      "publicadoEm": "2026-12-04T22:18:27.000Z",
+      "resumo": "A cúpula do Mercosul concluiu sem resolver divergências entre Lula e Milei sobre negociações fora do bloco, mantendo a incerteza nas relações comerciais.",
+      "porQueImporta": "Decisões do Mercosul influenciam comércio e políticas econômicas dos países membros, impactando investidores e empresas regionais.",
       "nota": 8
     },
     {
-      "titulo": "Dólar sobe 3,5% na semana e devolve quase todo o alívio do efeito Trabuco",
-      "url": "https://exame.com/invest/mercados/dolar-sobe-35-na-semana-e-devolve-quase-todo-o-alivio-do-efeito-trabuco/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-04T17:41:19.000Z",
-      "resumo": "O dólar subiu 3,5% na semana, recuperando quase todo o alívio do efeito Trabuco, impulsionado por veto de Lula e pressão do Fed sobre o real.",
-      "porQueImporta": "A valorização do dólar afeta importações, inflação e a competitividade das exportações brasileiras.",
+      "titulo": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-04T21:14:42.000Z",
+      "resumo": "As ações da Nvidia despencaram e os mercados dos EUA caíram devido a preocupações contínuas sobre inteligência artificial e questões regulatórias.",
+      "porQueImporta": "Queda nas ações da Nvidia e nos mercados dos EUA reflete preocupações sobre IA e pode sinalizar ajustes em setores de tecnologia.",
       "nota": 8
     }
   ]
