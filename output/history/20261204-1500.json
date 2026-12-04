@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-04T15:00:33.799Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-04T14:59:42.000Z",
+      "resumo": "Economistas esperavam 90.000 vagas, mas apenas 6.000 foram criadas em novembro, indicando possível desaceleração no mercado de trabalho dos EUA.",
+      "porQueImporta": "A queda inesperada de 6.000 vagas em novembro pode sinalizar desaceleração econômica e influenciar decisões de taxa de juros do Fed, afetando mercados e empréstimos.",
+      "nota": 9
+    },
+    {
+      "titulo": "Nasdaq e S&P 500 caem com Nvidia após notícia de atraso de relatório trimestral",
+      "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-04T14:54:23.000Z",
+      "resumo": "Nasdaq e S&P 500 caíram com a Nvidia após notícia de atraso de relatório trimestral, enquanto a fraqueza do relatório de empregos em novembro ajudou a amenizar preocupações sobre futuros aumentos de taxa de juros.",
+      "porQueImporta": "A queda do Nasdaq e S&P 500 após o atraso do relatório da Nvidia reflete a sensibilidade dos mercados a dados de emprego e expectativas de juros, impactando investidores e empresas de tecnologia.",
+      "nota": 8
+    },
+    {
+      "titulo": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-04T09:46:44.000Z",
+      "resumo": "A economia global deve adicionar 89 milhões de empregos líquidos até 2032, mas 64% dos trabalhadores podem precisar de treinamento para acompanhar as mudanças impulsionadas pela IA.",
+      "porQueImporta": "A projeção de 89 milhões de empregos líquidos até 2032 destaca a necessidade de adaptação de habilidades, influenciando políticas de educação e mercado de trabalho global.",
+      "nota": 7
+    }
+  ]
+}

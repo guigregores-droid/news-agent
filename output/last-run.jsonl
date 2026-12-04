@@ -1,3 +1,3 @@
-{"t":"2026-12-04T14:42:23.728Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-04T14:42:24.449Z","evento":"modelo","passo":1,"tokensEntrada":2610,"tokensSaida":311,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-04T14:42:24.453Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"Os dados de emprego norte‑americanos influenciam decisões de juros do Fed, afetando mercados globais e a economia brasileira.\",\"resumo\":\"Em novembro, o merc","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-04T15:00:32.803Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-04T15:00:33.796Z","evento":"modelo","passo":1,"tokensEntrada":2605,"tokensSaida":355,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-04T15:00:33.799Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A queda inesperada de 6.000 vagas em novembro pode sinalizar desaceleração econômica e influenciar decisões de taxa de juros do Fed, afetando mercados e emp","ok":true,"tamanhoResultado":19}
