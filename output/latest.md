@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 04/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 04/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Surprise 6,000 fall in US jobs in November ahead of Fed rate decision
+## 1. Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs
 
-Economistas esperavam 90.000 vagas, mas apenas 6.000 foram criadas em novembro, indicando possível desaceleração no mercado de trabalho dos EUA.
+Goldman Sachs estima que um ajuste fiscal credível no Brasil pode fazer o dólar cair a R$5,45, enquanto um ajuste insuficiente pode reintroduzir prêmio de risco.
 
-**Por que importa:** A queda inesperada de 6.000 vagas em novembro pode sinalizar desaceleração econômica e influenciar decisões de taxa de juros do Fed, afetando mercados e empréstimos.
+**Por que importa:** Um ajuste fiscal credível pode fortalecer o real, reduzindo custos de financiamento e inflação.
 
-Nota 9/10 · BBC Business · 04/12/2026, 11:59 · [Ler matéria](https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · InfoMoney · 04/12/2026, 17:56 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-ajuste-fiscal-crivel-no-brasil-pode-fazer-moeda-cair-a-r-545-aponta-goldman-sachs/)
 
-## 2. Nasdaq e S&P 500 caem com Nvidia após notícia de atraso de relatório trimestral
+## 2. Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%
 
-Nasdaq e S&P 500 caíram com a Nvidia após notícia de atraso de relatório trimestral, enquanto a fraqueza do relatório de empregos em novembro ajudou a amenizar preocupações sobre futuros aumentos de taxa de juros.
+A balança comercial brasileira registrou superávit de US$7,66 bilhões em novembro, 33% maior que o mesmo mês do ano anterior.
 
-**Por que importa:** A queda do Nasdaq e S&P 500 após o atraso do relatório da Nvidia reflete a sensibilidade dos mercados a dados de emprego e expectativas de juros, impactando investidores e empresas de tecnologia.
+**Por que importa:** O superávit comercial reflete a competitividade das exportações brasileiras e influencia o câmbio e a balança de pagamentos.
 
-Nota 8/10 · InfoMoney · 04/12/2026, 11:54 · [Ler matéria](https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/)
+Nota 8/10 · G1 Economia · 04/12/2026, 15:26 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml)
 
-## 3. Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms
+## 3. Dólar sobe 3,5% na semana e devolve quase todo o alívio do efeito Trabuco
 
-A economia global deve adicionar 89 milhões de empregos líquidos até 2032, mas 64% dos trabalhadores podem precisar de treinamento para acompanhar as mudanças impulsionadas pela IA.
+O dólar subiu 3,5% na semana, recuperando quase todo o alívio do efeito Trabuco, impulsionado por veto de Lula e pressão do Fed sobre o real.
 
-**Por que importa:** A projeção de 89 milhões de empregos líquidos até 2032 destaca a necessidade de adaptação de habilidades, influenciando políticas de educação e mercado de trabalho global.
+**Por que importa:** A valorização do dólar afeta importações, inflação e a competitividade das exportações brasileiras.
 
-Nota 7/10 · CNBC Economy · 04/12/2026, 06:46 · [Ler matéria](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html)
+Nota 8/10 · Exame · 04/12/2026, 14:41 · [Ler matéria](https://exame.com/invest/mercados/dolar-sobe-35-na-semana-e-devolve-quase-todo-o-alivio-do-efeito-trabuco/)

@@ -1,3 +1,3 @@
-{"t":"2026-12-04T15:00:32.803Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-04T15:00:33.796Z","evento":"modelo","passo":1,"tokensEntrada":2605,"tokensSaida":355,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-04T15:00:33.799Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A queda inesperada de 6.000 vagas em novembro pode sinalizar desaceleração econômica e influenciar decisões de taxa de juros do Fed, afetando mercados e emp","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-04T21:00:32.293Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-04T21:00:33.158Z","evento":"modelo","passo":1,"tokensEntrada":2616,"tokensSaida":282,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-04T21:00:33.161Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Um ajuste fiscal credível pode fortalecer o real, reduzindo custos de financiamento e inflação.\",\"resumo\":\"Goldman Sachs estima que um ajuste fiscal credíve","ok":true,"tamanhoResultado":19}
