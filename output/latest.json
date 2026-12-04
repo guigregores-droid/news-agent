@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-02T22:29:39.413Z",
+  "geradoEm": "2026-12-04T08:47:07.711Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Lula se reúne nesta quarta com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-02T20:40:14.000Z",
-      "resumo": "O presidente Lula se reúne com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal, visando responsabilidade fiscal como condição para crescimento sustentável.",
-      "porQueImporta": "Decisões sobre ajuste fiscal afetam a inflação, juros e crescimento econômico do Brasil.",
+      "titulo": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-04T06:03:37.000Z",
+      "resumo": "O Banco Central da Índia elevou a taxa de juros em 50 pontos base, mais forte do que o esperado, em resposta ao aumento da inflação, que atingiu 6,09% em outubro.",
+      "porQueImporta": "A decisão de aumento de juros pelo Banco Central da Índia afeta diretamente o custo de crédito e a inflação, impactando investidores e consumidores globais.",
       "nota": 9
     },
     {
-      "titulo": "Senado aprova PEC do Fundo Constitucional do DF; texto reafirma papel federal de custear segurança pública da capital",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/02/senado-aprova-pec-do-fundo-constitucional-do-df.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-02T20:09:28.000Z",
-      "resumo": "O Senado aprovou em primeiro turno a PEC que muda regras do Fundo Constitucional do DF, reafirmando papel federal de custear segurança pública da capital.",
-      "porQueImporta": "A PEC do Fundo Constitucional do DF altera a forma de custeio da segurança pública na capital, impactando orçamento federal e estadual.",
+      "titulo": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-04T08:36:43.000Z",
+      "resumo": "As ações caíram após o OpenAI não atingir metas de receita e preocupações com criptografia, levando o Bitcoin a atingir o nível mais baixo em dois anos.",
+      "porQueImporta": "A queda do Bitcoin em níveis históricos influencia mercados de criptomoedas e pode afetar investidores que dependem de ativos digitais.",
       "nota": 8
     },
     {
-      "titulo": "‘Não tem saída, o Brasil tem que negociar’, diz Rubens Barbosa sobre crise com os EUA",
-      "url": "https://exame.com/mundo/nao-tem-saida-o-brasil-tem-que-negociar-diz-rubens-barbosa-sobre-crise-com-os-eua/",
+      "titulo": "Payroll, PEC dos gastos e balança comercial: o que move o mercado",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-04-12-2026/",
       "fonte": "Exame",
-      "publicadoEm": "2026-12-02T18:41:13.000Z",
-      "resumo": "Ex-embaixador Rubens Barbosa afirma que o Brasil deve negociar com os EUA, pois a relação bilateral vive pior momento em 200 anos e exige canal direto com a Casa Branca.",
-      "porQueImporta": "A crise com os EUA pode influenciar políticas externas, comércio e relações de investimento do Brasil.",
-      "nota": 7
+      "publicadoEm": "2026-12-04T05:21:01.000Z",
+      "resumo": "O relatório de empregos dos EUA, a PEC dos gastos e a balança comercial são analisados para entender os movimentos do mercado, influenciando apostas do Fed e decisões de Lula.",
+      "porQueImporta": "Os dados de emprego nos EUA e a política fiscal brasileira moldam expectativas de crescimento econômico e decisões de investimento.",
+      "nota": 8
     }
   ]
 }

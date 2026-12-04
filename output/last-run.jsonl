@@ -1,3 +1,3 @@
-{"t":"2026-12-02T22:29:38.631Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-02T22:29:39.411Z","evento":"modelo","passo":1,"tokensEntrada":2646,"tokensSaida":336,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-02T22:29:39.413Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":11,\"nota\":9,\"porQueImporta\":\"Decisões sobre ajuste fiscal afetam a inflação, juros e crescimento econômico do Brasil.\",\"resumo\":\"O presidente Lula se reúne com Alcolumbre, Motta e líde","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-04T08:47:06.527Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-04T08:47:07.708Z","evento":"modelo","passo":1,"tokensEntrada":2675,"tokensSaida":351,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-04T08:47:07.711Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":15,\"nota\":9,\"porQueImporta\":\"A decisão de aumento de juros pelo Banco Central da Índia afeta diretamente o custo de crédito e a inflação, impactando investidores e consumidores globais","ok":true,"tamanhoResultado":19}
