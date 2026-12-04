@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 04/12/2026, 05:47 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 04/12/2026, 10:54 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise
+## 1. Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal
 
-O Banco Central da Índia elevou a taxa de juros em 50 pontos base, mais forte do que o esperado, em resposta ao aumento da inflação, que atingiu 6,09% em outubro.
+As taxas dos DIs avançaram após a notícia de que o presidente Lula teria recuado nas discussões sobre contenção do crescimento de gastos públicos, indicando preocupação com a política fiscal.
 
-**Por que importa:** A decisão de aumento de juros pelo Banco Central da Índia afeta diretamente o custo de crédito e a inflação, impactando investidores e consumidores globais.
+**Por que importa:** As taxas dos DIs afetam o custo de financiamento e a inflação no Brasil, impactando consumidores e empresas.
 
-Nota 9/10 · CNBC Economy · 04/12/2026, 03:03 · [Ler matéria](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)
+Nota 9/10 · InfoMoney · 04/12/2026, 10:48 · [Ler matéria](https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/)
 
-## 2. Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live
+## 2. Payroll: EUA registra saldo negativo de 6 mil empregos em novembro
 
-As ações caíram após o OpenAI não atingir metas de receita e preocupações com criptografia, levando o Bitcoin a atingir o nível mais baixo em dois anos.
+O relatório de empregos dos EUA registrou saldo negativo de 6 mil empregos em novembro, após alta de 165 mil em outubro, indicando declínio no mercado de trabalho.
 
-**Por que importa:** A queda do Bitcoin em níveis históricos influencia mercados de criptomoedas e pode afetar investidores que dependem de ativos digitais.
+**Por que importa:** O saldo negativo de empregos nos EUA sinaliza desaceleração do mercado de trabalho, influenciando expectativas de inflação e política monetária global.
 
-Nota 8/10 · The Guardian Business · 04/12/2026, 05:36 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates)
+Nota 9/10 · Exame · 04/12/2026, 07:39 · [Ler matéria](https://exame.com/economia/payroll-eua-registra-saldo-negativo-de-6-mil-empregos-em-novembro/)
 
-## 3. Payroll, PEC dos gastos e balança comercial: o que move o mercado
+## 3. Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial
 
-O relatório de empregos dos EUA, a PEC dos gastos e a balança comercial são analisados para entender os movimentos do mercado, influenciando apostas do Fed e decisões de Lula.
+A cúpula do Mercosul reuniu líderes em meio a desgaste entre Lula e Milei e impasse comercial, com Argentina e Uruguai pleiteando mais liberdade para feiras e comércio.
 
-**Por que importa:** Os dados de emprego nos EUA e a política fiscal brasileira moldam expectativas de crescimento econômico e decisões de investimento.
+**Por que importa:** Decisões do Mercosul influenciam comércio, tarifas e relações econômicas entre Brasil, Argentina e Uruguai, afetando exportações e importações.
 
-Nota 8/10 · Exame · 04/12/2026, 02:21 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-04-12-2026/)
+Nota 8/10 · G1 Economia · 04/12/2026, 10:47 · [Ler matéria](https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml)

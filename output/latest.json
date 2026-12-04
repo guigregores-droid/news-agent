@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-04T08:47:07.711Z",
+  "geradoEm": "2026-12-04T13:54:27.567Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "fonte": "CNBC Economy",
-      "publicadoEm": "2026-12-04T06:03:37.000Z",
-      "resumo": "O Banco Central da Índia elevou a taxa de juros em 50 pontos base, mais forte do que o esperado, em resposta ao aumento da inflação, que atingiu 6,09% em outubro.",
-      "porQueImporta": "A decisão de aumento de juros pelo Banco Central da Índia afeta diretamente o custo de crédito e a inflação, impactando investidores e consumidores globais.",
+      "titulo": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
+      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-04T13:48:44.000Z",
+      "resumo": "As taxas dos DIs avançaram após a notícia de que o presidente Lula teria recuado nas discussões sobre contenção do crescimento de gastos públicos, indicando preocupação com a política fiscal.",
+      "porQueImporta": "As taxas dos DIs afetam o custo de financiamento e a inflação no Brasil, impactando consumidores e empresas.",
       "nota": 9
     },
     {
-      "titulo": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-04T08:36:43.000Z",
-      "resumo": "As ações caíram após o OpenAI não atingir metas de receita e preocupações com criptografia, levando o Bitcoin a atingir o nível mais baixo em dois anos.",
-      "porQueImporta": "A queda do Bitcoin em níveis históricos influencia mercados de criptomoedas e pode afetar investidores que dependem de ativos digitais.",
-      "nota": 8
+      "titulo": "Payroll: EUA registra saldo negativo de 6 mil empregos em novembro",
+      "url": "https://exame.com/economia/payroll-eua-registra-saldo-negativo-de-6-mil-empregos-em-novembro/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-04T10:39:54.000Z",
+      "resumo": "O relatório de empregos dos EUA registrou saldo negativo de 6 mil empregos em novembro, após alta de 165 mil em outubro, indicando declínio no mercado de trabalho.",
+      "porQueImporta": "O saldo negativo de empregos nos EUA sinaliza desaceleração do mercado de trabalho, influenciando expectativas de inflação e política monetária global.",
+      "nota": 9
     },
     {
-      "titulo": "Payroll, PEC dos gastos e balança comercial: o que move o mercado",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-04-12-2026/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-04T05:21:01.000Z",
-      "resumo": "O relatório de empregos dos EUA, a PEC dos gastos e a balança comercial são analisados para entender os movimentos do mercado, influenciando apostas do Fed e decisões de Lula.",
-      "porQueImporta": "Os dados de emprego nos EUA e a política fiscal brasileira moldam expectativas de crescimento econômico e decisões de investimento.",
+      "titulo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
+      "url": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-04T13:47:08.000Z",
+      "resumo": "A cúpula do Mercosul reuniu líderes em meio a desgaste entre Lula e Milei e impasse comercial, com Argentina e Uruguai pleiteando mais liberdade para feiras e comércio.",
+      "porQueImporta": "Decisões do Mercosul influenciam comércio, tarifas e relações econômicas entre Brasil, Argentina e Uruguai, afetando exportações e importações.",
       "nota": 8
     }
   ]
