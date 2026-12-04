@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 04/12/2026, 10:54 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 04/12/2026, 11:42 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal
+## 1. Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed
 
-As taxas dos DIs avançaram após a notícia de que o presidente Lula teria recuado nas discussões sobre contenção do crescimento de gastos públicos, indicando preocupação com a política fiscal.
+Em novembro, o mercado de trabalho dos EUA registrou queda de 6.000 empregos, contrariando a expectativa de crescimento de 86.000, mantendo a taxa de desemprego em 4,1%.
 
-**Por que importa:** As taxas dos DIs afetam o custo de financiamento e a inflação no Brasil, impactando consumidores e empresas.
+**Por que importa:** Os dados de emprego norte‑americanos influenciam decisões de juros do Fed, afetando mercados globais e a economia brasileira.
 
-Nota 9/10 · InfoMoney · 04/12/2026, 10:48 · [Ler matéria](https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/)
+Nota 9/10 · CNBC Economy · 04/12/2026, 11:39 · [Ler matéria](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)
 
-## 2. Payroll: EUA registra saldo negativo de 6 mil empregos em novembro
+## 2. World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth
 
-O relatório de empregos dos EUA registrou saldo negativo de 6 mil empregos em novembro, após alta de 165 mil em outubro, indicando declínio no mercado de trabalho.
+A OCDE alertou que os ‘buffers’ econômicos estão se esgotando, com inflação, alta dívida e riscos de mercado podendo limitar o crescimento mundial.
 
-**Por que importa:** O saldo negativo de empregos nos EUA sinaliza desaceleração do mercado de trabalho, influenciando expectativas de inflação e política monetária global.
+**Por que importa:** A advertência da OCDE sobre a queda de reservas econômicas pode sinalizar fragilidade global, impactando inflação e câmbio no Brasil.
 
-Nota 9/10 · Exame · 04/12/2026, 07:39 · [Ler matéria](https://exame.com/economia/payroll-eua-registra-saldo-negativo-de-6-mil-empregos-em-novembro/)
+Nota 8/10 · CNBC Economy · 04/12/2026, 10:57 · [Ler matéria](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
 
-## 3. Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial
+## 3. Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores
 
-A cúpula do Mercosul reuniu líderes em meio a desgaste entre Lula e Milei e impasse comercial, com Argentina e Uruguai pleiteando mais liberdade para feiras e comércio.
+Em 2025, a proporção de brasileiros vivendo na pobreza caiu para o menor nível desde 2012, atingindo 13 milhões de trabalhadores, segundo pesquisa Síntes.
 
-**Por que importa:** Decisões do Mercosul influenciam comércio, tarifas e relações econômicas entre Brasil, Argentina e Uruguai, afetando exportações e importações.
+**Por que importa:** A redução da pobreza para o menor nível desde 2012 indica avanços sociais e econômicos que afetam políticas públicas e consumo interno.
 
-Nota 8/10 · G1 Economia · 04/12/2026, 10:47 · [Ler matéria](https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml)
+Nota 7/10 · G1 Economia · 04/12/2026, 10:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml)

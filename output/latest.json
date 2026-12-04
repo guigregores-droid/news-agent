@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-04T13:54:27.567Z",
+  "geradoEm": "2026-12-04T14:42:24.453Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
-      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-04T13:48:44.000Z",
-      "resumo": "As taxas dos DIs avançaram após a notícia de que o presidente Lula teria recuado nas discussões sobre contenção do crescimento de gastos públicos, indicando preocupação com a política fiscal.",
-      "porQueImporta": "As taxas dos DIs afetam o custo de financiamento e a inflação no Brasil, impactando consumidores e empresas.",
+      "titulo": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-04T14:39:57.000Z",
+      "resumo": "Em novembro, o mercado de trabalho dos EUA registrou queda de 6.000 empregos, contrariando a expectativa de crescimento de 86.000, mantendo a taxa de desemprego em 4,1%.",
+      "porQueImporta": "Os dados de emprego norte‑americanos influenciam decisões de juros do Fed, afetando mercados globais e a economia brasileira.",
       "nota": 9
     },
     {
-      "titulo": "Payroll: EUA registra saldo negativo de 6 mil empregos em novembro",
-      "url": "https://exame.com/economia/payroll-eua-registra-saldo-negativo-de-6-mil-empregos-em-novembro/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-04T10:39:54.000Z",
-      "resumo": "O relatório de empregos dos EUA registrou saldo negativo de 6 mil empregos em novembro, após alta de 165 mil em outubro, indicando declínio no mercado de trabalho.",
-      "porQueImporta": "O saldo negativo de empregos nos EUA sinaliza desaceleração do mercado de trabalho, influenciando expectativas de inflação e política monetária global.",
-      "nota": 9
-    },
-    {
-      "titulo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
-      "url": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-04T13:47:08.000Z",
-      "resumo": "A cúpula do Mercosul reuniu líderes em meio a desgaste entre Lula e Milei e impasse comercial, com Argentina e Uruguai pleiteando mais liberdade para feiras e comércio.",
-      "porQueImporta": "Decisões do Mercosul influenciam comércio, tarifas e relações econômicas entre Brasil, Argentina e Uruguai, afetando exportações e importações.",
+      "titulo": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-04T13:57:27.000Z",
+      "resumo": "A OCDE alertou que os ‘buffers’ econômicos estão se esgotando, com inflação, alta dívida e riscos de mercado podendo limitar o crescimento mundial.",
+      "porQueImporta": "A advertência da OCDE sobre a queda de reservas econômicas pode sinalizar fragilidade global, impactando inflação e câmbio no Brasil.",
       "nota": 8
+    },
+    {
+      "titulo": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-04T13:00:01.000Z",
+      "resumo": "Em 2025, a proporção de brasileiros vivendo na pobreza caiu para o menor nível desde 2012, atingindo 13 milhões de trabalhadores, segundo pesquisa Síntes.",
+      "porQueImporta": "A redução da pobreza para o menor nível desde 2012 indica avanços sociais e econômicos que afetam políticas públicas e consumo interno.",
+      "nota": 7
     }
   ]
 }
