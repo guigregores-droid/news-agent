@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-05T15:00:42.889Z",
+  "geradoEm": "2026-12-05T21:00:32.621Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-05T13:54:33.000Z",
-      "resumo": "O presidente Donald Trump assinou uma lei que acelera o cronograma de licenciamento federal para projetos energéticos, beneficiando consumidores e empresas.",
-      "porQueImporta": "A nova lei acelera projetos energéticos, reduzindo custos e tempo de aprovação, impactando consumidores e empresas nos EUA.",
+      "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-05T17:51:06.000Z",
+      "resumo": "O mercado de criptomoedas perdeu US$ 242 bilhões em menos de 24 horas após alerta dos EUA sobre segurança digital, evidenciando vulnerabilidades em ativos digitais.",
+      "porQueImporta": "Uma queda de US$ 242 bilhões em criptomoedas pode afetar investidores e a confiança em ativos digitais, impactando mercados financeiros globais.",
       "nota": 9
     },
     {
-      "titulo": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-05T08:42:44.000Z",
-      "resumo": "A Binance anunciou um programa de US$ 10 milhões para proteger criptomoedas contra ameaças de IA, após ter perdido US$ 6,3 bilhões em ativos roubados.",
-      "porQueImporta": "O investimento de US$ 10 milhões na proteção de criptomoedas reforça a confiança dos investidores e pode influenciar o mercado global de criptoativos.",
+      "titulo": "Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos",
+      "url": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-05T20:44:10.000Z",
+      "resumo": "Em reunião em Montevidéu, Lula criticou tratativas comerciais separadas do Mercosul, citou riscos à união aduaneira e anunciou que o Brasil poderá negociar individualmente com terceiros.",
+      "porQueImporta": "Decisões do presidente sobre o Mercosul podem alterar acordos comerciais, afetar tarifas e influenciar a economia brasileira e regional.",
       "nota": 8
     },
     {
-      "titulo": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "titulo": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
       "fonte": "NYT Business",
-      "publicadoEm": "2026-12-05T10:16:42.000Z",
-      "resumo": "Autoridades em Balochistan relataram que insurgentes atacaram um grande projeto de mineração, matando quatro civis e um oficial de segurança, e levando mais de 950 pessoas, incluindo estrangeiros, para segurança.",
-      "porQueImporta": "O ataque a um grande projeto de mineração em Paquistão ameaça a segurança de milhares de trabalhadores e pode afetar a produção de minerais críticos.",
+      "publicadoEm": "2026-12-05T20:35:27.000Z",
+      "resumo": "A Arábia Saudita, que esperava crescimento e diversificação, enfrenta contração econômica e incerteza devido a conflitos que atingiram petróleo e finanças.",
+      "porQueImporta": "A crise econômica da Arábia Saudita, causada por conflitos, pode reduzir a produção de petróleo e impactar preços globais e cadeias de abastecimento.",
       "nota": 7
     }
   ]

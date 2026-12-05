@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-05T21:00:32.621Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-05T17:51:06.000Z",
+      "resumo": "O mercado de criptomoedas perdeu US$ 242 bilhões em menos de 24 horas após alerta dos EUA sobre segurança digital, evidenciando vulnerabilidades em ativos digitais.",
+      "porQueImporta": "Uma queda de US$ 242 bilhões em criptomoedas pode afetar investidores e a confiança em ativos digitais, impactando mercados financeiros globais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos",
+      "url": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-05T20:44:10.000Z",
+      "resumo": "Em reunião em Montevidéu, Lula criticou tratativas comerciais separadas do Mercosul, citou riscos à união aduaneira e anunciou que o Brasil poderá negociar individualmente com terceiros.",
+      "porQueImporta": "Decisões do presidente sobre o Mercosul podem alterar acordos comerciais, afetar tarifas e influenciar a economia brasileira e regional.",
+      "nota": 8
+    },
+    {
+      "titulo": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-05T20:35:27.000Z",
+      "resumo": "A Arábia Saudita, que esperava crescimento e diversificação, enfrenta contração econômica e incerteza devido a conflitos que atingiram petróleo e finanças.",
+      "porQueImporta": "A crise econômica da Arábia Saudita, causada por conflitos, pode reduzir a produção de petróleo e impactar preços globais e cadeias de abastecimento.",
+      "nota": 7
+    }
+  ]
+}
