@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-05T11:44:48.448Z",
+  "geradoEm": "2026-12-05T15:00:42.889Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Previdência em ações: por que investir na Bolsa mesmo com juros elevados?",
-      "url": "https://www.infomoney.com.br/onde-investir/previdencia-acoes-bolsa-juros-elevados/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-05T11:01:00.000Z",
-      "resumo": "Previdência em ações: apesar dos juros elevados, preços descontados das ações e vantagens tributárias favorecem estratégias de longo prazo.",
-      "porQueImporta": "Impacta investidores brasileiros que buscam renda fixa e ações em cenário de juros altos.",
+      "titulo": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-05T13:54:33.000Z",
+      "resumo": "O presidente Donald Trump assinou uma lei que acelera o cronograma de licenciamento federal para projetos energéticos, beneficiando consumidores e empresas.",
+      "porQueImporta": "A nova lei acelera projetos energéticos, reduzindo custos e tempo de aprovação, impactando consumidores e empresas nos EUA.",
       "nota": 9
     },
     {
-      "titulo": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-05T11:00:24.000Z",
-      "resumo": "China’s electric vehicle price war is coming to Britain: exporters see UK as attractive market; new entrants could prompt price cuts and competition.",
-      "porQueImporta": "A entrada de fabricantes chineses no mercado britânico pode influenciar preços e competitividade de veículos no Brasil.",
+      "titulo": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-05T08:42:44.000Z",
+      "resumo": "A Binance anunciou um programa de US$ 10 milhões para proteger criptomoedas contra ameaças de IA, após ter perdido US$ 6,3 bilhões em ativos roubados.",
+      "porQueImporta": "O investimento de US$ 10 milhões na proteção de criptomoedas reforça a confiança dos investidores e pode influenciar o mercado global de criptoativos.",
       "nota": 8
     },
     {
-      "titulo": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
-      "url": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-05T10:00:24.000Z",
-      "resumo": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren: from April, pension savings within IHT scope, effective rate up to 69%.",
-      "porQueImporta": "Mudanças no imposto de herança britânico podem servir de referência para políticas de tributação de patrimônio no Brasil.",
-      "nota": 8
+      "titulo": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-05T10:16:42.000Z",
+      "resumo": "Autoridades em Balochistan relataram que insurgentes atacaram um grande projeto de mineração, matando quatro civis e um oficial de segurança, e levando mais de 950 pessoas, incluindo estrangeiros, para segurança.",
+      "porQueImporta": "O ataque a um grande projeto de mineração em Paquistão ameaça a segurança de milhares de trabalhadores e pode afetar a produção de minerais críticos.",
+      "nota": 7
     }
   ]
 }
