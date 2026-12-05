@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 05/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 05/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring
+## 1. Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?
 
-Empregadores reduziram contratações em novembro, enquanto a taxa de desemprego caiu, indicando um mercado de trabalho apertado apesar de menor criação de empregos.
+Luiz Carlos Trabuco foi escolhido como ministro da Fazenda, o que repercutiu positivamente no mercado, indicando possíveis mudanças na gestão do endividamento público e nas políticas econômicas do país.
 
-**Por que importa:** O mercado de trabalho influencia salários, inflação e crescimento econômico.
+**Por que importa:** A nomeação de Luiz Carlos Trabuco como ministro da Fazenda pode influenciar as políticas de endividamento e a confiança dos investidores no Brasil.
 
-Nota 9/10 · NYT Business · 04/12/2026, 19:01 · [Ler matéria](https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html)
+Nota 9/10 · G1 Economia · 05/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml)
 
-## 2. Reforma tributária: Receita detalha flexibilização das regras da nota fiscal
+## 2. Ataques contra navios e portos no Mar Negro ameaçam a cadeia global de alimentos
 
-O governo detalhou flexibilização das regras da nota fiscal, facilitando a adaptação das empresas ao novo sistema tributário e potencialmente reduzindo custos administrativos.
+Combates no Mar Negro podem impedir que 10 milhões de toneladas de trigo, suficientes para alimentar 44 milhões de pessoas, cheguem aos mercados globais, colocando em risco a segurança alimentar e os preços internacionais.
 
-**Por que importa:** Mudanças nas regras de nota fiscal afetam custos e compliance de empresas brasileiras.
+**Por que importa:** Ataques no Mar Negro ameaçam a cadeia global de alimentos, afetando preços e disponibilidade de trigo em escala mundial.
 
-Nota 8/10 · Exame · 04/12/2026, 18:15 · [Ler matéria](https://exame.com/economia/reforma-tributaria-receita-detalha-flexibilizacao-das-regras-da-nota-fiscal/)
+Nota 8/10 · InfoMoney · 05/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos/)
 
-## 3. Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco
+## 3. Eleição terminou no zero a zero para quem já estava investido? Estudo responde
 
-Após a fala de Lula, Javier Milei assumiu a presidência rotativa do Mercosul, defendendo negociações de acordos fora do bloco, o que pode alterar a dinâmica de integração regional.
+Um estudo mostrou que a Bolsa chegou a apagar o rali eleitoral, o dólar liderou após o resultado e FIIs e multimercados ficaram atrás, evidenciando o impacto direto da eleição nos mercados financeiros.
 
-**Por que importa:** A presidência do Mercosul influencia acordos comerciais e políticas externas da região.
+**Por que importa:** O resultado das eleições influenciou a Bolsa, o dólar e outros ativos, mostrando a sensibilidade dos mercados brasileiros às decisões políticas.
 
-Nota 7/10 · G1 Economia · 04/12/2026, 16:11 · [Ler matéria](https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml)
+Nota 8/10 · InfoMoney · 05/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/eleicao-terminou-no-zero-a-zero-para-quem-ja-estava-investido-estudo-responde/)

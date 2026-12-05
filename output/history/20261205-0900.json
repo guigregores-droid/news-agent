@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-05T09:00:31.961Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-05T08:00:01.000Z",
+      "resumo": "Luiz Carlos Trabuco foi escolhido como ministro da Fazenda, o que repercutiu positivamente no mercado, indicando possíveis mudanças na gestão do endividamento público e nas políticas econômicas do país.",
+      "porQueImporta": "A nomeação de Luiz Carlos Trabuco como ministro da Fazenda pode influenciar as políticas de endividamento e a confiança dos investidores no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Ataques contra navios e portos no Mar Negro ameaçam a cadeia global de alimentos",
+      "url": "https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-05T08:00:00.000Z",
+      "resumo": "Combates no Mar Negro podem impedir que 10 milhões de toneladas de trigo, suficientes para alimentar 44 milhões de pessoas, cheguem aos mercados globais, colocando em risco a segurança alimentar e os preços internacionais.",
+      "porQueImporta": "Ataques no Mar Negro ameaçam a cadeia global de alimentos, afetando preços e disponibilidade de trigo em escala mundial.",
+      "nota": 8
+    },
+    {
+      "titulo": "Eleição terminou no zero a zero para quem já estava investido? Estudo responde",
+      "url": "https://www.infomoney.com.br/mercados/eleicao-terminou-no-zero-a-zero-para-quem-ja-estava-investido-estudo-responde/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-05T08:00:00.000Z",
+      "resumo": "Um estudo mostrou que a Bolsa chegou a apagar o rali eleitoral, o dólar liderou após o resultado e FIIs e multimercados ficaram atrás, evidenciando o impacto direto da eleição nos mercados financeiros.",
+      "porQueImporta": "O resultado das eleições influenciou a Bolsa, o dólar e outros ativos, mostrando a sensibilidade dos mercados brasileiros às decisões políticas.",
+      "nota": 8
+    }
+  ]
+}

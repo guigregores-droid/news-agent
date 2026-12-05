@@ -1,3 +1,3 @@
-{"t":"2026-12-05T03:00:29.057Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-05T03:00:30.431Z","evento":"modelo","passo":1,"tokensEntrada":2648,"tokensSaida":260,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-05T03:00:30.434Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":15,\"nota\":9,\"porQueImporta\":\"O mercado de trabalho influencia salários, inflação e crescimento econômico.\",\"resumo\":\"Empregadores reduziram contratações em novembro, enquanto a taxa de","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-05T09:00:31.098Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-05T09:00:31.958Z","evento":"modelo","passo":1,"tokensEntrada":2696,"tokensSaida":371,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-05T09:00:31.961Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"A nomeação de Luiz Carlos Trabuco como ministro da Fazenda pode influenciar as políticas de endividamento e a confiança dos investidores no Brasil.\",\"resumo","ok":true,"tamanhoResultado":19}
