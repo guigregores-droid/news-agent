@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-05T09:00:31.961Z",
+  "geradoEm": "2026-12-05T11:44:48.448Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-05T08:00:01.000Z",
-      "resumo": "Luiz Carlos Trabuco foi escolhido como ministro da Fazenda, o que repercutiu positivamente no mercado, indicando possíveis mudanças na gestão do endividamento público e nas políticas econômicas do país.",
-      "porQueImporta": "A nomeação de Luiz Carlos Trabuco como ministro da Fazenda pode influenciar as políticas de endividamento e a confiança dos investidores no Brasil.",
+      "titulo": "Previdência em ações: por que investir na Bolsa mesmo com juros elevados?",
+      "url": "https://www.infomoney.com.br/onde-investir/previdencia-acoes-bolsa-juros-elevados/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-05T11:01:00.000Z",
+      "resumo": "Previdência em ações: apesar dos juros elevados, preços descontados das ações e vantagens tributárias favorecem estratégias de longo prazo.",
+      "porQueImporta": "Impacta investidores brasileiros que buscam renda fixa e ações em cenário de juros altos.",
       "nota": 9
     },
     {
-      "titulo": "Ataques contra navios e portos no Mar Negro ameaçam a cadeia global de alimentos",
-      "url": "https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-05T08:00:00.000Z",
-      "resumo": "Combates no Mar Negro podem impedir que 10 milhões de toneladas de trigo, suficientes para alimentar 44 milhões de pessoas, cheguem aos mercados globais, colocando em risco a segurança alimentar e os preços internacionais.",
-      "porQueImporta": "Ataques no Mar Negro ameaçam a cadeia global de alimentos, afetando preços e disponibilidade de trigo em escala mundial.",
+      "titulo": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-05T11:00:24.000Z",
+      "resumo": "China’s electric vehicle price war is coming to Britain: exporters see UK as attractive market; new entrants could prompt price cuts and competition.",
+      "porQueImporta": "A entrada de fabricantes chineses no mercado britânico pode influenciar preços e competitividade de veículos no Brasil.",
       "nota": 8
     },
     {
-      "titulo": "Eleição terminou no zero a zero para quem já estava investido? Estudo responde",
-      "url": "https://www.infomoney.com.br/mercados/eleicao-terminou-no-zero-a-zero-para-quem-ja-estava-investido-estudo-responde/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-05T08:00:00.000Z",
-      "resumo": "Um estudo mostrou que a Bolsa chegou a apagar o rali eleitoral, o dólar liderou após o resultado e FIIs e multimercados ficaram atrás, evidenciando o impacto direto da eleição nos mercados financeiros.",
-      "porQueImporta": "O resultado das eleições influenciou a Bolsa, o dólar e outros ativos, mostrando a sensibilidade dos mercados brasileiros às decisões políticas.",
+      "titulo": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
+      "url": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-05T10:00:24.000Z",
+      "resumo": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren: from April, pension savings within IHT scope, effective rate up to 69%.",
+      "porQueImporta": "Mudanças no imposto de herança britânico podem servir de referência para políticas de tributação de patrimônio no Brasil.",
       "nota": 8
     }
   ]

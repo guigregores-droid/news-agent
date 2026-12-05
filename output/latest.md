@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 05/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 05/12/2026, 08:44 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?
+## 1. Previdência em ações: por que investir na Bolsa mesmo com juros elevados?
 
-Luiz Carlos Trabuco foi escolhido como ministro da Fazenda, o que repercutiu positivamente no mercado, indicando possíveis mudanças na gestão do endividamento público e nas políticas econômicas do país.
+Previdência em ações: apesar dos juros elevados, preços descontados das ações e vantagens tributárias favorecem estratégias de longo prazo.
 
-**Por que importa:** A nomeação de Luiz Carlos Trabuco como ministro da Fazenda pode influenciar as políticas de endividamento e a confiança dos investidores no Brasil.
+**Por que importa:** Impacta investidores brasileiros que buscam renda fixa e ações em cenário de juros altos.
 
-Nota 9/10 · G1 Economia · 05/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml)
+Nota 9/10 · InfoMoney · 05/12/2026, 08:01 · [Ler matéria](https://www.infomoney.com.br/onde-investir/previdencia-acoes-bolsa-juros-elevados/)
 
-## 2. Ataques contra navios e portos no Mar Negro ameaçam a cadeia global de alimentos
+## 2. China’s electric vehicle price war is coming to Britain, Geely boss says
 
-Combates no Mar Negro podem impedir que 10 milhões de toneladas de trigo, suficientes para alimentar 44 milhões de pessoas, cheguem aos mercados globais, colocando em risco a segurança alimentar e os preços internacionais.
+China’s electric vehicle price war is coming to Britain: exporters see UK as attractive market; new entrants could prompt price cuts and competition.
 
-**Por que importa:** Ataques no Mar Negro ameaçam a cadeia global de alimentos, afetando preços e disponibilidade de trigo em escala mundial.
+**Por que importa:** A entrada de fabricantes chineses no mercado britânico pode influenciar preços e competitividade de veículos no Brasil.
 
-Nota 8/10 · InfoMoney · 05/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos/)
+Nota 8/10 · The Guardian Business · 05/12/2026, 08:00 · [Ler matéria](https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says)
 
-## 3. Eleição terminou no zero a zero para quem já estava investido? Estudo responde
+## 3. UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren
 
-Um estudo mostrou que a Bolsa chegou a apagar o rali eleitoral, o dólar liderou após o resultado e FIIs e multimercados ficaram atrás, evidenciando o impacto direto da eleição nos mercados financeiros.
+UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren: from April, pension savings within IHT scope, effective rate up to 69%.
 
-**Por que importa:** O resultado das eleições influenciou a Bolsa, o dólar e outros ativos, mostrando a sensibilidade dos mercados brasileiros às decisões políticas.
+**Por que importa:** Mudanças no imposto de herança britânico podem servir de referência para políticas de tributação de patrimônio no Brasil.
 
-Nota 8/10 · InfoMoney · 05/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/eleicao-terminou-no-zero-a-zero-para-quem-ja-estava-investido-estudo-responde/)
+Nota 8/10 · The Guardian Business · 05/12/2026, 07:00 · [Ler matéria](https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren)
