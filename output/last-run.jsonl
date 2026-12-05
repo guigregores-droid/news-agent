@@ -1,3 +1,3 @@
-{"t":"2026-12-05T21:00:31.883Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-05T21:00:32.617Z","evento":"modelo","passo":1,"tokensEntrada":2673,"tokensSaida":310,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-05T21:00:32.621Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":9,\"nota\":9,\"porQueImporta\":\"Uma queda de US$ 242 bilhões em criptomoedas pode afetar investidores e a confiança em ativos digitais, impactando mercados financeiros globais.\",\"resumo\":\"","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-05T22:15:27.867Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-05T22:15:28.638Z","evento":"modelo","passo":1,"tokensEntrada":2680,"tokensSaida":398,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-05T22:15:28.641Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"As novas propostas da Irlanda sobre emissão de CO₂ podem acelerar a descarbonização do setor automotivo na UE, afetando custos, regulamentação e competitivi","ok":true,"tamanhoResultado":19}
