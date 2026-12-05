@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-05T03:00:30.434Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-04T22:01:05.000Z",
+      "resumo": "Empregadores reduziram contratações em novembro, enquanto a taxa de desemprego caiu, indicando um mercado de trabalho apertado apesar de menor criação de empregos.",
+      "porQueImporta": "O mercado de trabalho influencia salários, inflação e crescimento econômico.",
+      "nota": 9
+    },
+    {
+      "titulo": "Reforma tributária: Receita detalha flexibilização das regras da nota fiscal",
+      "url": "https://exame.com/economia/reforma-tributaria-receita-detalha-flexibilizacao-das-regras-da-nota-fiscal/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-04T21:15:55.000Z",
+      "resumo": "O governo detalhou flexibilização das regras da nota fiscal, facilitando a adaptação das empresas ao novo sistema tributário e potencialmente reduzindo custos administrativos.",
+      "porQueImporta": "Mudanças nas regras de nota fiscal afetam custos e compliance de empresas brasileiras.",
+      "nota": 8
+    },
+    {
+      "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-04T19:11:53.000Z",
+      "resumo": "Após a fala de Lula, Javier Milei assumiu a presidência rotativa do Mercosul, defendendo negociações de acordos fora do bloco, o que pode alterar a dinâmica de integração regional.",
+      "porQueImporta": "A presidência do Mercosul influencia acordos comerciais e políticas externas da região.",
+      "nota": 7
+    }
+  ]
+}

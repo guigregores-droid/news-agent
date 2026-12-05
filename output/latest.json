@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-04T22:26:11.123Z",
+  "geradoEm": "2026-12-05T03:00:30.434Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
-      "url": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-04T22:25:27.000Z",
-      "resumo": "A Nvidia adiou a entrega do relatório 10-Q do terceiro trimestre fiscal, apesar de já ter divulgado os resultados em 17 de novembro.",
-      "porQueImporta": "Atraso na divulgação de resultados da Nvidia pode afetar decisões de investidores e expectativas de mercado nos EUA.",
+      "titulo": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-04T22:01:05.000Z",
+      "resumo": "Empregadores reduziram contratações em novembro, enquanto a taxa de desemprego caiu, indicando um mercado de trabalho apertado apesar de menor criação de empregos.",
+      "porQueImporta": "O mercado de trabalho influencia salários, inflação e crescimento econômico.",
       "nota": 9
     },
     {
-      "titulo": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-04T22:18:27.000Z",
-      "resumo": "A cúpula do Mercosul concluiu sem resolver divergências entre Lula e Milei sobre negociações fora do bloco, mantendo a incerteza nas relações comerciais.",
-      "porQueImporta": "Decisões do Mercosul influenciam comércio e políticas econômicas dos países membros, impactando investidores e empresas regionais.",
+      "titulo": "Reforma tributária: Receita detalha flexibilização das regras da nota fiscal",
+      "url": "https://exame.com/economia/reforma-tributaria-receita-detalha-flexibilizacao-das-regras-da-nota-fiscal/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-04T21:15:55.000Z",
+      "resumo": "O governo detalhou flexibilização das regras da nota fiscal, facilitando a adaptação das empresas ao novo sistema tributário e potencialmente reduzindo custos administrativos.",
+      "porQueImporta": "Mudanças nas regras de nota fiscal afetam custos e compliance de empresas brasileiras.",
       "nota": 8
     },
     {
-      "titulo": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Business",
-      "publicadoEm": "2026-12-04T21:14:42.000Z",
-      "resumo": "As ações da Nvidia despencaram e os mercados dos EUA caíram devido a preocupações contínuas sobre inteligência artificial e questões regulatórias.",
-      "porQueImporta": "Queda nas ações da Nvidia e nos mercados dos EUA reflete preocupações sobre IA e pode sinalizar ajustes em setores de tecnologia.",
-      "nota": 8
+      "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-04T19:11:53.000Z",
+      "resumo": "Após a fala de Lula, Javier Milei assumiu a presidência rotativa do Mercosul, defendendo negociações de acordos fora do bloco, o que pode alterar a dinâmica de integração regional.",
+      "porQueImporta": "A presidência do Mercosul influencia acordos comerciais e políticas externas da região.",
+      "nota": 7
     }
   ]
 }

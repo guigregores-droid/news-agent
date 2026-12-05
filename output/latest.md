@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 04/12/2026, 19:26 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 05/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada
+## 1. Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring
 
-A Nvidia adiou a entrega do relatório 10-Q do terceiro trimestre fiscal, apesar de já ter divulgado os resultados em 17 de novembro.
+Empregadores reduziram contratações em novembro, enquanto a taxa de desemprego caiu, indicando um mercado de trabalho apertado apesar de menor criação de empregos.
 
-**Por que importa:** Atraso na divulgação de resultados da Nvidia pode afetar decisões de investidores e expectativas de mercado nos EUA.
+**Por que importa:** O mercado de trabalho influencia salários, inflação e crescimento econômico.
 
-Nota 9/10 · InfoMoney · 04/12/2026, 19:25 · [Ler matéria](https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/)
+Nota 9/10 · NYT Business · 04/12/2026, 19:01 · [Ler matéria](https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html)
 
-## 2. Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco
+## 2. Reforma tributária: Receita detalha flexibilização das regras da nota fiscal
 
-A cúpula do Mercosul concluiu sem resolver divergências entre Lula e Milei sobre negociações fora do bloco, mantendo a incerteza nas relações comerciais.
+O governo detalhou flexibilização das regras da nota fiscal, facilitando a adaptação das empresas ao novo sistema tributário e potencialmente reduzindo custos administrativos.
 
-**Por que importa:** Decisões do Mercosul influenciam comércio e políticas econômicas dos países membros, impactando investidores e empresas regionais.
+**Por que importa:** Mudanças nas regras de nota fiscal afetam custos e compliance de empresas brasileiras.
 
-Nota 8/10 · G1 Economia · 04/12/2026, 19:18 · [Ler matéria](https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml)
+Nota 8/10 · Exame · 04/12/2026, 18:15 · [Ler matéria](https://exame.com/economia/reforma-tributaria-receita-detalha-flexibilizacao-das-regras-da-nota-fiscal/)
 
-## 3. Nvidia shares tumble and US markets slide on ongoing AI concerns
+## 3. Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco
 
-As ações da Nvidia despencaram e os mercados dos EUA caíram devido a preocupações contínuas sobre inteligência artificial e questões regulatórias.
+Após a fala de Lula, Javier Milei assumiu a presidência rotativa do Mercosul, defendendo negociações de acordos fora do bloco, o que pode alterar a dinâmica de integração regional.
 
-**Por que importa:** Queda nas ações da Nvidia e nos mercados dos EUA reflete preocupações sobre IA e pode sinalizar ajustes em setores de tecnologia.
+**Por que importa:** A presidência do Mercosul influencia acordos comerciais e políticas externas da região.
 
-Nota 8/10 · BBC Business · 04/12/2026, 18:14 · [Ler matéria](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)
+Nota 7/10 · G1 Economia · 04/12/2026, 16:11 · [Ler matéria](https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml)
