@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-05T22:15:28.641Z",
+  "geradoEm": "2026-12-06T03:00:32.077Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Irlanda apresenta novas propostas sobre emissão de CO₂ por automóveis na UE",
-      "url": "https://www.infomoney.com.br/business/irlanda-apresenta-novas-propostas-sobre-emissao-de-co%e2%82%82-por-automoveis-na-ue/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-05T20:11:20.000Z",
-      "resumo": "A Irlanda, na presidência rotativa da UE, apresentou propostas para resolver impasse sobre ritmo de descarbonização do setor automotivo, buscando acelerar a emissão de CO₂ por veículos na União Europeia.",
-      "porQueImporta": "As novas propostas da Irlanda sobre emissão de CO₂ podem acelerar a descarbonização do setor automotivo na UE, afetando custos, regulamentação e competitividade das montadoras brasileiras.",
+      "titulo": "People going without heating due to 'diabolical' price of oil",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-06T00:04:01.000Z",
+      "resumo": "Dados do conselho de consumo mostram que 500 litros de óleo de aquecimento residencial custam £485,36, refletindo um aumento drástico nos preços de energia.",
+      "porQueImporta": "O aumento extremo do preço do óleo de aquecimento afeta diretamente o custo de vida e pode pressionar a inflação doméstica.",
       "nota": 9
     },
     {
-      "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
-      "url": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-05T20:51:30.000Z",
-      "resumo": "OpenAI e Anthropic anunciaram que, no primeiro semestre de 2027, migrarão seus sistemas e reforçarão medidas para impedir que modelos de IA sejam usados em ataques contra a criptografia.",
-      "porQueImporta": "A migração de sistemas de IA e reforço de segurança digital podem impactar empresas brasileiras que dependem de tecnologia, alterando custos de compliance e riscos de ataques cibernéticos.",
+      "titulo": "AI is changing the labor market — even if it’s not killing jobs",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-05T13:00:01.000Z",
+      "resumo": "Embora a IA não tenha causado grandes perdas de empregos nos EUA, os dados indicam que está mudando processos de contratação, busca de emprego e a forma como os trabalhadores gastam seu tempo.",
+      "porQueImporta": "A mudança no mercado de trabalho impulsionada pela IA pode alterar salários, demanda por habilidades e a estrutura de empregos nos EUA.",
       "nota": 8
     },
     {
-      "titulo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-05T06:00:01.000Z",
-      "resumo": "O Ministério do Trabalho e Emprego publicou a fim da escala 6x1, mudando jornada para telemarketing, motoristas e outras profissões, com implicações em remuneração e organização do trabalho.",
-      "porQueImporta": "O fim da escala 6x1 altera jornada de trabalho de telemarketing, motoristas e outras profissões, impactando salários, produtividade e condições de trabalho no Brasil.",
-      "nota": 7
+      "titulo": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+      "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-05T10:02:06.000Z",
+      "resumo": "Novas limitações em alguns planos privados de Medicare impediram que pessoas se inscrevessem antes do prazo de matrícula, forçando-as a procurar opções alternativas.",
+      "porQueImporta": "O fechamento de planos privados de Medicare pode forçar idosos a buscar alternativas mais caras ou menos adequadas, impactando saúde e finanças.",
+      "nota": 8
     }
   ]
 }
