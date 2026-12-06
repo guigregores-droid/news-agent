@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-06T21:00:33.626Z",
+  "geradoEm": "2026-12-06T22:20:21.283Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
-      "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/",
+      "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+      "url": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-06T20:00:00.000Z",
-      "resumo": "Calendário econômico destaca decisões de juros no Brasil e nos EUA, essenciais para investidores que operam na semana.",
-      "porQueImporta": "Decisões de juros afetam inflação, crédito e investimentos no Brasil e nos EUA, impactando o poder de compra e o mercado de capitais.",
+      "publicadoEm": "2026-12-06T18:44:45.000Z",
+      "resumo": "Nasdaq e NYSE Arca vão operar 23 horas por dia a partir deste domingo, ampliando o horário de negociação para atender à demanda global por ações americanas. A mudança pode reduzir a liquidez em períodos de menor atividade e aumentar os riscos de operar em horários fora do padrão.",
+      "porQueImporta": "A ampliação do horário de negociação da Nasdaq e NYSE pode afetar a liquidez e os custos de transação para investidores brasileiros que operam em mercados globais.",
       "nota": 9
     },
     {
-      "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
-      "url": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-06T19:21:59.000Z",
-      "resumo": "Gestores buscam proteção de longo prazo diante de incertezas envolvendo Nvidia, relações EUA-China e investimentos em inteligência artificial.",
-      "porQueImporta": "A volatilidade nas ações de IA pode alterar estratégias de alocação de portfólio e afetar retornos de fundos de longo prazo.",
+      "titulo": "Eisenkot anuncia que formará novo governo de minoria em Israel",
+      "url": "https://exame.com/mundo/eisenkot-anuncia-que-tem-votos-para-formar-novo-governo-em-israel/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-06T16:59:10.000Z",
+      "resumo": "Eisenkot anunciou que formará um novo governo de minoria em Israel. A decisão pode alterar a composição política do país e impactar relações comerciais e de investimento com parceiros internacionais.",
+      "porQueImporta": "A formação de um governo de minoria em Israel pode influenciar decisões de política externa e de investimento que afetam a economia brasileira.",
       "nota": 8
     },
     {
-      "titulo": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
-      "url": "https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/",
+      "titulo": "L’Oréal usa 100% de água reciclada em processos industriais e reduz custos de fábrica em SP",
+      "url": "https://exame.com/esg/loreal-usa-100-de-agua-reciclada-em-processos-industriais-e-reduz-custos-de-fabrica-em-sp/",
       "fonte": "Exame",
-      "publicadoEm": "2026-12-06T15:53:44.000Z",
-      "resumo": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta, com previsões de 4% a 4,25%.",
-      "porQueImporta": "A expectativa de alta do Fed influencia taxas de empréstimos, inflação e mercado imobiliário no Brasil e globalmente.",
-      "nota": 8
+      "publicadoEm": "2026-12-06T18:00:22.000Z",
+      "resumo": "A fábrica da L’Oréal em São Paulo usa 100% de água reciclada em processos industriais, reaproveitando 60 milhões de litros por ano e reduzindo 37% nos gastos com a concessionária de abastecimento.",
+      "porQueImporta": "A redução de custos operacionais da L’Oréal demonstra como práticas sustentáveis podem gerar economia significativa, servindo de modelo para empresas brasileiras.",
+      "nota": 7
     }
   ]
 }

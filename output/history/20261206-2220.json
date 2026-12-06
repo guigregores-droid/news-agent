@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-06T22:20:21.283Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+      "url": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-06T18:44:45.000Z",
+      "resumo": "Nasdaq e NYSE Arca vão operar 23 horas por dia a partir deste domingo, ampliando o horário de negociação para atender à demanda global por ações americanas. A mudança pode reduzir a liquidez em períodos de menor atividade e aumentar os riscos de operar em horários fora do padrão.",
+      "porQueImporta": "A ampliação do horário de negociação da Nasdaq e NYSE pode afetar a liquidez e os custos de transação para investidores brasileiros que operam em mercados globais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Eisenkot anuncia que formará novo governo de minoria em Israel",
+      "url": "https://exame.com/mundo/eisenkot-anuncia-que-tem-votos-para-formar-novo-governo-em-israel/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-06T16:59:10.000Z",
+      "resumo": "Eisenkot anunciou que formará um novo governo de minoria em Israel. A decisão pode alterar a composição política do país e impactar relações comerciais e de investimento com parceiros internacionais.",
+      "porQueImporta": "A formação de um governo de minoria em Israel pode influenciar decisões de política externa e de investimento que afetam a economia brasileira.",
+      "nota": 8
+    },
+    {
+      "titulo": "L’Oréal usa 100% de água reciclada em processos industriais e reduz custos de fábrica em SP",
+      "url": "https://exame.com/esg/loreal-usa-100-de-agua-reciclada-em-processos-industriais-e-reduz-custos-de-fabrica-em-sp/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-06T18:00:22.000Z",
+      "resumo": "A fábrica da L’Oréal em São Paulo usa 100% de água reciclada em processos industriais, reaproveitando 60 milhões de litros por ano e reduzindo 37% nos gastos com a concessionária de abastecimento.",
+      "porQueImporta": "A redução de custos operacionais da L’Oréal demonstra como práticas sustentáveis podem gerar economia significativa, servindo de modelo para empresas brasileiras.",
+      "nota": 7
+    }
+  ]
+}

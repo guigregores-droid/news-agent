@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 06/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 06/12/2026, 19:20 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana
+## 1. Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda
 
-Calendário econômico destaca decisões de juros no Brasil e nos EUA, essenciais para investidores que operam na semana.
+Nasdaq e NYSE Arca vão operar 23 horas por dia a partir deste domingo, ampliando o horário de negociação para atender à demanda global por ações americanas. A mudança pode reduzir a liquidez em períodos de menor atividade e aumentar os riscos de operar em horários fora do padrão.
 
-**Por que importa:** Decisões de juros afetam inflação, crédito e investimentos no Brasil e nos EUA, impactando o poder de compra e o mercado de capitais.
+**Por que importa:** A ampliação do horário de negociação da Nasdaq e NYSE pode afetar a liquidez e os custos de transação para investidores brasileiros que operam em mercados globais.
 
-Nota 9/10 · InfoMoney · 06/12/2026, 17:00 · [Ler matéria](https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/)
+Nota 9/10 · InfoMoney · 06/12/2026, 15:44 · [Ler matéria](https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/)
 
-## 2. Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo
+## 2. Eisenkot anuncia que formará novo governo de minoria em Israel
 
-Gestores buscam proteção de longo prazo diante de incertezas envolvendo Nvidia, relações EUA-China e investimentos em inteligência artificial.
+Eisenkot anunciou que formará um novo governo de minoria em Israel. A decisão pode alterar a composição política do país e impactar relações comerciais e de investimento com parceiros internacionais.
 
-**Por que importa:** A volatilidade nas ações de IA pode alterar estratégias de alocação de portfólio e afetar retornos de fundos de longo prazo.
+**Por que importa:** A formação de um governo de minoria em Israel pode influenciar decisões de política externa e de investimento que afetam a economia brasileira.
 
-Nota 8/10 · InfoMoney · 06/12/2026, 16:21 · [Ler matéria](https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/)
+Nota 8/10 · Exame · 06/12/2026, 13:59 · [Ler matéria](https://exame.com/mundo/eisenkot-anuncia-que-tem-votos-para-formar-novo-governo-em-israel/)
 
-## 3. Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta
+## 3. L’Oréal usa 100% de água reciclada em processos industriais e reduz custos de fábrica em SP
 
-Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta, com previsões de 4% a 4,25%.
+A fábrica da L’Oréal em São Paulo usa 100% de água reciclada em processos industriais, reaproveitando 60 milhões de litros por ano e reduzindo 37% nos gastos com a concessionária de abastecimento.
 
-**Por que importa:** A expectativa de alta do Fed influencia taxas de empréstimos, inflação e mercado imobiliário no Brasil e globalmente.
+**Por que importa:** A redução de custos operacionais da L’Oréal demonstra como práticas sustentáveis podem gerar economia significativa, servindo de modelo para empresas brasileiras.
 
-Nota 8/10 · Exame · 06/12/2026, 12:53 · [Ler matéria](https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/)
+Nota 7/10 · Exame · 06/12/2026, 15:00 · [Ler matéria](https://exame.com/esg/loreal-usa-100-de-agua-reciclada-em-processos-industriais-e-reduz-custos-de-fabrica-em-sp/)
