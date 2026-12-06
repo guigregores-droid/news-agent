@@ -1,3 +1,3 @@
-{"t":"2026-12-06T15:00:30.402Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-06T15:00:31.198Z","evento":"modelo","passo":1,"tokensEntrada":2792,"tokensSaida":311,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-06T15:00:31.200Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"A decisão do STF sobre a Lei da Dosimetria pode alterar penas de políticos, impactando a confiança no sistema jurídico e na estabilidade política.\",\"resumo\"","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-06T21:00:32.991Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-06T21:00:33.623Z","evento":"modelo","passo":1,"tokensEntrada":2699,"tokensSaida":277,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-06T21:00:33.626Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"Decisões de juros afetam inflação, crédito e investimentos no Brasil e nos EUA, impactando o poder de compra e o mercado de capitais.\",\"resumo\":\"Calendário ","ok":true,"tamanhoResultado":19}

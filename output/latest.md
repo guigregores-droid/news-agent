@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 06/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 06/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. STF forma maioria para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro
+## 1. Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana
 
-O STF formou maioria para validar a Lei da Dosimetria, que pode reduzir penas de Bolsonaro e outros condenados, com votação remota do ministro Flávio Dino.
+Calendário econômico destaca decisões de juros no Brasil e nos EUA, essenciais para investidores que operam na semana.
 
-**Por que importa:** A decisão do STF sobre a Lei da Dosimetria pode alterar penas de políticos, impactando a confiança no sistema jurídico e na estabilidade política.
+**Por que importa:** Decisões de juros afetam inflação, crédito e investimentos no Brasil e nos EUA, impactando o poder de compra e o mercado de capitais.
 
-Nota 9/10 · InfoMoney · 06/12/2026, 11:28 · [Ler matéria](https://www.infomoney.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro/)
+Nota 9/10 · InfoMoney · 06/12/2026, 17:00 · [Ler matéria](https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/)
 
-## 2. Por que seu salário cresce menos quando a economia está fraca? Entenda
+## 2. Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo
 
-O artigo explica que, quando a economia está fraca, os salários crescem menos, pois o ritmo econômico de 2026 influencia o reajuste previsto para 2028, refletindo a inflação.
+Gestores buscam proteção de longo prazo diante de incertezas envolvendo Nvidia, relações EUA-China e investimentos em inteligência artificial.
 
-**Por que importa:** Entender como a inflação afeta reajustes salariais ajuda trabalhadores a planejar finanças e negociar salários mais justos.
+**Por que importa:** A volatilidade nas ações de IA pode alterar estratégias de alocação de portfólio e afetar retornos de fundos de longo prazo.
 
-Nota 8/10 · Exame · 06/12/2026, 08:54 · [Ler matéria](https://exame.com/invest/minhas-financas/por-que-seu-salario-cresce-menos-quando-a-economia-esta-fraca-entenda/)
+Nota 8/10 · InfoMoney · 06/12/2026, 16:21 · [Ler matéria](https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/)
 
-## 3. Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país
+## 3. Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta
 
-O texto relata como a crise no Paraguai impacta os planos de brasileiros que vivem no país, citando o caso de Ueno Bank e a situação de Santiago Peña.
+Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta, com previsões de 4% a 4,25%.
 
-**Por que importa:** A crise no Paraguai pode afetar a migração e os negócios de brasileiros que vivem lá, influenciando decisões de retorno ou permanência.
+**Por que importa:** A expectativa de alta do Fed influencia taxas de empréstimos, inflação e mercado imobiliário no Brasil e globalmente.
 
-Nota 7/10 · G1 Economia · 06/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml)
+Nota 8/10 · Exame · 06/12/2026, 12:53 · [Ler matéria](https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/)
