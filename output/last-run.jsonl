@@ -1,3 +1,3 @@
-{"t":"2026-12-06T11:42:05.554Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-06T11:42:06.185Z","evento":"modelo","passo":1,"tokensEntrada":2736,"tokensSaida":278,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-06T11:42:06.187Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":14,\"nota\":9,\"porQueImporta\":\"A extensão do horário de negociação pode alterar estratégias de investimento e liquidez nos mercados globais.\",\"resumo\":\"A Bolsa de Nova York e o Nasdaq vã","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-06T15:00:30.402Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-06T15:00:31.198Z","evento":"modelo","passo":1,"tokensEntrada":2792,"tokensSaida":311,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-06T15:00:31.200Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"A decisão do STF sobre a Lei da Dosimetria pode alterar penas de políticos, impactando a confiança no sistema jurídico e na estabilidade política.\",\"resumo\"","ok":true,"tamanhoResultado":19}

@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-06T15:00:31.200Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "STF forma maioria para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+      "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-06T14:28:53.000Z",
+      "resumo": "O STF formou maioria para validar a Lei da Dosimetria, que pode reduzir penas de Bolsonaro e outros condenados, com votação remota do ministro Flávio Dino.",
+      "porQueImporta": "A decisão do STF sobre a Lei da Dosimetria pode alterar penas de políticos, impactando a confiança no sistema jurídico e na estabilidade política.",
+      "nota": 9
+    },
+    {
+      "titulo": "Por que seu salário cresce menos quando a economia está fraca? Entenda",
+      "url": "https://exame.com/invest/minhas-financas/por-que-seu-salario-cresce-menos-quando-a-economia-esta-fraca-entenda/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-06T11:54:57.000Z",
+      "resumo": "O artigo explica que, quando a economia está fraca, os salários crescem menos, pois o ritmo econômico de 2026 influencia o reajuste previsto para 2028, refletindo a inflação.",
+      "porQueImporta": "Entender como a inflação afeta reajustes salariais ajuda trabalhadores a planejar finanças e negociar salários mais justos.",
+      "nota": 8
+    },
+    {
+      "titulo": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-06T08:00:01.000Z",
+      "resumo": "O texto relata como a crise no Paraguai impacta os planos de brasileiros que vivem no país, citando o caso de Ueno Bank e a situação de Santiago Peña.",
+      "porQueImporta": "A crise no Paraguai pode afetar a migração e os negócios de brasileiros que vivem lá, influenciando decisões de retorno ou permanência.",
+      "nota": 7
+    }
+  ]
+}

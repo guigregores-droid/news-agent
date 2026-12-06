@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 06/12/2026, 08:42 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 06/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading
+## 1. STF forma maioria para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro
 
-A Bolsa de Nova York e o Nasdaq vão permitir negociações 23 horas por dia, cinco dias por semana, mudando a dinâmica de mercado.
+O STF formou maioria para validar a Lei da Dosimetria, que pode reduzir penas de Bolsonaro e outros condenados, com votação remota do ministro Flávio Dino.
 
-**Por que importa:** A extensão do horário de negociação pode alterar estratégias de investimento e liquidez nos mercados globais.
+**Por que importa:** A decisão do STF sobre a Lei da Dosimetria pode alterar penas de políticos, impactando a confiança no sistema jurídico e na estabilidade política.
 
-Nota 9/10 · NYT Business · 06/12/2026, 07:00 · [Ler matéria](https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html)
+Nota 9/10 · InfoMoney · 06/12/2026, 11:28 · [Ler matéria](https://www.infomoney.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro/)
 
-## 2. Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027
+## 2. Por que seu salário cresce menos quando a economia está fraca? Entenda
 
-A Real Investor destaca oito empresas com múltiplos de 6x lucro como oportunidades para 2027, ajustando a carteira após as eleições.
+O artigo explica que, quando a economia está fraca, os salários crescem menos, pois o ritmo econômico de 2026 influencia o reajuste previsto para 2028, refletindo a inflação.
 
-**Por que importa:** Indica oportunidades de investimento em empresas com preços atrativos em meio a juros altos e baixo crescimento econômico.
+**Por que importa:** Entender como a inflação afeta reajustes salariais ajuda trabalhadores a planejar finanças e negociar salários mais justos.
 
-Nota 8/10 · InfoMoney · 06/12/2026, 08:08 · [Ler matéria](https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/)
+Nota 8/10 · Exame · 06/12/2026, 08:54 · [Ler matéria](https://exame.com/invest/minhas-financas/por-que-seu-salario-cresce-menos-quando-a-economia-esta-fraca-entenda/)
 
-## 3. Nestlé prepara mudanças no programa de estágio, novos benefícios e reforça a capacitação em IA
+## 3. Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país
 
-A Nestlé Brasil planeja mudanças no programa de estágio, novos benefícios e reforça capacitação em IA para atrair e reter talentos em 2027.
+O texto relata como a crise no Paraguai impacta os planos de brasileiros que vivem no país, citando o caso de Ueno Bank e a situação de Santiago Peña.
 
-**Por que importa:** Mostra como uma grande empresa está investindo em IA para reter talentos, afetando o mercado de trabalho e inovação.
+**Por que importa:** A crise no Paraguai pode afetar a migração e os negócios de brasileiros que vivem lá, influenciando decisões de retorno ou permanência.
 
-Nota 7/10 · Exame · 06/12/2026, 05:01 · [Ler matéria](https://exame.com/carreira/nestle-prepara-mudancas-no-programa-de-estagio-novos-beneficios-e-reforca-a-capacitacao-em-ia/)
+Nota 7/10 · G1 Economia · 06/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml)
