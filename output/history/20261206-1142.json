@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-06T11:42:06.188Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+      "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-06T10:00:55.000Z",
+      "resumo": "A Bolsa de Nova York e o Nasdaq vão permitir negociações 23 horas por dia, cinco dias por semana, mudando a dinâmica de mercado.",
+      "porQueImporta": "A extensão do horário de negociação pode alterar estratégias de investimento e liquidez nos mercados globais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027",
+      "url": "https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-06T11:08:00.000Z",
+      "resumo": "A Real Investor destaca oito empresas com múltiplos de 6x lucro como oportunidades para 2027, ajustando a carteira após as eleições.",
+      "porQueImporta": "Indica oportunidades de investimento em empresas com preços atrativos em meio a juros altos e baixo crescimento econômico.",
+      "nota": 8
+    },
+    {
+      "titulo": "Nestlé prepara mudanças no programa de estágio, novos benefícios e reforça a capacitação em IA",
+      "url": "https://exame.com/carreira/nestle-prepara-mudancas-no-programa-de-estagio-novos-beneficios-e-reforca-a-capacitacao-em-ia/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-06T08:01:02.000Z",
+      "resumo": "A Nestlé Brasil planeja mudanças no programa de estágio, novos benefícios e reforça capacitação em IA para atrair e reter talentos em 2027.",
+      "porQueImporta": "Mostra como uma grande empresa está investindo em IA para reter talentos, afetando o mercado de trabalho e inovação.",
+      "nota": 7
+    }
+  ]
+}

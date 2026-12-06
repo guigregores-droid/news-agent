@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 06/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 06/12/2026, 08:42 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Para onde vai o dinheiro dos bilionários? Veja regiões e investimentos preferidos
+## 1. Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading
 
-A fatia dos mais ricos dispostos a ampliar posição em ações de países desenvolvidos sobe pelo terceiro ano seguido, enquanto Europa perde apelo e América do Norte consolida liderança.
+A Bolsa de Nova York e o Nasdaq vão permitir negociações 23 horas por dia, cinco dias por semana, mudando a dinâmica de mercado.
 
-**Por que importa:** Os movimentos de investimento dos bilionários indicam tendências de mercado que afetam a alocação de recursos e a valorização de ativos globais.
+**Por que importa:** A extensão do horário de negociação pode alterar estratégias de investimento e liquidez nos mercados globais.
 
-Nota 9/10 · InfoMoney · 06/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/para-onde-vai-o-dinheiro-dos-bilionarios-veja-regioes-e-investimentos-preferidos/)
+Nota 9/10 · NYT Business · 06/12/2026, 07:00 · [Ler matéria](https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html)
 
-## 2. Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares
+## 2. Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027
 
-A Nvidia anuncia a volta de Jensen Huang ao comando da empresa, consolidando sua posição como uma das empresas de tecnologia mais influentes do mundo, com foco em microchips e computação.
+A Real Investor destaca oito empresas com múltiplos de 6x lucro como oportunidades para 2027, ajustando a carteira após as eleições.
 
-**Por que importa:** A ascensão da Nvidia como máquina de lucro avaliada em trilhões de dólares reflete a importância da tecnologia de chips para a economia global e o mercado de capitais.
+**Por que importa:** Indica oportunidades de investimento em empresas com preços atrativos em meio a juros altos e baixo crescimento econômico.
 
-Nota 9/10 · G1 Economia · 06/12/2026, 03:00 · [Ler matéria](https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml)
+Nota 8/10 · InfoMoney · 06/12/2026, 08:08 · [Ler matéria](https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/)
 
-## 3. Americanos mais velhos aproveitam dólar forte e aumentam compras de luxo na Europa
+## 3. Nestlé prepara mudanças no programa de estágio, novos benefícios e reforça a capacitação em IA
 
-A geração que possui mais da metade da riqueza dos Estados Unidos está aproveitando o dólar forte para gastar na Europa, impulsionando a demanda por produtos de luxo.
+A Nestlé Brasil planeja mudanças no programa de estágio, novos benefícios e reforça capacitação em IA para atrair e reter talentos em 2027.
 
-**Por que importa:** O dólar forte aumenta o poder de compra de americanos na Europa, influenciando fluxos de capital e preços de bens de luxo.
+**Por que importa:** Mostra como uma grande empresa está investindo em IA para reter talentos, afetando o mercado de trabalho e inovação.
 
-Nota 8/10 · InfoMoney · 06/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/americanos-mais-velhos-aproveitam-dolar-forte-e-aumentam-compras-de-luxo-na-europa/)
+Nota 7/10 · Exame · 06/12/2026, 05:01 · [Ler matéria](https://exame.com/carreira/nestle-prepara-mudancas-no-programa-de-estagio-novos-beneficios-e-reforca-a-capacitacao-em-ia/)

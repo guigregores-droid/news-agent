@@ -1,3 +1,3 @@
-{"t":"2026-12-06T09:00:35.988Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-06T09:00:37.032Z","evento":"modelo","passo":1,"tokensEntrada":2746,"tokensSaida":360,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-06T09:00:37.034Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":8,\"nota\":9,\"porQueImporta\":\"Os movimentos de investimento dos bilionários indicam tendências de mercado que afetam a alocação de recursos e a valorização de ativos globais.\",\"resumo\":\"","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-06T11:42:05.554Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-06T11:42:06.185Z","evento":"modelo","passo":1,"tokensEntrada":2736,"tokensSaida":278,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-06T11:42:06.187Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":14,\"nota\":9,\"porQueImporta\":\"A extensão do horário de negociação pode alterar estratégias de investimento e liquidez nos mercados globais.\",\"resumo\":\"A Bolsa de Nova York e o Nasdaq vã","ok":true,"tamanhoResultado":19}
