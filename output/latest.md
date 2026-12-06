@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 06/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 06/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. People going without heating due to 'diabolical' price of oil
+## 1. Para onde vai o dinheiro dos bilionários? Veja regiões e investimentos preferidos
 
-Dados do conselho de consumo mostram que 500 litros de óleo de aquecimento residencial custam £485,36, refletindo um aumento drástico nos preços de energia.
+A fatia dos mais ricos dispostos a ampliar posição em ações de países desenvolvidos sobe pelo terceiro ano seguido, enquanto Europa perde apelo e América do Norte consolida liderança.
 
-**Por que importa:** O aumento extremo do preço do óleo de aquecimento afeta diretamente o custo de vida e pode pressionar a inflação doméstica.
+**Por que importa:** Os movimentos de investimento dos bilionários indicam tendências de mercado que afetam a alocação de recursos e a valorização de ativos globais.
 
-Nota 9/10 · BBC Business · 05/12/2026, 21:04 · [Ler matéria](https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · InfoMoney · 06/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/para-onde-vai-o-dinheiro-dos-bilionarios-veja-regioes-e-investimentos-preferidos/)
 
-## 2. AI is changing the labor market — even if it’s not killing jobs
+## 2. Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares
 
-Embora a IA não tenha causado grandes perdas de empregos nos EUA, os dados indicam que está mudando processos de contratação, busca de emprego e a forma como os trabalhadores gastam seu tempo.
+A Nvidia anuncia a volta de Jensen Huang ao comando da empresa, consolidando sua posição como uma das empresas de tecnologia mais influentes do mundo, com foco em microchips e computação.
 
-**Por que importa:** A mudança no mercado de trabalho impulsionada pela IA pode alterar salários, demanda por habilidades e a estrutura de empregos nos EUA.
+**Por que importa:** A ascensão da Nvidia como máquina de lucro avaliada em trilhões de dólares reflete a importância da tecnologia de chips para a economia global e o mercado de capitais.
 
-Nota 8/10 · CNBC Economy · 05/12/2026, 10:00 · [Ler matéria](https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html)
+Nota 9/10 · G1 Economia · 06/12/2026, 03:00 · [Ler matéria](https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml)
 
-## 3. New Caps on Some Private Medicare Plans Shut Out Older Americans
+## 3. Americanos mais velhos aproveitam dólar forte e aumentam compras de luxo na Europa
 
-Novas limitações em alguns planos privados de Medicare impediram que pessoas se inscrevessem antes do prazo de matrícula, forçando-as a procurar opções alternativas.
+A geração que possui mais da metade da riqueza dos Estados Unidos está aproveitando o dólar forte para gastar na Europa, impulsionando a demanda por produtos de luxo.
 
-**Por que importa:** O fechamento de planos privados de Medicare pode forçar idosos a buscar alternativas mais caras ou menos adequadas, impactando saúde e finanças.
+**Por que importa:** O dólar forte aumenta o poder de compra de americanos na Europa, influenciando fluxos de capital e preços de bens de luxo.
 
-Nota 8/10 · NYT Business · 05/12/2026, 07:02 · [Ler matéria](https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html)
+Nota 8/10 · InfoMoney · 06/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/americanos-mais-velhos-aproveitam-dolar-forte-e-aumentam-compras-de-luxo-na-europa/)

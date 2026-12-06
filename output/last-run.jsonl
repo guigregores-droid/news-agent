@@ -1,3 +1,3 @@
-{"t":"2026-12-06T03:00:31.142Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-06T03:00:32.074Z","evento":"modelo","passo":1,"tokensEntrada":2724,"tokensSaida":344,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-06T03:00:32.076Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"O aumento extremo do preço do óleo de aquecimento afeta diretamente o custo de vida e pode pressionar a inflação doméstica.\",\"resumo\":\"Dados do conselho de ","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-06T09:00:35.988Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-06T09:00:37.032Z","evento":"modelo","passo":1,"tokensEntrada":2746,"tokensSaida":360,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-06T09:00:37.034Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":8,\"nota\":9,\"porQueImporta\":\"Os movimentos de investimento dos bilionários indicam tendências de mercado que afetam a alocação de recursos e a valorização de ativos globais.\",\"resumo\":\"","ok":true,"tamanhoResultado":19}

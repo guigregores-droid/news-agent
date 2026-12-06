@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-06T09:00:37.034Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Para onde vai o dinheiro dos bilionários? Veja regiões e investimentos preferidos",
+      "url": "https://www.infomoney.com.br/onde-investir/para-onde-vai-o-dinheiro-dos-bilionarios-veja-regioes-e-investimentos-preferidos/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-06T08:00:00.000Z",
+      "resumo": "A fatia dos mais ricos dispostos a ampliar posição em ações de países desenvolvidos sobe pelo terceiro ano seguido, enquanto Europa perde apelo e América do Norte consolida liderança.",
+      "porQueImporta": "Os movimentos de investimento dos bilionários indicam tendências de mercado que afetam a alocação de recursos e a valorização de ativos globais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-06T06:00:00.000Z",
+      "resumo": "A Nvidia anuncia a volta de Jensen Huang ao comando da empresa, consolidando sua posição como uma das empresas de tecnologia mais influentes do mundo, com foco em microchips e computação.",
+      "porQueImporta": "A ascensão da Nvidia como máquina de lucro avaliada em trilhões de dólares reflete a importância da tecnologia de chips para a economia global e o mercado de capitais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Americanos mais velhos aproveitam dólar forte e aumentam compras de luxo na Europa",
+      "url": "https://www.infomoney.com.br/business/global/americanos-mais-velhos-aproveitam-dolar-forte-e-aumentam-compras-de-luxo-na-europa/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-06T08:00:00.000Z",
+      "resumo": "A geração que possui mais da metade da riqueza dos Estados Unidos está aproveitando o dólar forte para gastar na Europa, impulsionando a demanda por produtos de luxo.",
+      "porQueImporta": "O dólar forte aumenta o poder de compra de americanos na Europa, influenciando fluxos de capital e preços de bens de luxo.",
+      "nota": 8
+    }
+  ]
+}
