@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 07/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 07/12/2026, 10:04 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dow Jones Futuro cai no início de semana marcada por decisão do Fed
+## 1. Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas
 
-O Dow Jones Futuro caiu no início da semana após a expectativa de elevação de 0,25 ponto percentual na taxa básica de juros pelo Fed, sinalizando impacto nos mercados globais.
+O governo pode apresentar uma nova etapa do pacote de ajuste fiscal que limitará o aumento real dos gastos públicos federais em 2% e proibirá novas vinculações de receitas.
 
-**Por que importa:** A decisão do Fed influencia diretamente a taxa de juros no Brasil, afetando empréstimos, investimentos e inflação.
+**Por que importa:** A nova etapa do ajuste fiscal pode limitar o crescimento dos gastos públicos e influenciar a inflação e o mercado de capitais.
 
-Nota 9/10 · InfoMoney · 07/12/2026, 05:29 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/)
+Nota 9/10 · G1 Economia · 07/12/2026, 09:25 · [Ler matéria](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/07/nova-etapa-do-ajuste-fiscal-vai-limitar-aumento-real-de-gastos-em-2percent-e-proibir-novas-vinculacoes-de-receitas.ghtml)
 
-## 2. PEC do ajuste fiscal, Focus e PIB europeu: o que move o mercado
+## 2. As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace
 
-O governo deve enviar ao Senado nova etapa do ajuste fiscal; o Boletim Focus mostra projeções do mercado à véspera da decisão do Copom.
+O presidente do Fed, Kevin M. Warsh, sinaliza que o banco pode aumentar as taxas novamente, gerando debate sobre o ritmo de 2027.
 
-**Por que importa:** O ajuste fiscal e o Focus determinam a política monetária e o cenário econômico brasileiro, afetando empresas e consumidores.
+**Por que importa:** As decisões de taxa de juros do Fed afetam a inflação, o câmbio e os mercados globais, impactando diretamente a economia brasileira.
 
-Nota 8/10 · Exame · 07/12/2026, 02:12 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/)
+Nota 9/10 · NYT Business · 07/12/2026, 07:03 · [Ler matéria](https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html)
 
-## 3. India wants to be a chip powerhouse. What's standing in its way?
+## 3. PIX bate novo recorde e registra 330,5 milhões de transações em um dia
 
-A Índia quer se tornar potência de chips, mas enfrenta obstáculos que podem atrasar a competição com Taiwan e Coreia do Sul.
+O Banco Central informou que o volume diário de transações feitas pelo PIX atingiu 330,5 milhões em um dia, um novo recorde.
 
-**Por que importa:** O avanço da indústria de chips na Índia pode alterar a cadeia global de tecnologia e influenciar preços e competitividade no Brasil.
+**Por que importa:** O recorde de transações pelo PIX reflete a adoção de pagamentos digitais e pode impactar a liquidez e a eficiência do sistema financeiro.
 
-Nota 7/10 · BBC Business · 06/12/2026, 21:28 · [Ler matéria](https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss)
+Nota 8/10 · G1 Economia · 07/12/2026, 09:13 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml)

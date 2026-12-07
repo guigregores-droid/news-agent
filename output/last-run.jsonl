@@ -1,3 +1,3 @@
-{"t":"2026-12-07T09:00:30.718Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-07T09:00:31.604Z","evento":"modelo","passo":1,"tokensEntrada":2729,"tokensSaida":324,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-07T09:00:31.608Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A decisão do Fed influencia diretamente a taxa de juros no Brasil, afetando empréstimos, investimentos e inflação.\",\"resumo\":\"O Dow Jones Futuro caiu no iní","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-07T13:04:08.080Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-07T13:04:09.090Z","evento":"modelo","passo":1,"tokensEntrada":2693,"tokensSaida":338,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-07T13:04:09.093Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":11,\"nota\":9,\"porQueImporta\":\"A nova etapa do ajuste fiscal pode limitar o crescimento dos gastos públicos e influenciar a inflação e o mercado de capitais.\",\"resumo\":\"O governo pode ap","ok":true,"tamanhoResultado":19}

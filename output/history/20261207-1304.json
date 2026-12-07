@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-07T13:04:09.093Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas",
+      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/07/nova-etapa-do-ajuste-fiscal-vai-limitar-aumento-real-de-gastos-em-2percent-e-proibir-novas-vinculacoes-de-receitas.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-07T12:25:58.000Z",
+      "resumo": "O governo pode apresentar uma nova etapa do pacote de ajuste fiscal que limitará o aumento real dos gastos públicos federais em 2% e proibirá novas vinculações de receitas.",
+      "porQueImporta": "A nova etapa do ajuste fiscal pode limitar o crescimento dos gastos públicos e influenciar a inflação e o mercado de capitais.",
+      "nota": 9
+    },
+    {
+      "titulo": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-07T10:03:01.000Z",
+      "resumo": "O presidente do Fed, Kevin M. Warsh, sinaliza que o banco pode aumentar as taxas novamente, gerando debate sobre o ritmo de 2027.",
+      "porQueImporta": "As decisões de taxa de juros do Fed afetam a inflação, o câmbio e os mercados globais, impactando diretamente a economia brasileira.",
+      "nota": 9
+    },
+    {
+      "titulo": "PIX bate novo recorde e registra 330,5 milhões de transações em um dia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-07T12:13:54.000Z",
+      "resumo": "O Banco Central informou que o volume diário de transações feitas pelo PIX atingiu 330,5 milhões em um dia, um novo recorde.",
+      "porQueImporta": "O recorde de transações pelo PIX reflete a adoção de pagamentos digitais e pode impactar a liquidez e a eficiência do sistema financeiro.",
+      "nota": 8
+    }
+  ]
+}
