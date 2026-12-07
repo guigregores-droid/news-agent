@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-07T15:00:33.981Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Ibovespa avança com mercado atento a mais detalhes sobre novo pacote de ajuste fiscal",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-07T14:50:38.000Z",
+      "resumo": "O Ibovespa avançou enquanto o mercado aguarda detalhes de um novo pacote de ajuste fiscal que pode gerar entre R$ 50 e R$ 80 bilhões por ano.",
+      "porQueImporta": "Impacto direto no mercado acionário brasileiro e na economia nacional.",
+      "nota": 9
+    },
+    {
+      "titulo": "Bilionário brasileiro Eduardo Saverin e Jeff Bezos recebem aval para comprar participação no Liverpool",
+      "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/liverpool-saverin-bezzos.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-07T14:23:35.000Z",
+      "resumo": "O bilionário brasileiro Eduardo Saverin e Jeff Bezos receberam autorização para comprar participação no Liverpool, aumentando a presença internacional no clube.",
+      "porQueImporta": "Entrada de capital estrangeiro e influência de bilionários no futebol brasileiro.",
+      "nota": 8
+    },
+    {
+      "titulo": "ChatGPT já movimenta US$ 3 bilhões em publicidade, diz OpenAI",
+      "url": "https://exame.com/marketing/chatgpt-ja-movimenta-us-3-bilhoes-em-publicidade-diz-openai/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-07T11:56:35.000Z",
+      "resumo": "A OpenAI reporta que o ChatGPT já movimenta US$ 3 bilhões em publicidade, um salto em relação aos US$ 1 bilhão de agosto, e projeta alcançar US$ 53 bilhões em 2029.",
+      "porQueImporta": "Revela crescimento da monetização de IA e impacto em publicidade global.",
+      "nota": 7
+    }
+  ]
+}

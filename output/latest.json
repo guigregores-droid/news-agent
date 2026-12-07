@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-07T13:04:09.093Z",
+  "geradoEm": "2026-12-07T15:00:33.981Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas",
-      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/07/nova-etapa-do-ajuste-fiscal-vai-limitar-aumento-real-de-gastos-em-2percent-e-proibir-novas-vinculacoes-de-receitas.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-07T12:25:58.000Z",
-      "resumo": "O governo pode apresentar uma nova etapa do pacote de ajuste fiscal que limitará o aumento real dos gastos públicos federais em 2% e proibirá novas vinculações de receitas.",
-      "porQueImporta": "A nova etapa do ajuste fiscal pode limitar o crescimento dos gastos públicos e influenciar a inflação e o mercado de capitais.",
+      "titulo": "Ibovespa avança com mercado atento a mais detalhes sobre novo pacote de ajuste fiscal",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-07T14:50:38.000Z",
+      "resumo": "O Ibovespa avançou enquanto o mercado aguarda detalhes de um novo pacote de ajuste fiscal que pode gerar entre R$ 50 e R$ 80 bilhões por ano.",
+      "porQueImporta": "Impacto direto no mercado acionário brasileiro e na economia nacional.",
       "nota": 9
     },
     {
-      "titulo": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-      "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-07T10:03:01.000Z",
-      "resumo": "O presidente do Fed, Kevin M. Warsh, sinaliza que o banco pode aumentar as taxas novamente, gerando debate sobre o ritmo de 2027.",
-      "porQueImporta": "As decisões de taxa de juros do Fed afetam a inflação, o câmbio e os mercados globais, impactando diretamente a economia brasileira.",
-      "nota": 9
-    },
-    {
-      "titulo": "PIX bate novo recorde e registra 330,5 milhões de transações em um dia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml",
+      "titulo": "Bilionário brasileiro Eduardo Saverin e Jeff Bezos recebem aval para comprar participação no Liverpool",
+      "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/liverpool-saverin-bezzos.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-07T12:13:54.000Z",
-      "resumo": "O Banco Central informou que o volume diário de transações feitas pelo PIX atingiu 330,5 milhões em um dia, um novo recorde.",
-      "porQueImporta": "O recorde de transações pelo PIX reflete a adoção de pagamentos digitais e pode impactar a liquidez e a eficiência do sistema financeiro.",
+      "publicadoEm": "2026-12-07T14:23:35.000Z",
+      "resumo": "O bilionário brasileiro Eduardo Saverin e Jeff Bezos receberam autorização para comprar participação no Liverpool, aumentando a presença internacional no clube.",
+      "porQueImporta": "Entrada de capital estrangeiro e influência de bilionários no futebol brasileiro.",
       "nota": 8
+    },
+    {
+      "titulo": "ChatGPT já movimenta US$ 3 bilhões em publicidade, diz OpenAI",
+      "url": "https://exame.com/marketing/chatgpt-ja-movimenta-us-3-bilhoes-em-publicidade-diz-openai/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-07T11:56:35.000Z",
+      "resumo": "A OpenAI reporta que o ChatGPT já movimenta US$ 3 bilhões em publicidade, um salto em relação aos US$ 1 bilhão de agosto, e projeta alcançar US$ 53 bilhões em 2029.",
+      "porQueImporta": "Revela crescimento da monetização de IA e impacto em publicidade global.",
+      "nota": 7
     }
   ]
 }

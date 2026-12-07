@@ -1,3 +1,3 @@
-{"t":"2026-12-07T13:04:08.080Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-07T13:04:09.090Z","evento":"modelo","passo":1,"tokensEntrada":2693,"tokensSaida":338,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-07T13:04:09.093Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":11,\"nota\":9,\"porQueImporta\":\"A nova etapa do ajuste fiscal pode limitar o crescimento dos gastos públicos e influenciar a inflação e o mercado de capitais.\",\"resumo\":\"O governo pode ap","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-07T15:00:33.165Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-07T15:00:33.979Z","evento":"modelo","passo":1,"tokensEntrada":2715,"tokensSaida":269,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-07T15:00:33.981Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":9,\"nota\":9,\"porQueImporta\":\"Impacto direto no mercado acionário brasileiro e na economia nacional.\",\"resumo\":\"O Ibovespa avançou enquanto o mercado aguarda detalhes de um novo pacote d","ok":true,"tamanhoResultado":19}

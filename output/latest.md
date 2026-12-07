@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 07/12/2026, 10:04 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 07/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas
+## 1. Ibovespa avança com mercado atento a mais detalhes sobre novo pacote de ajuste fiscal
 
-O governo pode apresentar uma nova etapa do pacote de ajuste fiscal que limitará o aumento real dos gastos públicos federais em 2% e proibirá novas vinculações de receitas.
+O Ibovespa avançou enquanto o mercado aguarda detalhes de um novo pacote de ajuste fiscal que pode gerar entre R$ 50 e R$ 80 bilhões por ano.
 
-**Por que importa:** A nova etapa do ajuste fiscal pode limitar o crescimento dos gastos públicos e influenciar a inflação e o mercado de capitais.
+**Por que importa:** Impacto direto no mercado acionário brasileiro e na economia nacional.
 
-Nota 9/10 · G1 Economia · 07/12/2026, 09:25 · [Ler matéria](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/07/nova-etapa-do-ajuste-fiscal-vai-limitar-aumento-real-de-gastos-em-2percent-e-proibir-novas-vinculacoes-de-receitas.ghtml)
+Nota 9/10 · InfoMoney · 07/12/2026, 11:50 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/)
 
-## 2. As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace
+## 2. Bilionário brasileiro Eduardo Saverin e Jeff Bezos recebem aval para comprar participação no Liverpool
 
-O presidente do Fed, Kevin M. Warsh, sinaliza que o banco pode aumentar as taxas novamente, gerando debate sobre o ritmo de 2027.
+O bilionário brasileiro Eduardo Saverin e Jeff Bezos receberam autorização para comprar participação no Liverpool, aumentando a presença internacional no clube.
 
-**Por que importa:** As decisões de taxa de juros do Fed afetam a inflação, o câmbio e os mercados globais, impactando diretamente a economia brasileira.
+**Por que importa:** Entrada de capital estrangeiro e influência de bilionários no futebol brasileiro.
 
-Nota 9/10 · NYT Business · 07/12/2026, 07:03 · [Ler matéria](https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html)
+Nota 8/10 · G1 Economia · 07/12/2026, 11:23 · [Ler matéria](https://g1.globo.com/economia/negocios/noticia/2026/12/07/liverpool-saverin-bezzos.ghtml)
 
-## 3. PIX bate novo recorde e registra 330,5 milhões de transações em um dia
+## 3. ChatGPT já movimenta US$ 3 bilhões em publicidade, diz OpenAI
 
-O Banco Central informou que o volume diário de transações feitas pelo PIX atingiu 330,5 milhões em um dia, um novo recorde.
+A OpenAI reporta que o ChatGPT já movimenta US$ 3 bilhões em publicidade, um salto em relação aos US$ 1 bilhão de agosto, e projeta alcançar US$ 53 bilhões em 2029.
 
-**Por que importa:** O recorde de transações pelo PIX reflete a adoção de pagamentos digitais e pode impactar a liquidez e a eficiência do sistema financeiro.
+**Por que importa:** Revela crescimento da monetização de IA e impacto em publicidade global.
 
-Nota 8/10 · G1 Economia · 07/12/2026, 09:13 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml)
+Nota 7/10 · Exame · 07/12/2026, 08:56 · [Ler matéria](https://exame.com/marketing/chatgpt-ja-movimenta-us-3-bilhoes-em-publicidade-diz-openai/)
