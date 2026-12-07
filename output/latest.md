@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 06/12/2026, 19:20 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 07/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda
+## 1. Wall Street's new 23-hour-a-day trading kicks off in Asia
 
-Nasdaq e NYSE Arca vão operar 23 horas por dia a partir deste domingo, ampliando o horário de negociação para atender à demanda global por ações americanas. A mudança pode reduzir a liquidez em períodos de menor atividade e aumentar os riscos de operar em horários fora do padrão.
+A Bolsa de Nova York agora opera 23 horas por dia, permitindo que investidores asiáticos negociem ações americanas durante seu expediente, ampliando a liquidez e a integração dos mercados.
 
-**Por que importa:** A ampliação do horário de negociação da Nasdaq e NYSE pode afetar a liquidez e os custos de transação para investidores brasileiros que operam em mercados globais.
+**Por que importa:** A ampliação do horário de negociação pode influenciar fluxos de capitais e volatilidade nos mercados globais, afetando investidores e empresas brasileiras.
 
-Nota 9/10 · InfoMoney · 06/12/2026, 15:44 · [Ler matéria](https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/)
+Nota 9/10 · BBC Business · 06/12/2026, 23:50 · [Ler matéria](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)
 
-## 2. Eisenkot anuncia que formará novo governo de minoria em Israel
+## 2. China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’
 
-Eisenkot anunciou que formará um novo governo de minoria em Israel. A decisão pode alterar a composição política do país e impactar relações comerciais e de investimento com parceiros internacionais.
+A China implementa um teste de sucessão de 3 trilhões de dólares para empreendedores, avaliando a transição de negócios e a promoção da ‘prosperidade comum’, com implicações para empresas de tecnologia e manufatura.
 
-**Por que importa:** A formação de um governo de minoria em Israel pode influenciar decisões de política externa e de investimento que afetam a economia brasileira.
+**Por que importa:** O teste de sucessão de empreendedores chineses pode alterar a dinâmica de investimento e inovação em empresas que influenciam cadeias globais, impactando a economia brasileira.
 
-Nota 8/10 · Exame · 06/12/2026, 13:59 · [Ler matéria](https://exame.com/mundo/eisenkot-anuncia-que-tem-votos-para-formar-novo-governo-em-israel/)
+Nota 8/10 · CNBC Economy · 06/12/2026, 21:52 · [Ler matéria](https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html)
 
-## 3. L’Oréal usa 100% de água reciclada em processos industriais e reduz custos de fábrica em SP
+## 3. Will more budget airlines go bankrupt and ticket prices go up?
 
-A fábrica da L’Oréal em São Paulo usa 100% de água reciclada em processos industriais, reaproveitando 60 milhões de litros por ano e reduzindo 37% nos gastos com a concessionária de abastecimento.
+Companhias aéreas enfrentam aumento de custos de combustível devido ao conflito no Oriente Médio, o que pode levar a falências de companhias de baixo custo e a elevação dos preços das passagens.
 
-**Por que importa:** A redução de custos operacionais da L’Oréal demonstra como práticas sustentáveis podem gerar economia significativa, servindo de modelo para empresas brasileiras.
+**Por que importa:** A crise de combustível pode elevar os preços de passagens e afetar a demanda por viagens, impactando setores de turismo e logística no Brasil.
 
-Nota 7/10 · Exame · 06/12/2026, 15:00 · [Ler matéria](https://exame.com/esg/loreal-usa-100-de-agua-reciclada-em-processos-industriais-e-reduz-custos-de-fabrica-em-sp/)
+Nota 7/10 · BBC Business · 06/12/2026, 21:05 · [Ler matéria](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)
