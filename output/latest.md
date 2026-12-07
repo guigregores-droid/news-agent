@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 07/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 07/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Wall Street's new 23-hour-a-day trading kicks off in Asia
+## 1. Dow Jones Futuro cai no início de semana marcada por decisão do Fed
 
-A Bolsa de Nova York agora opera 23 horas por dia, permitindo que investidores asiáticos negociem ações americanas durante seu expediente, ampliando a liquidez e a integração dos mercados.
+O Dow Jones Futuro caiu no início da semana após a expectativa de elevação de 0,25 ponto percentual na taxa básica de juros pelo Fed, sinalizando impacto nos mercados globais.
 
-**Por que importa:** A ampliação do horário de negociação pode influenciar fluxos de capitais e volatilidade nos mercados globais, afetando investidores e empresas brasileiras.
+**Por que importa:** A decisão do Fed influencia diretamente a taxa de juros no Brasil, afetando empréstimos, investimentos e inflação.
 
-Nota 9/10 · BBC Business · 06/12/2026, 23:50 · [Ler matéria](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · InfoMoney · 07/12/2026, 05:29 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/)
 
-## 2. China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’
+## 2. PEC do ajuste fiscal, Focus e PIB europeu: o que move o mercado
 
-A China implementa um teste de sucessão de 3 trilhões de dólares para empreendedores, avaliando a transição de negócios e a promoção da ‘prosperidade comum’, com implicações para empresas de tecnologia e manufatura.
+O governo deve enviar ao Senado nova etapa do ajuste fiscal; o Boletim Focus mostra projeções do mercado à véspera da decisão do Copom.
 
-**Por que importa:** O teste de sucessão de empreendedores chineses pode alterar a dinâmica de investimento e inovação em empresas que influenciam cadeias globais, impactando a economia brasileira.
+**Por que importa:** O ajuste fiscal e o Focus determinam a política monetária e o cenário econômico brasileiro, afetando empresas e consumidores.
 
-Nota 8/10 · CNBC Economy · 06/12/2026, 21:52 · [Ler matéria](https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html)
+Nota 8/10 · Exame · 07/12/2026, 02:12 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/)
 
-## 3. Will more budget airlines go bankrupt and ticket prices go up?
+## 3. India wants to be a chip powerhouse. What's standing in its way?
 
-Companhias aéreas enfrentam aumento de custos de combustível devido ao conflito no Oriente Médio, o que pode levar a falências de companhias de baixo custo e a elevação dos preços das passagens.
+A Índia quer se tornar potência de chips, mas enfrenta obstáculos que podem atrasar a competição com Taiwan e Coreia do Sul.
 
-**Por que importa:** A crise de combustível pode elevar os preços de passagens e afetar a demanda por viagens, impactando setores de turismo e logística no Brasil.
+**Por que importa:** O avanço da indústria de chips na Índia pode alterar a cadeia global de tecnologia e influenciar preços e competitividade no Brasil.
 
-Nota 7/10 · BBC Business · 06/12/2026, 21:05 · [Ler matéria](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)
+Nota 7/10 · BBC Business · 06/12/2026, 21:28 · [Ler matéria](https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss)

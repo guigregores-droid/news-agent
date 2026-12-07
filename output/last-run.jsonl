@@ -1,5 +1,3 @@
-{"t":"2026-12-07T03:00:34.620Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-07T03:00:35.235Z","evento":"modelo","passo":1,"tokensEntrada":2716,"tokensSaida":71,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-07T03:00:35.367Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":2}","ok":true,"tamanhoResultado":2526}
-{"t":"2026-12-07T03:00:35.976Z","evento":"modelo","passo":2,"tokensEntrada":3457,"tokensSaida":326,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-07T03:00:35.977Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A ampliação do horário de negociação pode influenciar fluxos de capitais e volatilidade nos mercados globais, afetando investidores e empresas brasileiras.\"","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-07T09:00:30.718Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-07T09:00:31.604Z","evento":"modelo","passo":1,"tokensEntrada":2729,"tokensSaida":324,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-07T09:00:31.608Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A decisão do Fed influencia diretamente a taxa de juros no Brasil, afetando empréstimos, investimentos e inflação.\",\"resumo\":\"O Dow Jones Futuro caiu no iní","ok":true,"tamanhoResultado":19}
