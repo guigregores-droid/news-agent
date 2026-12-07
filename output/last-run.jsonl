@@ -1,3 +1,5 @@
-{"t":"2026-12-07T15:00:33.165Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-07T15:00:33.979Z","evento":"modelo","passo":1,"tokensEntrada":2715,"tokensSaida":269,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-07T15:00:33.981Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":9,\"nota\":9,\"porQueImporta\":\"Impacto direto no mercado acionário brasileiro e na economia nacional.\",\"resumo\":\"O Ibovespa avançou enquanto o mercado aguarda detalhes de um novo pacote d","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-07T21:00:29.147Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-07T21:00:29.943Z","evento":"tool_use_failed","passo":1}
+{"t":"2026-12-07T21:00:30.526Z","evento":"tool_use_failed","passo":2}
+{"t":"2026-12-07T21:00:38.340Z","evento":"modelo","passo":3,"tokensEntrada":2898,"tokensSaida":299,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-07T21:00:38.342Z","evento":"ferramenta","passo":3,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"O pacote fiscal afeta diretamente a carga tributária e os gastos públicos, impactando a inflação e o poder de compra dos brasileiros.\",\"resumo\":\"O governo f","ok":true,"tamanhoResultado":19}

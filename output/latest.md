@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 07/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 07/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Ibovespa avança com mercado atento a mais detalhes sobre novo pacote de ajuste fiscal
+## 1. Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo
 
-O Ibovespa avançou enquanto o mercado aguarda detalhes de um novo pacote de ajuste fiscal que pode gerar entre R$ 50 e R$ 80 bilhões por ano.
+O governo federal anunciou um novo pacote fiscal que propõe cortar 30% nas emendas parlamentares e 30% no fundo eleitoral, além de reduzir gastos públicos em R$ 100 bilhões.
 
-**Por que importa:** Impacto direto no mercado acionário brasileiro e na economia nacional.
+**Por que importa:** O pacote fiscal afeta diretamente a carga tributária e os gastos públicos, impactando a inflação e o poder de compra dos brasileiros.
 
-Nota 9/10 · InfoMoney · 07/12/2026, 11:50 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/)
+Nota 9/10 · G1 Economia · 07/12/2026, 17:44 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml)
 
-## 2. Bilionário brasileiro Eduardo Saverin e Jeff Bezos recebem aval para comprar participação no Liverpool
+## 2. Taxas do Tesouro apagam alívio do dia e sobem após anúncio de pacote fiscal
 
-O bilionário brasileiro Eduardo Saverin e Jeff Bezos receberam autorização para comprar participação no Liverpool, aumentando a presença internacional no clube.
+As taxas do Tesouro Nacional caíram até 26 pontos-base em relação à abertura, mas reabriram no fim da tarde acima do fechamento de sexta-feira após a apresentação de medidas do pacote fiscal.
 
-**Por que importa:** Entrada de capital estrangeiro e influência de bilionários no futebol brasileiro.
+**Por que importa:** As variações nas taxas do Tesouro influenciam o custo de empréstimos e o rendimento de investimentos de renda fixa no país.
 
-Nota 8/10 · G1 Economia · 07/12/2026, 11:23 · [Ler matéria](https://g1.globo.com/economia/negocios/noticia/2026/12/07/liverpool-saverin-bezzos.ghtml)
+Nota 8/10 · InfoMoney · 07/12/2026, 17:41 · [Ler matéria](https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-07122026/)
 
-## 3. ChatGPT já movimenta US$ 3 bilhões em publicidade, diz OpenAI
+## 3. Dólar hoje cai a R$ 5,69, longe da mínima do dia, após anúncio de proposta fiscal
 
-A OpenAI reporta que o ChatGPT já movimenta US$ 3 bilhões em publicidade, um salto em relação aos US$ 1 bilhão de agosto, e projeta alcançar US$ 53 bilhões em 2029.
+O dólar à vista encerrou a sessão com alta de 0,51%, cotado a R$5,7081, após anúncio de proposta fiscal que influenciou a moeda.
 
-**Por que importa:** Revela crescimento da monetização de IA e impacto em publicidade global.
+**Por que importa:** A cotação do dólar afeta importações, exportações e o custo de produtos importados, impactando a inflação e o poder de compra.
 
-Nota 7/10 · Exame · 07/12/2026, 08:56 · [Ler matéria](https://exame.com/marketing/chatgpt-ja-movimenta-us-3-bilhoes-em-publicidade-diz-openai/)
+Nota 7/10 · InfoMoney · 07/12/2026, 17:23 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/)
