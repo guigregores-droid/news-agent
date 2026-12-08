@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 07/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 08/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo
+## 1. The Fed's looming interest rate increase is the easy part. What comes next will be harder
 
-O governo federal anunciou um novo pacote fiscal que propõe cortar 30% nas emendas parlamentares e 30% no fundo eleitoral, além de reduzir gastos públicos em R$ 100 bilhões.
+O Fed está prestes a aumentar as taxas de juros, o que pode reduzir a inflação e influenciar o custo de empréstimos e investimentos nos EUA e no mundo.
 
-**Por que importa:** O pacote fiscal afeta diretamente a carga tributária e os gastos públicos, impactando a inflação e o poder de compra dos brasileiros.
+**Por que importa:** A decisão do Fed sobre juros afeta inflação, crédito e mercados globais, impactando o poder de compra e investimentos dos brasileiros.
 
-Nota 9/10 · G1 Economia · 07/12/2026, 17:44 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml)
+Nota 9/10 · CNBC Finance · 07/12/2026, 17:42 · [Ler matéria](https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html)
 
-## 2. Taxas do Tesouro apagam alívio do dia e sobem após anúncio de pacote fiscal
+## 2. Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões
 
-As taxas do Tesouro Nacional caíram até 26 pontos-base em relação à abertura, mas reabriram no fim da tarde acima do fechamento de sexta-feira após a apresentação de medidas do pacote fiscal.
+O governo apresentou um novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões, buscando equilibrar as contas e controlar a inflação.
 
-**Por que importa:** As variações nas taxas do Tesouro influenciam o custo de empréstimos e o rendimento de investimentos de renda fixa no país.
+**Por que importa:** O pacote de ajuste fiscal de R$ 100 bilhões visa reduzir gastos públicos, influenciando a economia brasileira, empregos e serviços públicos.
 
-Nota 8/10 · InfoMoney · 07/12/2026, 17:41 · [Ler matéria](https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-07122026/)
+Nota 8/10 · G1 Economia · 07/12/2026, 17:27 · [Ler matéria](https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml)
 
-## 3. Dólar hoje cai a R$ 5,69, longe da mínima do dia, após anúncio de proposta fiscal
+## 3. Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation
 
-O dólar à vista encerrou a sessão com alta de 0,51%, cotado a R$5,7081, após anúncio de proposta fiscal que influenciou a moeda.
+Tesla e SpaceX encerraram as negociações de fusão após divergência sobre avaliação, impedindo a consolidação que teria ampliado o império de Elon Musk.
 
-**Por que importa:** A cotação do dólar afeta importações, exportações e o custo de produtos importados, impactando a inflação e o poder de compra.
+**Por que importa:** A desistência da fusão entre Tesla e SpaceX pode alterar o panorama de inovação e investimento em tecnologia, afetando setores de energia e transporte.
 
-Nota 7/10 · InfoMoney · 07/12/2026, 17:23 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/)
+Nota 8/10 · NYT Business · 07/12/2026, 20:32 · [Ler matéria](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html)

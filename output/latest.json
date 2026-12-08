@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-07T21:00:38.342Z",
+  "geradoEm": "2026-12-08T03:00:29.499Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-07T20:44:42.000Z",
-      "resumo": "O governo federal anunciou um novo pacote fiscal que propõe cortar 30% nas emendas parlamentares e 30% no fundo eleitoral, além de reduzir gastos públicos em R$ 100 bilhões.",
-      "porQueImporta": "O pacote fiscal afeta diretamente a carga tributária e os gastos públicos, impactando a inflação e o poder de compra dos brasileiros.",
+      "titulo": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-07T20:42:19.000Z",
+      "resumo": "O Fed está prestes a aumentar as taxas de juros, o que pode reduzir a inflação e influenciar o custo de empréstimos e investimentos nos EUA e no mundo.",
+      "porQueImporta": "A decisão do Fed sobre juros afeta inflação, crédito e mercados globais, impactando o poder de compra e investimentos dos brasileiros.",
       "nota": 9
     },
     {
-      "titulo": "Taxas do Tesouro apagam alívio do dia e sobem após anúncio de pacote fiscal",
-      "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-07122026/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-07T20:41:45.000Z",
-      "resumo": "As taxas do Tesouro Nacional caíram até 26 pontos-base em relação à abertura, mas reabriram no fim da tarde acima do fechamento de sexta-feira após a apresentação de medidas do pacote fiscal.",
-      "porQueImporta": "As variações nas taxas do Tesouro influenciam o custo de empréstimos e o rendimento de investimentos de renda fixa no país.",
+      "titulo": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
+      "url": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-07T20:27:34.000Z",
+      "resumo": "O governo apresentou um novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões, buscando equilibrar as contas e controlar a inflação.",
+      "porQueImporta": "O pacote de ajuste fiscal de R$ 100 bilhões visa reduzir gastos públicos, influenciando a economia brasileira, empregos e serviços públicos.",
       "nota": 8
     },
     {
-      "titulo": "Dólar hoje cai a R$ 5,69, longe da mínima do dia, após anúncio de proposta fiscal",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-07T20:23:48.000Z",
-      "resumo": "O dólar à vista encerrou a sessão com alta de 0,51%, cotado a R$5,7081, após anúncio de proposta fiscal que influenciou a moeda.",
-      "porQueImporta": "A cotação do dólar afeta importações, exportações e o custo de produtos importados, impactando a inflação e o poder de compra.",
-      "nota": 7
+      "titulo": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-07T23:32:54.000Z",
+      "resumo": "Tesla e SpaceX encerraram as negociações de fusão após divergência sobre avaliação, impedindo a consolidação que teria ampliado o império de Elon Musk.",
+      "porQueImporta": "A desistência da fusão entre Tesla e SpaceX pode alterar o panorama de inovação e investimento em tecnologia, afetando setores de energia e transporte.",
+      "nota": 8
     }
   ]
 }
