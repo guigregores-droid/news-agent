@@ -1,3 +1,3 @@
-{"t":"2026-12-08T09:00:27.694Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-08T09:00:28.502Z","evento":"modelo","passo":1,"tokensEntrada":2771,"tokensSaida":266,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-08T09:00:28.504Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":9,\"nota\":9,\"porQueImporta\":\"O pacote fiscal influencia decisões de investimento e a confiança do mercado brasileiro.\",\"resumo\":\"O mercado aprovou e rejeitou pontos do novo pacote de aj","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-08T15:00:33.670Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-08T15:00:34.576Z","evento":"modelo","passo":1,"tokensEntrada":2704,"tokensSaida":349,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-08T15:00:34.579Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"O desempenho do mercado acionário e o aumento do déficit comercial afetam investidores, empresas e a política monetária brasileira.\",\"resumo\":\"O índice FTSE","ok":true,"tamanhoResultado":19}

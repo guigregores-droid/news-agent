@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-08T09:00:28.504Z",
+  "geradoEm": "2026-12-08T15:00:34.579Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "O que o mercado aprovou e o que rejeitou no novo pacote de ajuste fiscal do governo",
-      "url": "https://www.infomoney.com.br/mercados/o-que-o-mercado-aprovou-e-o-que-rejeitou-no-novo-pacote-de-ajuste-fiscal-do-governo/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-08T08:00:00.000Z",
-      "resumo": "O mercado aprovou e rejeitou pontos do novo pacote de ajuste fiscal do governo, gerando incertezas sobre sua execução.",
-      "porQueImporta": "O pacote fiscal influencia decisões de investimento e a confiança do mercado brasileiro.",
+      "titulo": "FTSE 100 hits new all-time high; US trade deficit widens – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-08T14:48:48.000Z",
+      "resumo": "O índice FTSE 100 atingiu novo recorde histórico enquanto o déficit comercial dos EUA se amplia, refletindo pressões inflacionárias e mudanças nas relações comerciais globais.",
+      "porQueImporta": "O desempenho do mercado acionário e o aumento do déficit comercial afetam investidores, empresas e a política monetária brasileira.",
       "nota": 9
     },
     {
-      "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-08T05:00:00.000Z",
-      "resumo": "O governo Lula propôs um imposto de 5% sobre a receita de big techs que atuam no Brasil, visando aumentar a arrecadação e fiscalizar o setor.",
-      "porQueImporta": "Um imposto sobre big techs pode alterar a estrutura de receita das empresas e impactar preços e serviços no Brasil.",
+      "titulo": "Varejo patina com juros altos e crédito caro; sem bets, só alimentos crescem",
+      "url": "https://www.infomoney.com.br/economia/vendas-do-varejo-outubro-ibge-supermercados/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-08T14:39:11.000Z",
+      "resumo": "O varejo brasileiro sofre com juros altos e crédito caro, com queda nas vendas de veículos e construção, enquanto alimentos continuam crescendo graças a transferências de renda e ao veto às apostas.",
+      "porQueImporta": "A elevação dos juros e do custo do crédito impacta diretamente o consumo, a produção e o emprego no Brasil.",
       "nota": 8
     },
     {
-      "titulo": "Futuros de Nova York sobem com recuperação das ações de tecnologia antes do Fed",
-      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-com-recuperacao-das-acoes-de-tecnologia-antes-do-fed/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-08T08:46:47.000Z",
-      "resumo": "Futuros de Nova York sobem com recuperação das ações de tecnologia antes do Fed, indicando otimismo em relação à política monetária e ao setor de IA.",
-      "porQueImporta": "Os preços futuros de NY refletem expectativas sobre a política monetária americana e a recuperação tecnológica, afetando mercados globais.",
+      "titulo": "Entidades veem perdas para Educação com medida do pacote fiscal; governo aponta impacto de R$ 32 bilhões até 2030",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/entidades-veem-perdas-para-a-educacao-com-medida-do-pacote-fiscal-governo-aponta-impacto-de-r-32-bilhoes-ate-2030.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-08T14:37:48.000Z",
+      "resumo": "Entidades educacionais apontam perdas de R$ 32 bilhões até 2030 devido a medidas do pacote fiscal, afetando investimentos em infraestrutura e programas educacionais.",
+      "porQueImporta": "As perdas previstas para a educação influenciam a qualidade do ensino e a distribuição de recursos públicos no país.",
       "nota": 7
     }
   ]
