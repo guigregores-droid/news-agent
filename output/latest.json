@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-08T03:00:29.499Z",
+  "geradoEm": "2026-12-08T04:13:40.915Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-07T20:42:19.000Z",
-      "resumo": "O Fed está prestes a aumentar as taxas de juros, o que pode reduzir a inflação e influenciar o custo de empréstimos e investimentos nos EUA e no mundo.",
-      "porQueImporta": "A decisão do Fed sobre juros afeta inflação, crédito e mercados globais, impactando o poder de compra e investimentos dos brasileiros.",
+      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-08T03:00:00.000Z",
+      "resumo": "O governo Lula anunciou um novo pacote de ações para equilibrar a dívida pública, com foco em produtores rurais, bancos e Big Techs, que podem pagar mais impostos.",
+      "porQueImporta": "O ajuste fiscal pode alterar a carga tributária sobre setores-chave, influenciando consumo e investimento.",
       "nota": 9
     },
     {
-      "titulo": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
-      "url": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-07T20:27:34.000Z",
-      "resumo": "O governo apresentou um novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões, buscando equilibrar as contas e controlar a inflação.",
-      "porQueImporta": "O pacote de ajuste fiscal de R$ 100 bilhões visa reduzir gastos públicos, influenciando a economia brasileira, empregos e serviços públicos.",
+      "titulo": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-07T21:16:30.000Z",
+      "resumo": "As ações da Nvidia caíram após a divulgação de falhas internas de controle financeiro relacionadas ao escândalo de afeto de Jensen Huang, atrasando a entrega de relatórios financeiros.",
+      "porQueImporta": "A queda nas ações da Nvidia pode refletir riscos regulatórios e de governança que afetam investidores e o setor de tecnologia.",
       "nota": 8
     },
     {
-      "titulo": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
-      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-07T23:32:54.000Z",
-      "resumo": "Tesla e SpaceX encerraram as negociações de fusão após divergência sobre avaliação, impedindo a consolidação que teria ampliado o império de Elon Musk.",
-      "porQueImporta": "A desistência da fusão entre Tesla e SpaceX pode alterar o panorama de inovação e investimento em tecnologia, afetando setores de energia e transporte.",
-      "nota": 8
+      "titulo": "UK Treasury to scrap paper shares held by 1m investors",
+      "url": "https://www.theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-07T13:36:47.000Z",
+      "resumo": "O Tesouro britânico planeja eliminar papéis de papel de 1 milhão de investidores em 2027, como parte de uma iniciativa de modernização dos mercados financeiros.",
+      "porQueImporta": "A eliminação de papéis de papel reduzirá custos de transação e modernizará o mercado financeiro britânico, impactando investidores e empresas.",
+      "nota": 7
     }
   ]
 }

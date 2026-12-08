@@ -1,3 +1,3 @@
-{"t":"2026-12-08T03:00:28.752Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-08T03:00:29.496Z","evento":"modelo","passo":1,"tokensEntrada":2636,"tokensSaida":289,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-08T03:00:29.499Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":21,\"nota\":9,\"porQueImporta\":\"A decisão do Fed sobre juros afeta inflação, crédito e mercados globais, impactando o poder de compra e investimentos dos brasileiros.\",\"resumo\":\"O Fed est","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-08T04:13:40.124Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-08T04:13:40.912Z","evento":"modelo","passo":1,"tokensEntrada":2686,"tokensSaida":302,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-08T04:13:40.915Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O ajuste fiscal pode alterar a carga tributária sobre setores-chave, influenciando consumo e investimento.\",\"resumo\":\"O governo Lula anunciou um novo pacote","ok":true,"tamanhoResultado":19}
