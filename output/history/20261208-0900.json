@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-08T09:00:28.504Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "O que o mercado aprovou e o que rejeitou no novo pacote de ajuste fiscal do governo",
+      "url": "https://www.infomoney.com.br/mercados/o-que-o-mercado-aprovou-e-o-que-rejeitou-no-novo-pacote-de-ajuste-fiscal-do-governo/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-08T08:00:00.000Z",
+      "resumo": "O mercado aprovou e rejeitou pontos do novo pacote de ajuste fiscal do governo, gerando incertezas sobre sua execução.",
+      "porQueImporta": "O pacote fiscal influencia decisões de investimento e a confiança do mercado brasileiro.",
+      "nota": 9
+    },
+    {
+      "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-08T05:00:00.000Z",
+      "resumo": "O governo Lula propôs um imposto de 5% sobre a receita de big techs que atuam no Brasil, visando aumentar a arrecadação e fiscalizar o setor.",
+      "porQueImporta": "Um imposto sobre big techs pode alterar a estrutura de receita das empresas e impactar preços e serviços no Brasil.",
+      "nota": 8
+    },
+    {
+      "titulo": "Futuros de Nova York sobem com recuperação das ações de tecnologia antes do Fed",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-com-recuperacao-das-acoes-de-tecnologia-antes-do-fed/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-08T08:46:47.000Z",
+      "resumo": "Futuros de Nova York sobem com recuperação das ações de tecnologia antes do Fed, indicando otimismo em relação à política monetária e ao setor de IA.",
+      "porQueImporta": "Os preços futuros de NY refletem expectativas sobre a política monetária americana e a recuperação tecnológica, afetando mercados globais.",
+      "nota": 7
+    }
+  ]
+}
