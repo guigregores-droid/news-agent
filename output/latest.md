@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 08/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 08/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. FTSE 100 hits new all-time high; US trade deficit widens – business live
+## 1. Dólar fecha longe das máximas, mas sobe a R$ 5,72 em meio a críticas ao pacote fiscal
 
-O índice FTSE 100 atingiu novo recorde histórico enquanto o déficit comercial dos EUA se amplia, refletindo pressões inflacionárias e mudanças nas relações comerciais globais.
+O dólar fechou longe das máximas, mas subiu para R$ 5,72, em meio a críticas ao pacote fiscal e ajustes de posições antes das decisões de política monetária do Fed e do Copom.
 
-**Por que importa:** O desempenho do mercado acionário e o aumento do déficit comercial afetam investidores, empresas e a política monetária brasileira.
+**Por que importa:** O valor do dólar afeta importações, inflação e decisões de política monetária no Brasil.
 
-Nota 9/10 · The Guardian Business · 08/12/2026, 11:48 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates)
+Nota 9/10 · InfoMoney · 08/12/2026, 17:27 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/)
 
-## 2. Varejo patina com juros altos e crédito caro; sem bets, só alimentos crescem
+## 2. Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas
 
-O varejo brasileiro sofre com juros altos e crédito caro, com queda nas vendas de veículos e construção, enquanto alimentos continuam crescendo graças a transferências de renda e ao veto às apostas.
+O petróleo subiu com tensões no Oriente Médio e recuperação das importações chinesas, que superaram 12 milhões de barris por dia.
 
-**Por que importa:** A elevação dos juros e do custo do crédito impacta diretamente o consumo, a produção e o emprego no Brasil.
+**Por que importa:** A alta nas importações chinesas de petróleo pode influenciar preços de combustíveis e a balança comercial brasileira.
 
-Nota 8/10 · InfoMoney · 08/12/2026, 11:39 · [Ler matéria](https://www.infomoney.com.br/economia/vendas-do-varejo-outubro-ibge-supermercados/)
+Nota 8/10 · InfoMoney · 08/12/2026, 17:44 · [Ler matéria](https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-08122026/)
 
-## 3. Entidades veem perdas para Educação com medida do pacote fiscal; governo aponta impacto de R$ 32 bilhões até 2030
+## 3. Taxas dos DIs fecham em alta com desconfiança do mercado sobre pacote fiscal
 
-Entidades educacionais apontam perdas de R$ 32 bilhões até 2030 devido a medidas do pacote fiscal, afetando investimentos em infraestrutura e programas educacionais.
+As taxas dos DIs fecharam em alta devido à desconfiança do mercado sobre o pacote fiscal, que prevê limitação do crescimento das despesas em 1,8% e gatilhos para contenção de gastos caso haja aumento do endividamento.
 
-**Por que importa:** As perdas previstas para a educação influenciam a qualidade do ensino e a distribuição de recursos públicos no país.
+**Por que importa:** As taxas dos DIs refletem a confiança do mercado no pacote fiscal, impactando custos de financiamento e a economia real.
 
-Nota 7/10 · G1 Economia · 08/12/2026, 11:37 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/08/entidades-veem-perdas-para-a-educacao-com-medida-do-pacote-fiscal-governo-aponta-impacto-de-r-32-bilhoes-ate-2030.ghtml)
+Nota 8/10 · InfoMoney · 08/12/2026, 17:33 · [Ler matéria](https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/)
