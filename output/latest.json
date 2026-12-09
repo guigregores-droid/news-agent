@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-09T16:23:19.843Z",
+  "geradoEm": "2026-12-09T21:00:30.524Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Cosan anuncia venda de fatia da Rumo por R$ 3,4 bi: quem ganha e quais são os riscos?",
-      "url": "https://www.infomoney.com.br/mercados/cosan-anuncia-venda-de-fatia-da-rumo-por-r-34-bi-quem-ganha-e-quais-sao-os-riscos/",
+      "titulo": "Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic",
+      "url": "https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-09T16:13:00.000Z",
-      "resumo": "Cosan vende 10% da Rumo para a COFCO International por R$ 3,42 bilhões, reduzindo sua dívida em cerca de 27% e mantendo controle da operadora ferroviária.",
-      "porQueImporta": "A venda de participação da Cosan na Rumo reduz a dívida da holding, impactando o mercado de capitais e a governança corporativa no Brasil.",
+      "publicadoEm": "2026-12-09T20:45:01.000Z",
+      "resumo": "O Federal Reserve elevou a taxa de juros para a faixa de 4% a 4,25% ao ano e sinalizou mais aperto em 2027, limitando cortes futuros da Selic e impactando o mercado brasileiro.",
+      "porQueImporta": "A decisão do Fed influencia a taxa de juros brasileira, o câmbio e o crédito, afetando diretamente o custo de financiamento e a inflação no país.",
       "nota": 9
     },
     {
-      "titulo": "Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre o câmbio",
-      "url": "https://www.infomoney.com.br/mercados/opcoes-de-dolar-b3-cambio-2027/",
+      "titulo": "USDA inicia nova investigação sobre JBS e National Beef, da MBRF, diz WSJ",
+      "url": "https://www.infomoney.com.br/mercados/usda-inicia-nova-investigacao-sobre-jbs-e-national-beef-da-mbrf-diz-wsj/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-09T16:07:29.000Z",
-      "resumo": "TopGrafx identifica negociações recorrentes em opções de compra de dólar acima de R$ 6,20, além de contratos associados a cenários de queda da moeda, revelando expectativas de câmbio.",
-      "porQueImporta": "A movimentação de opções de dólar acima de R$ 6,20 indica expectativas de valorização do real, afetando investimentos e comércio exterior.",
+      "publicadoEm": "2026-12-09T20:55:07.000Z",
+      "resumo": "O USDA iniciou uma nova investigação sobre a JBS e a National Beef, focando em verificar o cumprimento da Lei de Abatedouros e Mercados de Gado de 1921, podendo levar a sanções e mudanças regulatórias.",
+      "porQueImporta": "A investigação dos frigoríficos JBS e National Beef pode alterar a competitividade e a regulação do setor de carnes no Brasil, com repercussões no comércio e na confiança dos investidores.",
       "nota": 8
     },
     {
-      "titulo": "Inadimplência recua ao menor nível desde abril de 2025, mas número de famílias endividadas volta a crescer",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/09/inadimplencia-pesquisa-endividamento-cnc.ghtml",
+      "titulo": "Cosan vende fatia da Rumo a gigante chinesa por R$ 3,42 bilhões; entenda o negócio",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-09T13:32:46.000Z",
-      "resumo": "A inadimplência recua ao menor nível desde abril de 2025, mas o número de famílias com dívidas a vencer voltou a crescer em novembro, indicando pressão sobre o consumo.",
-      "porQueImporta": "A queda na inadimplência e o aumento de famílias endividadas mostram a fragilidade do consumo doméstico, relevante para políticas de crédito e inflação.",
+      "publicadoEm": "2026-12-09T20:21:46.000Z",
+      "resumo": "A Cosan vendeu 10% da Rumo à gigante chinesa Cofco International Brasil por R$ 3,42 bilhões, fortalecendo a presença chinesa na infraestrutura de transporte ferroviário brasileiro.",
+      "porQueImporta": "A venda de participação da Rumo para a Cofco International Brasil representa um movimento estratégico de capitalização e pode influenciar a logística e os custos de transporte no Brasil.",
       "nota": 7
     }
   ]
