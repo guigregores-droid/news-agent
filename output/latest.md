@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 09/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 09/12/2026, 13:23 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Crédito rural despenca no Brasil, enquanto inadimplência atinge 9%, diz Serasa
+## 1. Cosan anuncia venda de fatia da Rumo por R$ 3,4 bi: quem ganha e quais são os riscos?
 
-O crédito rural despenca no Brasil, enquanto a inadimplência atinge 9%, segundo dados da Serasa. O cenário reflete efeitos de ciclos anteriores, com custos elevados e crédito mais restrito, pressionando o fluxo de caixa dos produtores.
+Cosan vende 10% da Rumo para a COFCO International por R$ 3,42 bilhões, reduzindo sua dívida em cerca de 27% e mantendo controle da operadora ferroviária.
 
-**Por que importa:** O declínio do crédito rural e o aumento da inadimplência afetam diretamente a produção agrícola e a economia do agronegócio, setores-chave da economia brasileira.
+**Por que importa:** A venda de participação da Cosan na Rumo reduz a dívida da holding, impactando o mercado de capitais e a governança corporativa no Brasil.
 
-Nota 9/10 · InfoMoney · 09/12/2026, 11:49 · [Ler matéria](https://www.infomoney.com.br/economia/credito-rural-despenca-no-brasil-enquanto-inadimplencia-atinge-9-diz-serasa/)
+Nota 9/10 · InfoMoney · 09/12/2026, 13:13 · [Ler matéria](https://www.infomoney.com.br/mercados/cosan-anuncia-venda-de-fatia-da-rumo-por-r-34-bi-quem-ganha-e-quais-sao-os-riscos/)
 
-## 2. Ministro Jorge Oliveira toma posse como presidente do TCU
+## 2. Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre o câmbio
 
-O ministro Jorge Oliveira toma posse como presidente do Tribunal de Contas da União (TCU). A nova liderança traz expectativas de maior rigor na fiscalização e controle dos gastos públicos.
+TopGrafx identifica negociações recorrentes em opções de compra de dólar acima de R$ 6,20, além de contratos associados a cenários de queda da moeda, revelando expectativas de câmbio.
 
-**Por que importa:** A posse de Jorge Oliveira como presidente do TCU fortalece o controle fiscal e a transparência na gestão pública, impactando a confiança dos investidores e a estabilidade institucional.
+**Por que importa:** A movimentação de opções de dólar acima de R$ 6,20 indica expectativas de valorização do real, afetando investimentos e comércio exterior.
 
-Nota 8/10 · G1 Economia · 09/12/2026, 11:04 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/09/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml)
+Nota 8/10 · InfoMoney · 09/12/2026, 13:07 · [Ler matéria](https://www.infomoney.com.br/mercados/opcoes-de-dolar-b3-cambio-2027/)
 
-## 3. Carros elétricos e híbridos já são 47% das vendas no DF; veja o ranking por estado
+## 3. Inadimplência recua ao menor nível desde abril de 2025, mas número de famílias endividadas volta a crescer
 
-Carros elétricos e híbridos já representam 47% das vendas de veículos leves novos no Distrito Federal. O ranking mostra que a maior parte dos veículos emplacados são eletrificados, refletindo a adoção crescente de mobilidade sustentável.
+A inadimplência recua ao menor nível desde abril de 2025, mas o número de famílias com dívidas a vencer voltou a crescer em novembro, indicando pressão sobre o consumo.
 
-**Por que importa:** O crescimento das vendas de carros elétricos e híbridos no DF indica avanço na transição energética e pode influenciar políticas de incentivo e infraestrutura de mobilidade sustentável no país.
+**Por que importa:** A queda na inadimplência e o aumento de famílias endividadas mostram a fragilidade do consumo doméstico, relevante para políticas de crédito e inflação.
 
-Nota 7/10 · G1 Economia · 09/12/2026, 10:44 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/09/ranking-eletricos-hibridos-por-estado.ghtml)
+Nota 7/10 · G1 Economia · 09/12/2026, 10:32 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/09/inadimplencia-pesquisa-endividamento-cnc.ghtml)

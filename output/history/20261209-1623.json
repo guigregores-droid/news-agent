@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-09T16:23:19.843Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Cosan anuncia venda de fatia da Rumo por R$ 3,4 bi: quem ganha e quais são os riscos?",
+      "url": "https://www.infomoney.com.br/mercados/cosan-anuncia-venda-de-fatia-da-rumo-por-r-34-bi-quem-ganha-e-quais-sao-os-riscos/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-09T16:13:00.000Z",
+      "resumo": "Cosan vende 10% da Rumo para a COFCO International por R$ 3,42 bilhões, reduzindo sua dívida em cerca de 27% e mantendo controle da operadora ferroviária.",
+      "porQueImporta": "A venda de participação da Cosan na Rumo reduz a dívida da holding, impactando o mercado de capitais e a governança corporativa no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre o câmbio",
+      "url": "https://www.infomoney.com.br/mercados/opcoes-de-dolar-b3-cambio-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-09T16:07:29.000Z",
+      "resumo": "TopGrafx identifica negociações recorrentes em opções de compra de dólar acima de R$ 6,20, além de contratos associados a cenários de queda da moeda, revelando expectativas de câmbio.",
+      "porQueImporta": "A movimentação de opções de dólar acima de R$ 6,20 indica expectativas de valorização do real, afetando investimentos e comércio exterior.",
+      "nota": 8
+    },
+    {
+      "titulo": "Inadimplência recua ao menor nível desde abril de 2025, mas número de famílias endividadas volta a crescer",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/inadimplencia-pesquisa-endividamento-cnc.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-09T13:32:46.000Z",
+      "resumo": "A inadimplência recua ao menor nível desde abril de 2025, mas o número de famílias com dívidas a vencer voltou a crescer em novembro, indicando pressão sobre o consumo.",
+      "porQueImporta": "A queda na inadimplência e o aumento de famílias endividadas mostram a fragilidade do consumo doméstico, relevante para políticas de crédito e inflação.",
+      "nota": 7
+    }
+  ]
+}
