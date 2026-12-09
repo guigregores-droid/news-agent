@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 09/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 09/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Última “Super Quarta” de 2026: como decisões de Fed e Copom podem afetar o mercado
+## 1. Crédito rural despenca no Brasil, enquanto inadimplência atinge 9%, diz Serasa
 
-A alta dos juros nos EUA e a manutenção da Selic já precificadas pelo mercado fazem investidores monitorar as sinalizações do Fed e do Copom para 2027.
+O crédito rural despenca no Brasil, enquanto a inadimplência atinge 9%, segundo dados da Serasa. O cenário reflete efeitos de ciclos anteriores, com custos elevados e crédito mais restrito, pressionando o fluxo de caixa dos produtores.
 
-**Por que importa:** As decisões do Fed e do Copom determinam a taxa de juros, afetando empréstimos, investimentos e a cotação do real.
+**Por que importa:** O declínio do crédito rural e o aumento da inadimplência afetam diretamente a produção agrícola e a economia do agronegócio, setores-chave da economia brasileira.
 
-Nota 9/10 · InfoMoney · 09/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/ultima-super-quarta-de-2026-como-as-decisoes-do-fed-e-do-copom-podem-afetar-mercado/)
+Nota 9/10 · InfoMoney · 09/12/2026, 11:49 · [Ler matéria](https://www.infomoney.com.br/economia/credito-rural-despenca-no-brasil-enquanto-inadimplencia-atinge-9-diz-serasa/)
 
-## 2. Superquarta com Fed em alta e Selic parada pode levar o dólar a R$ 5,80
+## 2. Ministro Jorge Oliveira toma posse como presidente do TCU
 
-Especialistas avaliam o impacto das decisões de juros no Brasil e nos EUA sobre a cotação da moeda americana.
+O ministro Jorge Oliveira toma posse como presidente do Tribunal de Contas da União (TCU). A nova liderança traz expectativas de maior rigor na fiscalização e controle dos gastos públicos.
 
-**Por que importa:** O cenário de juros pode elevar o dólar a R$5,80, impactando importações, inflação e poder de compra dos brasileiros.
+**Por que importa:** A posse de Jorge Oliveira como presidente do TCU fortalece o controle fiscal e a transparência na gestão pública, impactando a confiança dos investidores e a estabilidade institucional.
 
-Nota 8/10 · Exame · 09/12/2026, 02:00 · [Ler matéria](https://exame.com/invest/mercados/superquarta-com-fed-em-alta-e-selic-parada-pode-levar-o-dolar-a-r-580/)
+Nota 8/10 · G1 Economia · 09/12/2026, 11:04 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/09/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml)
 
-## 3. Presidente do BRB vai à Câmara do DF nesta quarta para explicar possível federalização do banco
+## 3. Carros elétricos e híbridos já são 47% das vendas no DF; veja o ranking por estado
 
-O presidente do Banco de Brasília (BRB), Nelson Antônio de Souza, deve se reunir na manhã desta quarta-feira (9) com deputados para explicar possível federalização do banco.
+Carros elétricos e híbridos já representam 47% das vendas de veículos leves novos no Distrito Federal. O ranking mostra que a maior parte dos veículos emplacados são eletrificados, refletindo a adoção crescente de mobilidade sustentável.
 
-**Por que importa:** A possível federalização do Banco de Brasília pode alterar a regulação e o controle das políticas monetárias regionais.
+**Por que importa:** O crescimento das vendas de carros elétricos e híbridos no DF indica avanço na transição energética e pode influenciar políticas de incentivo e infraestrutura de mobilidade sustentável no país.
 
-Nota 7/10 · G1 Economia · 09/12/2026, 00:02 · [Ler matéria](https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/presidente-do-brb-vai-a-camara-do-df-nesta-quarta-para-explicar-possivel-federalizacao-do-banco.ghtml)
+Nota 7/10 · G1 Economia · 09/12/2026, 10:44 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/09/ranking-eletricos-hibridos-por-estado.ghtml)
