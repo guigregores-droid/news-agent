@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 08/12/2026, 18:18 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 09/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA
+## 1. Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict
 
-O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, equivalente a 55% dos que declaram IR, segundo a CNA.
+O Fed deve aumentar as taxas em 25 pontos base, elevando o patamar para 4%–4,25%, em busca de conter a inflação que permanece acima da meta.
 
-**Por que importa:** O pacote fiscal pode alterar a carga tributária de mais de 500 mil produtores, afetando a economia rural e os preços ao consumidor.
+**Por que importa:** A decisão do Fed sobre taxas de juros influencia diretamente o custo de crédito, inflação e mercados financeiros no Brasil e globalmente.
 
-Nota 9/10 · G1 Economia · 08/12/2026, 17:55 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml)
+Nota 9/10 · CNBC Economy · 08/12/2026, 22:48 · [Ler matéria](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html)
 
-## 2. Peterson: Why this could be the last boring Fed meeting
+## 2. U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China
 
-O presidente do Fed, Peterson, indica que a próxima reunião pode ser a última sem grandes mudanças, sinalizando possível fim de políticas de aperto.
+Um executivo foi acusado de ajudar a Megaspeed a desviar chips Nvidia para a China, sendo a primeira ação criminal desde revelações sobre o CEO da Nvidia.
 
-**Por que importa:** Decisões do Fed influenciam juros, inflação e mercados globais, impactando investimentos e custo de crédito no Brasil.
+**Por que importa:** A acusação de desvio de chips Nvidia para a China destaca riscos de segurança e sanções que podem afetar empresas brasileiras de tecnologia e cadeias de suprimentos.
 
-Nota 8/10 · CNBC Economy · 08/12/2026, 13:05 · [Ler matéria](https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html)
+Nota 8/10 · NYT Business · 08/12/2026, 19:41 · [Ler matéria](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html)
 
-## 3. Crise do BRB: governo do DF pede aval da Câmara Legislativa para federalizar ou privatizar o banco
+## 3. Fed survey: After a December hike, inflation worries point to another one by spring
 
-O governo do DF pediu à Câmara Legislativa o aval para federalizar ou privatizar o Banco de Brasília (BRB), em meio à crise do banco.
+Pesquisa do Fed indica que, após a última elevação, a maioria dos entrevistados prevê outra alta de juros na primavera, refletindo preocupações persistentes com a inflação.
 
-**Por que importa:** A federalização ou privatização do BRB pode alterar serviços bancários e a estabilidade financeira no Distrito Federal.
+**Por que importa:** As expectativas de inflação e de nova alta de juros influenciam decisões de investimento e consumo no Brasil.
 
-Nota 7/10 · G1 Economia · 08/12/2026, 15:29 · [Ler matéria](https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml)
+Nota 7/10 · CNBC Economy · 08/12/2026, 11:32 · [Ler matéria](https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html)

@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-08T21:18:01.034Z",
+  "geradoEm": "2026-12-09T03:00:30.307Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-08T20:55:42.000Z",
-      "resumo": "O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, equivalente a 55% dos que declaram IR, segundo a CNA.",
-      "porQueImporta": "O pacote fiscal pode alterar a carga tributária de mais de 500 mil produtores, afetando a economia rural e os preços ao consumidor.",
+      "titulo": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-09T01:48:55.000Z",
+      "resumo": "O Fed deve aumentar as taxas em 25 pontos base, elevando o patamar para 4%–4,25%, em busca de conter a inflação que permanece acima da meta.",
+      "porQueImporta": "A decisão do Fed sobre taxas de juros influencia diretamente o custo de crédito, inflação e mercados financeiros no Brasil e globalmente.",
       "nota": 9
     },
     {
-      "titulo": "Peterson: Why this could be the last boring Fed meeting",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "fonte": "CNBC Economy",
-      "publicadoEm": "2026-12-08T16:05:05.000Z",
-      "resumo": "O presidente do Fed, Peterson, indica que a próxima reunião pode ser a última sem grandes mudanças, sinalizando possível fim de políticas de aperto.",
-      "porQueImporta": "Decisões do Fed influenciam juros, inflação e mercados globais, impactando investimentos e custo de crédito no Brasil.",
+      "titulo": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-08T22:41:31.000Z",
+      "resumo": "Um executivo foi acusado de ajudar a Megaspeed a desviar chips Nvidia para a China, sendo a primeira ação criminal desde revelações sobre o CEO da Nvidia.",
+      "porQueImporta": "A acusação de desvio de chips Nvidia para a China destaca riscos de segurança e sanções que podem afetar empresas brasileiras de tecnologia e cadeias de suprimentos.",
       "nota": 8
     },
     {
-      "titulo": "Crise do BRB: governo do DF pede aval da Câmara Legislativa para federalizar ou privatizar o banco",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-08T18:29:55.000Z",
-      "resumo": "O governo do DF pediu à Câmara Legislativa o aval para federalizar ou privatizar o Banco de Brasília (BRB), em meio à crise do banco.",
-      "porQueImporta": "A federalização ou privatização do BRB pode alterar serviços bancários e a estabilidade financeira no Distrito Federal.",
+      "titulo": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-08T14:32:57.000Z",
+      "resumo": "Pesquisa do Fed indica que, após a última elevação, a maioria dos entrevistados prevê outra alta de juros na primavera, refletindo preocupações persistentes com a inflação.",
+      "porQueImporta": "As expectativas de inflação e de nova alta de juros influenciam decisões de investimento e consumo no Brasil.",
       "nota": 7
     }
   ]
