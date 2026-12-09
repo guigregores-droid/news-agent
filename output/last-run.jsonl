@@ -1,3 +1,3 @@
-{"t":"2026-12-09T03:00:29.411Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-09T03:00:30.304Z","evento":"modelo","passo":1,"tokensEntrada":2647,"tokensSaida":365,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-09T03:00:30.307Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A decisão do Fed sobre taxas de juros influencia diretamente o custo de crédito, inflação e mercados financeiros no Brasil e globalmente.\",\"resumo\":\"O Fed d","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-09T09:00:36.300Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-09T09:00:36.985Z","evento":"modelo","passo":1,"tokensEntrada":2733,"tokensSaida":287,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-09T09:00:36.989Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":8,\"nota\":9,\"porQueImporta\":\"As decisões do Fed e do Copom determinam a taxa de juros, afetando empréstimos, investimentos e a cotação do real.\",\"resumo\":\"A alta dos juros nos EUA e a m","ok":true,"tamanhoResultado":19}
