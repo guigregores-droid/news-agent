@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 10/12/2026, 06:23 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 10/12/2026, 12:00 (Brasília) · modo: fallback_
 
-## 1. Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta
+## 1. Com fim das bets, serviços caem 0,3% em outubro e acendem alerta de recessão técnica
 
-Mercados reagiram ao Copom e ao Fed, acompanhando a inflação nos EUA, indicando possíveis ajustes na política monetária brasileira.
+Resultado de outubro fica abaixo da projeção de alta de 0,2% e reflete o bloqueio das apostas online; tendência é que resultado do PIB do 4° tri também encolha, configurando recess
 
-**Por que importa:** Impacto direto nas decisões de juros e na inflação brasileira, afetando investimentos e consumo.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 9/10 · InfoMoney · 10/12/2026, 06:18 · [Ler matéria](https://www.infomoney.com.br/mercados/mercados-repercutem-copom-fed-inflacao-eua-101222026/)
+Nota 5/10 · InfoMoney · 10/12/2026, 11:58 · [Ler matéria](https://www.infomoney.com.br/economia/setor-de-servicos-recua-outubro-proibicao-bets-recessao-tecnica/)
 
-## 2. Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027
+## 2. Gatwick Airport announces £7bn investment
 
-O futuro do Dow Jones caiu após o Fed sinalizar novas altas de juros em 2027, refletindo a expectativa de política monetária mais restritiva.
+The airport's chief executive says this is the largest investment in Gatwick's history.
 
-**Por que importa:** Mudança nas expectativas de juros do Fed influencia mercados globais e pode repercutir no câmbio e na inflação doméstica.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 8/10 · InfoMoney · 10/12/2026, 05:52 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-apos-fed-indicar-novas-altas-de-juros-em-2027/)
+Nota 5/10 · BBC Business · 10/12/2026, 11:54 · [Ler matéria](https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss)
 
-## 3. BC mantém cautela e não dá pistas sobre quando voltará a cortar os juros, dizem economistas
+## 3. Senado retoma sessão para votar PEC que prevê corte de emendas e redução de gastos públicos
 
-Economistas apontam que a piora das expectativas de inflação limita o espaço para cortes de juros, mesmo com desaceleração econômica.
+Senado retoma sessão para votar PEC que prevê corte de emendas e redução de gastos públicos Proposta faz parte do novo pacote de ajuste fiscal do governo e estabelece mecanismos pa
 
-**Por que importa:** A cautela do Banco Central sobre cortes de juros afeta a liquidez e o custo de crédito no Brasil.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 8/10 · Exame · 10/12/2026, 03:00 · [Ler matéria](https://exame.com/economia/bc-mantem-cautela-e-nao-da-pistas-sobre-quando-voltara-a-cortar-os-juros/)
+Nota 5/10 · G1 Economia · 10/12/2026, 11:49 · [Ler matéria](https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml)
