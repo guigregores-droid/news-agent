@@ -1,3 +1,3 @@
-{"t":"2026-12-09T21:00:29.551Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-09T21:00:30.521Z","evento":"modelo","passo":1,"tokensEntrada":2690,"tokensSaida":404,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-09T21:00:30.524Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":7,\"nota\":9,\"porQueImporta\":\"A decisão do Fed influencia a taxa de juros brasileira, o câmbio e o crédito, afetando diretamente o custo de financiamento e a inflação no país.\",\"resumo\":","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-10T03:00:30.347Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-10T03:00:31.191Z","evento":"modelo","passo":1,"tokensEntrada":2623,"tokensSaida":280,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-10T03:00:31.195Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"A decisão do Fed influencia juros, inflação e mercados globais, afetando empréstimos e investimentos no Brasil.\",\"resumo\":\"O Federal Reserve elevou as taxas","ok":true,"tamanhoResultado":19}
