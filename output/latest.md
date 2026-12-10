@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 10/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 10/12/2026, 06:23 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo
+## 1. Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta
 
-Após o Copom manter a Selic, especialistas destacam a necessidade de dosar riscos na renda fixa, com foco em títulos atrelados à inflação e seletividade no crédito privado.
+Mercados reagiram ao Copom e ao Fed, acompanhando a inflação nos EUA, indicando possíveis ajustes na política monetária brasileira.
 
-**Por que importa:** Decisões de juros e inflação afetam investimentos e mercado de renda fixa no Brasil.
+**Por que importa:** Impacto direto nas decisões de juros e na inflação brasileira, afetando investimentos e consumo.
 
-Nota 9/10 · InfoMoney · 10/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/)
+Nota 9/10 · InfoMoney · 10/12/2026, 06:18 · [Ler matéria](https://www.infomoney.com.br/mercados/mercados-repercutem-copom-fed-inflacao-eua-101222026/)
 
-## 2. Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões?
+## 2. Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027
 
-Fed aumentou juros enquanto Copom manteve a Selic; a combinação de juros elevados pode limitar o apetite por risco e dificultar uma recuperação mais consistente dos ativos.
+O futuro do Dow Jones caiu após o Fed sinalizar novas altas de juros em 2027, refletindo a expectativa de política monetária mais restritiva.
 
-**Por que importa:** Mudanças nas taxas de juros nos EUA e Brasil influenciam o Ibovespa e o dólar, impactando investidores e a economia.
+**Por que importa:** Mudança nas expectativas de juros do Fed influencia mercados globais e pode repercutir no câmbio e na inflação doméstica.
 
-Nota 8/10 · InfoMoney · 10/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/)
+Nota 8/10 · InfoMoney · 10/12/2026, 05:52 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-apos-fed-indicar-novas-altas-de-juros-em-2027/)
 
-## 3. Ibovespa hoje repercute decisões de juros, inflação nos EUA e pacote fiscal nesta quinta
+## 3. BC mantém cautela e não dá pistas sobre quando voltará a cortar os juros, dizem economistas
 
-O Ibovespa hoje repercute decisões de juros, inflação nos EUA e o pacote fiscal aprovado pela Câmara, enquanto investidores monitoram próximos indicadores de inflação e atividade.
+Economistas apontam que a piora das expectativas de inflação limita o espaço para cortes de juros, mesmo com desaceleração econômica.
 
-**Por que importa:** O Ibovespa reage diretamente às decisões de juros, inflação e ao pacote fiscal, refletindo o clima econômico atual.
+**Por que importa:** A cautela do Banco Central sobre cortes de juros afeta a liquidez e o custo de crédito no Brasil.
 
-Nota 8/10 · Exame · 10/12/2026, 02:03 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-10-12-2026/)
+Nota 8/10 · Exame · 10/12/2026, 03:00 · [Ler matéria](https://exame.com/economia/bc-mantem-cautela-e-nao-da-pistas-sobre-quando-voltara-a-cortar-os-juros/)

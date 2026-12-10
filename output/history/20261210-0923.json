@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-10T09:23:32.386Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta",
+      "url": "https://www.infomoney.com.br/mercados/mercados-repercutem-copom-fed-inflacao-eua-101222026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-10T09:18:40.000Z",
+      "resumo": "Mercados reagiram ao Copom e ao Fed, acompanhando a inflação nos EUA, indicando possíveis ajustes na política monetária brasileira.",
+      "porQueImporta": "Impacto direto nas decisões de juros e na inflação brasileira, afetando investimentos e consumo.",
+      "nota": 9
+    },
+    {
+      "titulo": "Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027",
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-apos-fed-indicar-novas-altas-de-juros-em-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-10T08:52:20.000Z",
+      "resumo": "O futuro do Dow Jones caiu após o Fed sinalizar novas altas de juros em 2027, refletindo a expectativa de política monetária mais restritiva.",
+      "porQueImporta": "Mudança nas expectativas de juros do Fed influencia mercados globais e pode repercutir no câmbio e na inflação doméstica.",
+      "nota": 8
+    },
+    {
+      "titulo": "BC mantém cautela e não dá pistas sobre quando voltará a cortar os juros, dizem economistas",
+      "url": "https://exame.com/economia/bc-mantem-cautela-e-nao-da-pistas-sobre-quando-voltara-a-cortar-os-juros/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-10T06:00:48.000Z",
+      "resumo": "Economistas apontam que a piora das expectativas de inflação limita o espaço para cortes de juros, mesmo com desaceleração econômica.",
+      "porQueImporta": "A cautela do Banco Central sobre cortes de juros afeta a liquidez e o custo de crédito no Brasil.",
+      "nota": 8
+    }
+  ]
+}
