@@ -1,3 +1,3 @@
-{"t":"2026-12-10T15:00:33.081Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-10T15:00:33.643Z","evento":"tool_use_failed","passo":1}
-{"t":"2026-12-10T15:00:34.004Z","evento":"fallback","motivo":"LLM HTTP 400: {\"error\":{\"message\":\"Parsing failed. The model generated output that could not be parsed. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"output_parse_failed\",\"failed_generation\":\"Need to output entregar_curadoria with 3 items each having id, nota, porQueImporta, resumo.\"}}\n"}
+{"t":"2026-12-10T21:00:31.761Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-10T21:00:32.580Z","evento":"modelo","passo":1,"tokensEntrada":2711,"tokensSaida":289,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-10T21:00:32.583Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A entrada do Itaú nos EUA pode ampliar a presença brasileira em mercados internacionais e afetar a competitividade do setor bancário doméstico.\",\"resumo\":\"O","ok":true,"tamanhoResultado":19}

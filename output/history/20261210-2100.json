@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-10T21:00:32.583Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-10T20:47:28.000Z",
+      "resumo": "O Itaú Unibanco recebeu aprovação da FDIC para abrir banco nos EUA, aguardando última autorização para operar no país.",
+      "porQueImporta": "A entrada do Itaú nos EUA pode ampliar a presença brasileira em mercados internacionais e afetar a competitividade do setor bancário doméstico.",
+      "nota": 9
+    },
+    {
+      "titulo": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-10T19:51:51.000Z",
+      "resumo": "O déficit orçamentário dos EUA saltou em novembro, agora 28% maior que no ano anterior, refletindo maior custo de financiamento da dívida.",
+      "porQueImporta": "O aumento do déficit federal nos EUA influencia as decisões de política monetária e pode repercutir nos mercados globais, incluindo o Brasil.",
+      "nota": 8
+    },
+    {
+      "titulo": "Brasil tem capacidade de mercado local extraordinária, diz estrategista da BlackRock",
+      "url": "https://exame.com/invest/mercados/brasil-tem-capacidade-de-mercado-local-extraordinaria-diz-estrategista-da-blackrock/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-10T17:42:06.000Z",
+      "resumo": "Axel Christensen da BlackRock afirma que o Brasil tem capacidade de mercado local extraordinária, mas a atração de capital depende de credibilidade fiscal, previsibilidade regulatória e juros menores.",
+      "porQueImporta": "A avaliação da BlackRock sobre o mercado brasileiro destaca fatores que podem atrair ou afastar capital estrangeiro, impactando investimentos e crescimento econômico.",
+      "nota": 7
+    }
+  ]
+}
