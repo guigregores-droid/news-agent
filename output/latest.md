@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 10/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 10/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Fed Raises Rates as Officials Signal More Increases Ahead
+## 1. Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo
 
-O Federal Reserve elevou as taxas de juros, sinalizando mais aumentos para conter a inflação elevada.
+Após o Copom manter a Selic, especialistas destacam a necessidade de dosar riscos na renda fixa, com foco em títulos atrelados à inflação e seletividade no crédito privado.
 
-**Por que importa:** A decisão do Fed influencia juros, inflação e mercados globais, afetando empréstimos e investimentos no Brasil.
+**Por que importa:** Decisões de juros e inflação afetam investimentos e mercado de renda fixa no Brasil.
 
-Nota 9/10 · NYT Business · 09/12/2026, 21:44 · [Ler matéria](https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html)
+Nota 9/10 · InfoMoney · 10/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/)
 
-## 2. Fed votes to raise interest rates for second time this year in bid to curb inflation
+## 2. Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões?
 
-O Fed votou em aumento de juros pela segunda vez no ano, reforçando a política de combate à inflação.
+Fed aumentou juros enquanto Copom manteve a Selic; a combinação de juros elevados pode limitar o apetite por risco e dificultar uma recuperação mais consistente dos ativos.
 
-**Por que importa:** A elevação de juros afeta custos de crédito e a confiança do consumidor, impactando a economia brasileira.
+**Por que importa:** Mudanças nas taxas de juros nos EUA e Brasil influenciam o Ibovespa e o dólar, impactando investidores e a economia.
 
-Nota 8/10 · The Guardian Business · 09/12/2026, 19:49 · [Ler matéria](https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation)
+Nota 8/10 · InfoMoney · 10/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/)
 
-## 3. Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos
+## 3. Ibovespa hoje repercute decisões de juros, inflação nos EUA e pacote fiscal nesta quinta
 
-A Câmara aprovou projeto que taxará big techs e aumentará imposto sobre bancos, prevendo arrecadação de R$ 31,2 bilhões para o próximo ano.
+O Ibovespa hoje repercute decisões de juros, inflação nos EUA e o pacote fiscal aprovado pela Câmara, enquanto investidores monitoram próximos indicadores de inflação e atividade.
 
-**Por que importa:** O projeto de ajuste fiscal aumenta a arrecadação e altera a tributação de big techs e bancos, afetando o setor financeiro e a economia local.
+**Por que importa:** O Ibovespa reage diretamente às decisões de juros, inflação e ao pacote fiscal, refletindo o clima econômico atual.
 
-Nota 7/10 · G1 Economia · 09/12/2026, 23:34 · [Ler matéria](https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml)
+Nota 8/10 · Exame · 10/12/2026, 02:03 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-10-12-2026/)
