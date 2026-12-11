@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 11/12/2026, 04:34 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 11/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027
+## 1. Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11
 
-A Câmara discutiu uma PEC fiscal que prevê uma economia de aproximadamente R$70 bilhões em 2027, reduzindo a despesa pública e alterando a estrutura tributária.
+Ibovespa acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta-feira, 11.
 
-**Por que importa:** A PEC fiscal pode reduzir em cerca de R$70 bilhões os gastos públicos, impactando diretamente a economia e a carga tributária dos brasileiros.
+**Por que importa:** Impacta investidores e decisões de política monetária no Brasil.
 
-Nota 9/10 · InfoMoney · 10/12/2026, 21:54 · [Ler matéria](https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/)
+Nota 9/10 · Exame · 11/12/2026, 02:03 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/)
 
-## 2. Stocks Sink on Inflation Fears and Sign of A.I. Slowdown
+## 2. UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live
 
-O S&P 500 caiu quase 3% em um dia, marcando a pior queda em quase três semanas, enquanto investidores se preocupam com a inflação e a possibilidade de mais aumentos de juros.
+UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel.
 
-**Por que importa:** A queda de quase 3% no S&P 500 reflete a preocupação dos investidores com a inflação e possíveis aumentos de juros, afetando o mercado de capitais e o custo de financiamento.
+**Por que importa:** Reflete a saúde econômica do Reino Unido e influência nos mercados globais.
 
-Nota 8/10 · NYT Business · 10/12/2026, 19:11 · [Ler matéria](https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html)
+Nota 8/10 · The Guardian Business · 11/12/2026, 05:45 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)
 
-## 3. Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%
+## 3. India and Britain Are in a Standoff Over Scotch. Here’s a Taste.
 
-O Congresso aprovou a cobrança de 5% de imposto de renda sobre novas emissões de LCI, LCA e outros títulos a partir de 2027, mudando a tributação de investimentos de renda fixa.
+Dispute over tariffs on Scotch in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.
 
-**Por que importa:** A nova alíquota de 5% de IR sobre LCI, LCA e outros títulos a partir de 2027 altera o retorno de investimentos de renda fixa, influenciando decisões de poupança e planejamento financeiro.
+**Por que importa:** Afeta o mercado de bebidas alcoólicas e relações comerciais internacionais.
 
-Nota 7/10 · InfoMoney · 11/12/2026, 02:15 · [Ler matéria](https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/)
+Nota 7/10 · NYT Business · 11/12/2026, 05:17 · [Ler matéria](https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html)

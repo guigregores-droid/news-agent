@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-11T07:34:07.358Z",
+  "geradoEm": "2026-12-11T09:00:31.889Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027",
-      "url": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-11T00:54:18.000Z",
-      "resumo": "A Câmara discutiu uma PEC fiscal que prevê uma economia de aproximadamente R$70 bilhões em 2027, reduzindo a despesa pública e alterando a estrutura tributária.",
-      "porQueImporta": "A PEC fiscal pode reduzir em cerca de R$70 bilhões os gastos públicos, impactando diretamente a economia e a carga tributária dos brasileiros.",
+      "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-11T05:03:05.000Z",
+      "resumo": "Ibovespa acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta-feira, 11.",
+      "porQueImporta": "Impacta investidores e decisões de política monetária no Brasil.",
       "nota": 9
     },
     {
-      "titulo": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
-      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-10T22:11:47.000Z",
-      "resumo": "O S&P 500 caiu quase 3% em um dia, marcando a pior queda em quase três semanas, enquanto investidores se preocupam com a inflação e a possibilidade de mais aumentos de juros.",
-      "porQueImporta": "A queda de quase 3% no S&P 500 reflete a preocupação dos investidores com a inflação e possíveis aumentos de juros, afetando o mercado de capitais e o custo de financiamento.",
+      "titulo": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-11T08:45:40.000Z",
+      "resumo": "UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel.",
+      "porQueImporta": "Reflete a saúde econômica do Reino Unido e influência nos mercados globais.",
       "nota": 8
     },
     {
-      "titulo": "Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%",
-      "url": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-11T05:15:09.000Z",
-      "resumo": "O Congresso aprovou a cobrança de 5% de imposto de renda sobre novas emissões de LCI, LCA e outros títulos a partir de 2027, mudando a tributação de investimentos de renda fixa.",
-      "porQueImporta": "A nova alíquota de 5% de IR sobre LCI, LCA e outros títulos a partir de 2027 altera o retorno de investimentos de renda fixa, influenciando decisões de poupança e planejamento financeiro.",
+      "titulo": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-11T08:17:35.000Z",
+      "resumo": "Dispute over tariffs on Scotch in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+      "porQueImporta": "Afeta o mercado de bebidas alcoólicas e relações comerciais internacionais.",
       "nota": 7
     }
   ]

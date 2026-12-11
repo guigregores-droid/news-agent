@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-11T09:00:31.889Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-11T05:03:05.000Z",
+      "resumo": "Ibovespa acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta-feira, 11.",
+      "porQueImporta": "Impacta investidores e decisões de política monetária no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-11T08:45:40.000Z",
+      "resumo": "UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel.",
+      "porQueImporta": "Reflete a saúde econômica do Reino Unido e influência nos mercados globais.",
+      "nota": 8
+    },
+    {
+      "titulo": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-11T08:17:35.000Z",
+      "resumo": "Dispute over tariffs on Scotch in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+      "porQueImporta": "Afeta o mercado de bebidas alcoólicas e relações comerciais internacionais.",
+      "nota": 7
+    }
+  ]
+}
