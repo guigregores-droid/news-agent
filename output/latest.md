@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 11/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 11/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11
+## 1. Ibovespa ensaia recuperação após forte queda na véspera, mas mercado externo limita
 
-Ibovespa acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta-feira, 11.
+O Ibovespa recuperou parcialmente após queda, mas a pressão das commodities e do mercado externo limita ganhos.
 
-**Por que importa:** Impacta investidores e decisões de política monetária no Brasil.
+**Por que importa:** Impacto direto no mercado acionário brasileiro e na confiança dos investidores.
 
-Nota 9/10 · Exame · 11/12/2026, 02:03 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/)
+Nota 9/10 · InfoMoney · 11/12/2026, 11:55 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/)
 
-## 2. UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live
+## 2. Oil Prices Drop to Lowest Level in Months
 
-UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel.
+Os preços do petróleo caíram cerca de 25% desde o fim de outubro, impulsionados por otimismo sobre possíveis reduções de tensão no Oriente Médio.
 
-**Por que importa:** Reflete a saúde econômica do Reino Unido e influência nos mercados globais.
+**Por que importa:** Preços do petróleo afetam inflação, custos de energia e mercados globais, impactando a economia brasileira.
 
-Nota 8/10 · The Guardian Business · 11/12/2026, 05:45 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)
+Nota 9/10 · NYT Business · 11/12/2026, 11:30 · [Ler matéria](https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html)
 
-## 3. India and Britain Are in a Standoff Over Scotch. Here’s a Taste.
+## 3. Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima
 
-Dispute over tariffs on Scotch in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.
+A prévia do PIB mostra a economia patinando, com indústria e agropecuária em queda, serviços estáveis, juros altos e inflação pressionando o crescimento.
 
-**Por que importa:** Afeta o mercado de bebidas alcoólicas e relações comerciais internacionais.
+**Por que importa:** Indicador chave da saúde econômica brasileira, influenciando decisões de política monetária e investimento.
 
-Nota 7/10 · NYT Business · 11/12/2026, 05:17 · [Ler matéria](https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html)
+Nota 8/10 · InfoMoney · 11/12/2026, 11:41 · [Ler matéria](https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/)

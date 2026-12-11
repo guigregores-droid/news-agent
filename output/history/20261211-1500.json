@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-11T15:00:32.896Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Ibovespa ensaia recuperação após forte queda na véspera, mas mercado externo limita",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-11T14:55:58.000Z",
+      "resumo": "O Ibovespa recuperou parcialmente após queda, mas a pressão das commodities e do mercado externo limita ganhos.",
+      "porQueImporta": "Impacto direto no mercado acionário brasileiro e na confiança dos investidores.",
+      "nota": 9
+    },
+    {
+      "titulo": "Oil Prices Drop to Lowest Level in Months",
+      "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-11T14:30:54.000Z",
+      "resumo": "Os preços do petróleo caíram cerca de 25% desde o fim de outubro, impulsionados por otimismo sobre possíveis reduções de tensão no Oriente Médio.",
+      "porQueImporta": "Preços do petróleo afetam inflação, custos de energia e mercados globais, impactando a economia brasileira.",
+      "nota": 9
+    },
+    {
+      "titulo": "Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima",
+      "url": "https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-11T14:41:59.000Z",
+      "resumo": "A prévia do PIB mostra a economia patinando, com indústria e agropecuária em queda, serviços estáveis, juros altos e inflação pressionando o crescimento.",
+      "porQueImporta": "Indicador chave da saúde econômica brasileira, influenciando decisões de política monetária e investimento.",
+      "nota": 8
+    }
+  ]
+}

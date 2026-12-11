@@ -1,3 +1,3 @@
-{"t":"2026-12-11T09:00:31.108Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-11T09:00:31.886Z","evento":"modelo","passo":1,"tokensEntrada":2682,"tokensSaida":232,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-11T09:00:31.889Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":22,\"nota\":9,\"porQueImporta\":\"Impacta investidores e decisões de política monetária no Brasil.\",\"resumo\":\"Ibovespa acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta-feira, 11","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-11T15:00:32.009Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-11T15:00:32.892Z","evento":"modelo","passo":1,"tokensEntrada":2760,"tokensSaida":256,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-11T15:00:32.896Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"Impacto direto no mercado acionário brasileiro e na confiança dos investidores.\",\"resumo\":\"O Ibovespa recuperou parcialmente após queda, mas a pressão das c","ok":true,"tamanhoResultado":19}
