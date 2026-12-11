@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-11T03:00:37.954Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula",
+      "url": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-11T02:33:28.000Z",
+      "resumo": "A Câmara aprovou em primeiro turno a PEC de ajuste fiscal proposta pelo governo Lula, que visa reduzir a dívida pública e equilibrar as contas do Estado.",
+      "porQueImporta": "A aprovação da PEC fiscal pode alterar a política tributária e a dívida pública, impactando a economia brasileira.",
+      "nota": 9
+    },
+    {
+      "titulo": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-10T22:57:36.000Z",
+      "resumo": "O índice de preços ao consumidor (CPI) dos EUA em novembro registrou uma taxa anual de 3,7%, com queda mensal de 0,1%.",
+      "porQueImporta": "A inflação nos EUA influencia as decisões de juros do Fed, afetando mercados globais e a economia brasileira.",
+      "nota": 8
+    },
+    {
+      "titulo": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-10T16:51:27.000Z",
+      "resumo": "Um relatório da Implan estima que a redução de vagas de nível inicial em áreas expostas à IA pode reduzir o PIB dos EUA em cerca de US$ 11 bilhões por ano.",
+      "porQueImporta": "Perdas de empregos de nível inicial em setores de IA podem reduzir o PIB dos EUA, refletindo em oportunidades de trabalho no Brasil.",
+      "nota": 7
+    }
+  ]
+}

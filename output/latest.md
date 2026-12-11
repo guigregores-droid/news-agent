@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 10/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 11/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país
+## 1. Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula
 
-O Itaú Unibanco recebeu aprovação da FDIC para abrir banco nos EUA, aguardando última autorização para operar no país.
+A Câmara aprovou em primeiro turno a PEC de ajuste fiscal proposta pelo governo Lula, que visa reduzir a dívida pública e equilibrar as contas do Estado.
 
-**Por que importa:** A entrada do Itaú nos EUA pode ampliar a presença brasileira em mercados internacionais e afetar a competitividade do setor bancário doméstico.
+**Por que importa:** A aprovação da PEC fiscal pode alterar a política tributária e a dívida pública, impactando a economia brasileira.
 
-Nota 9/10 · G1 Economia · 10/12/2026, 17:47 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml)
+Nota 9/10 · InfoMoney · 10/12/2026, 23:33 · [Ler matéria](https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/)
 
-## 2. U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden
+## 2. U.S. consumer prices dip in November, but annual rate still 3.7%
 
-O déficit orçamentário dos EUA saltou em novembro, agora 28% maior que no ano anterior, refletindo maior custo de financiamento da dívida.
+O índice de preços ao consumidor (CPI) dos EUA em novembro registrou uma taxa anual de 3,7%, com queda mensal de 0,1%.
 
-**Por que importa:** O aumento do déficit federal nos EUA influencia as decisões de política monetária e pode repercutir nos mercados globais, incluindo o Brasil.
+**Por que importa:** A inflação nos EUA influencia as decisões de juros do Fed, afetando mercados globais e a economia brasileira.
 
-Nota 8/10 · CNBC Economy · 10/12/2026, 16:51 · [Ler matéria](https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html)
+Nota 8/10 · CNBC Economy · 10/12/2026, 19:57 · [Ler matéria](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)
 
-## 3. Brasil tem capacidade de mercado local extraordinária, diz estrategista da BlackRock
+## 3. Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says
 
-Axel Christensen da BlackRock afirma que o Brasil tem capacidade de mercado local extraordinária, mas a atração de capital depende de credibilidade fiscal, previsibilidade regulatória e juros menores.
+Um relatório da Implan estima que a redução de vagas de nível inicial em áreas expostas à IA pode reduzir o PIB dos EUA em cerca de US$ 11 bilhões por ano.
 
-**Por que importa:** A avaliação da BlackRock sobre o mercado brasileiro destaca fatores que podem atrair ou afastar capital estrangeiro, impactando investimentos e crescimento econômico.
+**Por que importa:** Perdas de empregos de nível inicial em setores de IA podem reduzir o PIB dos EUA, refletindo em oportunidades de trabalho no Brasil.
 
-Nota 7/10 · Exame · 10/12/2026, 14:42 · [Ler matéria](https://exame.com/invest/mercados/brasil-tem-capacidade-de-mercado-local-extraordinaria-diz-estrategista-da-blackrock/)
+Nota 7/10 · CNBC Economy · 10/12/2026, 13:51 · [Ler matéria](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html)

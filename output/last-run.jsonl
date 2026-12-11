@@ -1,3 +1,3 @@
-{"t":"2026-12-10T21:00:31.761Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-10T21:00:32.580Z","evento":"modelo","passo":1,"tokensEntrada":2711,"tokensSaida":289,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-10T21:00:32.583Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A entrada do Itaú nos EUA pode ampliar a presença brasileira em mercados internacionais e afetar a competitividade do setor bancário doméstico.\",\"resumo\":\"O","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-11T03:00:37.125Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-11T03:00:37.952Z","evento":"modelo","passo":1,"tokensEntrada":2667,"tokensSaida":282,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-11T03:00:37.954Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"A aprovação da PEC fiscal pode alterar a política tributária e a dívida pública, impactando a economia brasileira.\",\"resumo\":\"A Câmara aprovou em primeiro t","ok":true,"tamanhoResultado":19}
