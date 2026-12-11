@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-11T21:00:32.758Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Alcolumbre promulga PEC que institui segundo ajuste fiscal do governo Lula",
+      "url": "https://www.infomoney.com.br/politica/alcolumbre-promulga-pec-que-institui-segundo-ajuste-fiscal-do-governo-lula/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-11T20:59:53.000Z",
+      "resumo": "Alcolumbre promulgou PEC que institui segundo ajuste fiscal do governo Lula, permitindo poupar até R$ 88 bilhões nas contas públicas a partir de 2027.",
+      "porQueImporta": "O ajuste fiscal pode reduzir a dívida pública e influenciar juros e inflação.",
+      "nota": 9
+    },
+    {
+      "titulo": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-11T20:30:19.000Z",
+      "resumo": "Petróleo cai forte com mudanças em EUA e Israel, elevando esperanças de fim da guerra; analistas apontam que ataques no Oriente Médio aumentam incerteza na oferta global.",
+      "porQueImporta": "Variações no preço do petróleo afetam inflação, câmbio e custos de energia no Brasil.",
+      "nota": 8
+    },
+    {
+      "titulo": "Governo assina novos contratos para expandir acesso a luz elétrica em 6 estados",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/governo-assina-novos-contratos-para-expandir-acesso-a-luz-eletrica-em-6-estados.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-11T15:03:49.000Z",
+      "resumo": "Governo assinou novos contratos para expandir acesso à luz elétrica em 6 estados, com o Ministério de Minas e Energia firmando sete novos acordos.",
+      "porQueImporta": "Expansão de acesso à luz elétrica pode impulsionar crescimento econômico e reduzir desigualdades regionais.",
+      "nota": 7
+    }
+  ]
+}

@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 11/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 11/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Ibovespa ensaia recuperação após forte queda na véspera, mas mercado externo limita
+## 1. Alcolumbre promulga PEC que institui segundo ajuste fiscal do governo Lula
 
-O Ibovespa recuperou parcialmente após queda, mas a pressão das commodities e do mercado externo limita ganhos.
+Alcolumbre promulgou PEC que institui segundo ajuste fiscal do governo Lula, permitindo poupar até R$ 88 bilhões nas contas públicas a partir de 2027.
 
-**Por que importa:** Impacto direto no mercado acionário brasileiro e na confiança dos investidores.
+**Por que importa:** O ajuste fiscal pode reduzir a dívida pública e influenciar juros e inflação.
 
-Nota 9/10 · InfoMoney · 11/12/2026, 11:55 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/)
+Nota 9/10 · InfoMoney · 11/12/2026, 17:59 · [Ler matéria](https://www.infomoney.com.br/politica/alcolumbre-promulga-pec-que-institui-segundo-ajuste-fiscal-do-governo-lula/)
 
-## 2. Oil Prices Drop to Lowest Level in Months
+## 2. Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra
 
-Os preços do petróleo caíram cerca de 25% desde o fim de outubro, impulsionados por otimismo sobre possíveis reduções de tensão no Oriente Médio.
+Petróleo cai forte com mudanças em EUA e Israel, elevando esperanças de fim da guerra; analistas apontam que ataques no Oriente Médio aumentam incerteza na oferta global.
 
-**Por que importa:** Preços do petróleo afetam inflação, custos de energia e mercados globais, impactando a economia brasileira.
+**Por que importa:** Variações no preço do petróleo afetam inflação, câmbio e custos de energia no Brasil.
 
-Nota 9/10 · NYT Business · 11/12/2026, 11:30 · [Ler matéria](https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html)
+Nota 8/10 · InfoMoney · 11/12/2026, 17:30 · [Ler matéria](https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/)
 
-## 3. Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima
+## 3. Governo assina novos contratos para expandir acesso a luz elétrica em 6 estados
 
-A prévia do PIB mostra a economia patinando, com indústria e agropecuária em queda, serviços estáveis, juros altos e inflação pressionando o crescimento.
+Governo assinou novos contratos para expandir acesso à luz elétrica em 6 estados, com o Ministério de Minas e Energia firmando sete novos acordos.
 
-**Por que importa:** Indicador chave da saúde econômica brasileira, influenciando decisões de política monetária e investimento.
+**Por que importa:** Expansão de acesso à luz elétrica pode impulsionar crescimento econômico e reduzir desigualdades regionais.
 
-Nota 8/10 · InfoMoney · 11/12/2026, 11:41 · [Ler matéria](https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/)
+Nota 7/10 · G1 Economia · 11/12/2026, 12:03 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/11/governo-assina-novos-contratos-para-expandir-acesso-a-luz-eletrica-em-6-estados.ghtml)
