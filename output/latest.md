@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 12/12/2026, 14:58 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 12/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Manchester City may have avoided paying up to £58m tax, analysis suggests
+## 1. EUA não esperam acordos comerciais com México e Canadá durante G20
 
-Um thinktank afirma que o Manchester City pode ter evitado pagar até £58 milhões em impostos em apenas oito anos, ao mascarar pagamentos de £10 milhões por ano a jogadores como salários de ‘image rights’.
+O governo americano informou que não espera anunciar acordos comerciais com México e Canadá durante a cúpula do G20 em Miami, mantendo negociações em andamento mas sem compromissos imediatos.
 
-**Por que importa:** A possível evasão de até £58 milhões em impostos por um clube de futebol de alto perfil pode indicar falhas na legislação tributária e afetar a arrecadação pública no Reino Unido.
+**Por que importa:** A decisão dos EUA de não anunciar acordos comerciais com México e Canadá durante o G20 pode afetar fluxos de comércio, tarifas e cadeias de suprimentos na América Latina.
 
-Nota 9/10 · The Guardian Business · 12/12/2026, 13:17 · [Ler matéria](https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests)
+Nota 9/10 · Exame · 12/12/2026, 13:24 · [Ler matéria](https://exame.com/mundo/eua-nao-esperam-acordos-comerciais-com-mexico-e-canada-durante-g20/)
 
-## 2. 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility
+## 2. Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa
 
-A Pimco destaca que os ETFs de renda fixa de alta rentabilidade são uma forma eficaz de os investidores navegarem pela turbulência do mercado de ações, oferecendo proteção e diversificação.
+Três companhias aéreas de baixo custo europeias divulgaram que dados de mais de 575 mil passageiros foram expostos em um ataque hacker, levantando preocupações sobre segurança e privacidade.
 
-**Por que importa:** Os ETFs de renda fixa de alta rentabilidade são uma ferramenta estratégica para investidores que buscam proteger portfólios contra a volatilidade do mercado de ações.
+**Por que importa:** A exposição de dados de 575 mil passageiros pode gerar multas regulatórias, perda de confiança e impactos financeiros para as companhias aéreas envolvidas.
 
-Nota 8/10 · CNBC Finance · 12/12/2026, 13:00 · [Ler matéria](https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html)
+Nota 8/10 · G1 Economia · 12/12/2026, 11:29 · [Ler matéria](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml)
 
-## 3. U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening
+## 3. The Electrical Grid That Couldn’t Stay Current
 
-Restrições de chips e tarifas dos EUA contra a Ásia estão pressionando a região, enquanto o México busca aproveitar a abertura de mercado para aumentar suas exportações e atrair investimentos.
+A PJM Interconnection, a maior rede elétrica dos EUA, enfrenta pressão por não conseguir acompanhar a demanda de data centers e falhas na adição de novas fontes de energia, comprometendo a estabilidade da rede.
 
-**Por que importa:** As restrições de chips e tarifas dos EUA podem abrir oportunidades de mercado para o México, alterando a dinâmica de comércio e investimento na região.
+**Por que importa:** A incapacidade da rede elétrica de atender à demanda crescente pode levar a interrupções, afetar indústrias e aumentar custos de energia.
 
-Nota 8/10 · NYT Business · 12/12/2026, 07:01 · [Ler matéria](https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html)
+Nota 7/10 · NYT Business · 12/12/2026, 07:01 · [Ler matéria](https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html)

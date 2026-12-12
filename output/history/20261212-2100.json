@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-12T21:00:32.762Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "EUA não esperam acordos comerciais com México e Canadá durante G20",
+      "url": "https://exame.com/mundo/eua-nao-esperam-acordos-comerciais-com-mexico-e-canada-durante-g20/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-12T16:24:40.000Z",
+      "resumo": "O governo americano informou que não espera anunciar acordos comerciais com México e Canadá durante a cúpula do G20 em Miami, mantendo negociações em andamento mas sem compromissos imediatos.",
+      "porQueImporta": "A decisão dos EUA de não anunciar acordos comerciais com México e Canadá durante o G20 pode afetar fluxos de comércio, tarifas e cadeias de suprimentos na América Latina.",
+      "nota": 9
+    },
+    {
+      "titulo": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-12T14:29:54.000Z",
+      "resumo": "Três companhias aéreas de baixo custo europeias divulgaram que dados de mais de 575 mil passageiros foram expostos em um ataque hacker, levantando preocupações sobre segurança e privacidade.",
+      "porQueImporta": "A exposição de dados de 575 mil passageiros pode gerar multas regulatórias, perda de confiança e impactos financeiros para as companhias aéreas envolvidas.",
+      "nota": 8
+    },
+    {
+      "titulo": "The Electrical Grid That Couldn’t Stay Current",
+      "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-12T10:01:52.000Z",
+      "resumo": "A PJM Interconnection, a maior rede elétrica dos EUA, enfrenta pressão por não conseguir acompanhar a demanda de data centers e falhas na adição de novas fontes de energia, comprometendo a estabilidade da rede.",
+      "porQueImporta": "A incapacidade da rede elétrica de atender à demanda crescente pode levar a interrupções, afetar indústrias e aumentar custos de energia.",
+      "nota": 7
+    }
+  ]
+}
