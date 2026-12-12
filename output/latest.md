@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 12/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 12/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. New Permitting Law Will Lead to More Power Lines and Pipelines
+## 1. Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista
 
-A lei assinada pelo presidente Trump simplifica aprovações federais para linhas de energia e oleodutos, potencialmente reduzindo custos e tempo de execução de projetos de infraestrutura.
+Lula sanciona texto que regulamenta a reforma tributária, que pode pressionar a inflação e os preços de serviços em 2027, apesar de ter potencial de simplificar o sistema fiscal.
 
-**Por que importa:** A nova lei de permissões pode acelerar projetos de energia, afetando custos e investimentos no Brasil.
+**Por que importa:** A reforma tributária pode elevar a inflação e afetar preços de serviços em 2027, impactando o poder de compra dos brasileiros.
 
-Nota 9/10 · NYT Business · 11/12/2026, 22:42 · [Ler matéria](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html)
+Nota 9/10 · G1 Economia · 12/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml)
 
-## 2. Efeito China: Renault vai vender mais duas marcas chinesas no Brasil
+## 2. Estado americano declara situação de emergência após onda de ataques cibernéticos
 
-A Renault confirmou que trará as marcas chinesas Zeekr e Lynk & Co ao Brasil em 2027, ampliando sua presença no segmento de veículos elétricos e compactos.
+O governador de Maryland, Wes Moore, declarou estado de emergência após ataques cibernéticos que exploram brechas em sistemas do governo, impulsionados por inteligência artificial.
 
-**Por que importa:** A entrada de marcas chinesas na frota brasileira pode alterar a competitividade e preços no mercado automotivo.
+**Por que importa:** Ataques cibernéticos que afetam sistemas de desemprego podem comprometer a segurança e a confiança nas políticas públicas federais.
 
-Nota 8/10 · G1 Economia · 11/12/2026, 20:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml)
+Nota 8/10 · G1 Economia · 11/12/2026, 21:33 · [Ler matéria](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml)
 
-## 3. Oil price falls to lowest since August on US-Iran war peace hopes
+## 3. Renault Geely lançará chinesas Zeekr e Lynk & Co no Brasil em 2027
 
-Os preços do petróleo caíram para o nível mais baixo desde agosto, após esperanças de paz entre EUA e Irã, o que pode reduzir custos de combustível e pressão inflacionária.
+Renault e Geely anunciaram que lançarão as marcas chinesas Zeekr e Lynk & Co no Brasil em 2027, ampliando a presença de veículos elétricos e híbridos no mercado.
 
-**Por que importa:** A queda nos preços do petróleo influencia o câmbio, inflação e custo de energia no Brasil.
+**Por que importa:** A entrada de marcas chinesas no mercado brasileiro pode alterar a competitividade e a oferta de veículos no país.
 
-Nota 8/10 · BBC Business · 11/12/2026, 10:53 · [Ler matéria](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
+Nota 7/10 · Exame · 11/12/2026, 17:00 · [Ler matéria](https://exame.com/casual/renault-geely-lancara-chinesas-zeekr-e-lynk-co-no-brasil-em-2027/)
