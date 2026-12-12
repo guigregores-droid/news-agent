@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-12T03:00:34.436Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+      "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-12T01:42:15.000Z",
+      "resumo": "A lei assinada pelo presidente Trump simplifica aprovações federais para linhas de energia e oleodutos, potencialmente reduzindo custos e tempo de execução de projetos de infraestrutura.",
+      "porQueImporta": "A nova lei de permissões pode acelerar projetos de energia, afetando custos e investimentos no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Efeito China: Renault vai vender mais duas marcas chinesas no Brasil",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-11T23:00:00.000Z",
+      "resumo": "A Renault confirmou que trará as marcas chinesas Zeekr e Lynk & Co ao Brasil em 2027, ampliando sua presença no segmento de veículos elétricos e compactos.",
+      "porQueImporta": "A entrada de marcas chinesas na frota brasileira pode alterar a competitividade e preços no mercado automotivo.",
+      "nota": 8
+    },
+    {
+      "titulo": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-11T13:53:36.000Z",
+      "resumo": "Os preços do petróleo caíram para o nível mais baixo desde agosto, após esperanças de paz entre EUA e Irã, o que pode reduzir custos de combustível e pressão inflacionária.",
+      "porQueImporta": "A queda nos preços do petróleo influencia o câmbio, inflação e custo de energia no Brasil.",
+      "nota": 8
+    }
+  ]
+}

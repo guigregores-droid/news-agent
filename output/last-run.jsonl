@@ -1,3 +1,5 @@
-{"t":"2026-12-12T02:22:36.252Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-12T02:22:37.274Z","evento":"modelo","passo":1,"tokensEntrada":2695,"tokensSaida":362,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-12T02:22:37.276Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":8,\"nota\":9,\"porQueImporta\":\"A aprovação da PEC de ajuste fiscal pode limitar a capacidade do governo de investir em infraestrutura e serviços públicos, afetando empregos e a arrecadaçã","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-12T03:00:33.078Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-12T03:00:33.704Z","evento":"modelo","passo":1,"tokensEntrada":2710,"tokensSaida":62,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-12T03:00:33.751Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":false,"tamanhoResultado":55}
+{"t":"2026-12-12T03:00:34.434Z","evento":"modelo","passo":2,"tokensEntrada":2754,"tokensSaida":286,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-12T03:00:34.436Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A nova lei de permissões pode acelerar projetos de energia, afetando custos e investimentos no Brasil.\",\"resumo\":\"A lei assinada pelo presidente Trump simpl","ok":true,"tamanhoResultado":19}

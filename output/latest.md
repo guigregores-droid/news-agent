@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 11/12/2026, 23:22 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 12/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas
+## 1. New Permitting Law Will Lead to More Power Lines and Pipelines
 
-O Congresso aprovou a PEC que trava gastos públicos, mas a Câmara liberou financiamento de empresas para campanhas. O pacote de ajuste reduz a economia prevista pelo governo.
+A lei assinada pelo presidente Trump simplifica aprovações federais para linhas de energia e oleodutos, potencialmente reduzindo custos e tempo de execução de projetos de infraestrutura.
 
-**Por que importa:** A aprovação da PEC de ajuste fiscal pode limitar a capacidade do governo de investir em infraestrutura e serviços públicos, afetando empregos e a arrecadação.
+**Por que importa:** A nova lei de permissões pode acelerar projetos de energia, afetando custos e investimentos no Brasil.
 
-Nota 9/10 · G1 Economia · 11/12/2026, 21:03 · [Ler matéria](https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml)
+Nota 9/10 · NYT Business · 11/12/2026, 22:42 · [Ler matéria](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html)
 
-## 2. Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes
+## 2. Efeito China: Renault vai vender mais duas marcas chinesas no Brasil
 
-O presidente do Fed, Goolsbee, expressou que a inflação está piorando, enquanto Waller defende mais aumentos de juros. O foco está na inflação de serviços e itens ligados à inteligência artificial.
+A Renault confirmou que trará as marcas chinesas Zeekr e Lynk & Co ao Brasil em 2027, ampliando sua presença no segmento de veículos elétricos e compactos.
 
-**Por que importa:** As preocupações do Fed sobre a inflação podem levar a novas elevações de juros, impactando crédito, investimentos e o custo de vida no Brasil.
+**Por que importa:** A entrada de marcas chinesas na frota brasileira pode alterar a competitividade e preços no mercado automotivo.
 
-Nota 9/10 · CNBC Finance · 11/12/2026, 16:52 · [Ler matéria](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)
+Nota 8/10 · G1 Economia · 11/12/2026, 20:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml)
 
-## 3. China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério
+## 3. Oil price falls to lowest since August on US-Iran war peace hopes
 
-A Administração-Geral de Aduanas da China anunciou a habilitação de mais sete estabelecimentos brasileiros para exportação de carnes, ampliando a presença do país no mercado chinês.
+Os preços do petróleo caíram para o nível mais baixo desde agosto, após esperanças de paz entre EUA e Irã, o que pode reduzir custos de combustível e pressão inflacionária.
 
-**Por que importa:** A habilitação de mais sete estabelecimentos brasileiros para exportação de carnes aumenta a competitividade da indústria no mercado chinês, influenciando preços e empregos no setor.
+**Por que importa:** A queda nos preços do petróleo influencia o câmbio, inflação e custo de energia no Brasil.
 
-Nota 8/10 · G1 Economia · 11/12/2026, 20:47 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml)
+Nota 8/10 · BBC Business · 11/12/2026, 10:53 · [Ler matéria](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
