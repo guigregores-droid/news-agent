@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-12T02:22:37.277Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-12T00:03:04.000Z",
+      "resumo": "O Congresso aprovou a PEC que trava gastos públicos, mas a Câmara liberou financiamento de empresas para campanhas. O pacote de ajuste reduz a economia prevista pelo governo.",
+      "porQueImporta": "A aprovação da PEC de ajuste fiscal pode limitar a capacidade do governo de investir em infraestrutura e serviços públicos, afetando empregos e a arrecadação.",
+      "nota": 9
+    },
+    {
+      "titulo": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-11T19:52:02.000Z",
+      "resumo": "O presidente do Fed, Goolsbee, expressou que a inflação está piorando, enquanto Waller defende mais aumentos de juros. O foco está na inflação de serviços e itens ligados à inteligência artificial.",
+      "porQueImporta": "As preocupações do Fed sobre a inflação podem levar a novas elevações de juros, impactando crédito, investimentos e o custo de vida no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-11T23:47:50.000Z",
+      "resumo": "A Administração-Geral de Aduanas da China anunciou a habilitação de mais sete estabelecimentos brasileiros para exportação de carnes, ampliando a presença do país no mercado chinês.",
+      "porQueImporta": "A habilitação de mais sete estabelecimentos brasileiros para exportação de carnes aumenta a competitividade da indústria no mercado chinês, influenciando preços e empregos no setor.",
+      "nota": 8
+    }
+  ]
+}

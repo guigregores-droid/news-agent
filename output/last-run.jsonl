@@ -1,3 +1,3 @@
-{"t":"2026-12-11T21:00:31.832Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-11T21:00:32.755Z","evento":"modelo","passo":1,"tokensEntrada":2658,"tokensSaida":269,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-11T21:00:32.758Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O ajuste fiscal pode reduzir a dívida pública e influenciar juros e inflação.\",\"resumo\":\"Alcolumbre promulgou PEC que institui segundo ajuste fiscal do gove","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-12T02:22:36.252Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-12T02:22:37.274Z","evento":"modelo","passo":1,"tokensEntrada":2695,"tokensSaida":362,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-12T02:22:37.276Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":8,\"nota\":9,\"porQueImporta\":\"A aprovação da PEC de ajuste fiscal pode limitar a capacidade do governo de investir em infraestrutura e serviços públicos, afetando empregos e a arrecadaçã","ok":true,"tamanhoResultado":19}
