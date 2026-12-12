@@ -1,3 +1,3 @@
-{"t":"2026-12-12T09:00:27.967Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-12T09:00:28.678Z","evento":"modelo","passo":1,"tokensEntrada":2674,"tokensSaida":308,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-12T09:00:28.682Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A reforma tributária pode elevar a inflação e afetar preços de serviços em 2027, impactando o poder de compra dos brasileiros.\",\"resumo\":\"Lula sanciona text","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-12T15:00:27.805Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-12T15:00:28.602Z","evento":"modelo","passo":1,"tokensEntrada":2693,"tokensSaida":268,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-12T15:00:28.605Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"Mudança na tarifa de energia afeta custo de consumo e pode influenciar inflação doméstica.\",\"resumo\":\"A Aneel aprovou uma conta de luz que varia por horário","ok":true,"tamanhoResultado":19}

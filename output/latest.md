@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 12/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 12/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista
+## 1. Aneel aprova conta de luz que varia por horário; entenda como vai funcionar
 
-Lula sanciona texto que regulamenta a reforma tributária, que pode pressionar a inflação e os preços de serviços em 2027, apesar de ter potencial de simplificar o sistema fiscal.
+A Aneel aprovou uma conta de luz que varia por horário, com preços diferentes conforme o horário de consumo, entrando em vigor em 2028.
 
-**Por que importa:** A reforma tributária pode elevar a inflação e afetar preços de serviços em 2027, impactando o poder de compra dos brasileiros.
+**Por que importa:** Mudança na tarifa de energia afeta custo de consumo e pode influenciar inflação doméstica.
 
-Nota 9/10 · G1 Economia · 12/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml)
+Nota 9/10 · InfoMoney · 12/12/2026, 11:33 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/aneel-aprova-conta-de-luz-que-varia-por-horario-entenda-como-vai-funcionar/)
 
-## 2. Estado americano declara situação de emergência após onda de ataques cibernéticos
+## 2. Toyota lança nova Hilux a partir de R$ 273.990 e confirma versão elétrica para 2027
 
-O governador de Maryland, Wes Moore, declarou estado de emergência após ataques cibernéticos que exploram brechas em sistemas do governo, impulsionados por inteligência artificial.
+A Toyota lançou a linha 2027 da Hilux no Brasil, com preços de R$ 273.990 a R$ 319.990, e confirmou versão elétrica para 2027.
 
-**Por que importa:** Ataques cibernéticos que afetam sistemas de desemprego podem comprometer a segurança e a confiança nas políticas públicas federais.
+**Por que importa:** Nova picape e versão elétrica impactam mercado automotivo e mobilidade sustentável no Brasil.
 
-Nota 8/10 · G1 Economia · 11/12/2026, 21:33 · [Ler matéria](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml)
+Nota 8/10 · G1 Economia · 12/12/2026, 11:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/12/toyota-lanca-nova-hilux-a-partir-de-r-273990-e-confirma-versao-eletrica-para-2027.ghtml)
 
-## 3. Renault Geely lançará chinesas Zeekr e Lynk & Co no Brasil em 2027
+## 3. Senado dos EUA aprova financiamento para evitar paralisação do governo
 
-Renault e Geely anunciaram que lançarão as marcas chinesas Zeekr e Lynk & Co no Brasil em 2027, ampliando a presença de veículos elétricos e híbridos no mercado.
+O Senado dos Estados Unidos aprovou financiamento para evitar paralisação do governo, garantindo continuidade das operações federais.
 
-**Por que importa:** A entrada de marcas chinesas no mercado brasileiro pode alterar a competitividade e a oferta de veículos no país.
+**Por que importa:** Financiamento aprovado pelos EUA evita paralisação do governo, afetando estabilidade política e mercados globais.
 
-Nota 7/10 · Exame · 11/12/2026, 17:00 · [Ler matéria](https://exame.com/casual/renault-geely-lancara-chinesas-zeekr-e-lynk-co-no-brasil-em-2027/)
+Nota 8/10 · G1 Economia · 12/12/2026, 09:15 · [Ler matéria](https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml)
