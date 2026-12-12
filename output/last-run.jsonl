@@ -1,3 +1,3 @@
-{"t":"2026-12-12T15:00:27.805Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-12T15:00:28.602Z","evento":"modelo","passo":1,"tokensEntrada":2693,"tokensSaida":268,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-12T15:00:28.605Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"Mudança na tarifa de energia afeta custo de consumo e pode influenciar inflação doméstica.\",\"resumo\":\"A Aneel aprovou uma conta de luz que varia por horário","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-12T17:58:01.857Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-12T17:58:02.617Z","evento":"modelo","passo":1,"tokensEntrada":2751,"tokensSaida":398,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-12T17:58:02.620Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"A possível evasão de até £58 milhões em impostos por um clube de futebol de alto perfil pode indicar falhas na legislação tributária e afetar a arrecadação ","ok":true,"tamanhoResultado":19}
