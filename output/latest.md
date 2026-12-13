@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 13/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 13/12/2026, 06:04 (Brasília) · modo: fallback_
 
-## 1. Lula embarca para o G20 e deve defender multilateralismo, comércio e ação climática
+## 1. Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap
 
-O presidente Lula viaja a Miami para a cúpula do G20, onde defenderá multilateralismo, comércio baseado em regras e ação climática, além de discutir a exclusão da África do Sul e a entrada da Polônia.
+U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.
 
-**Por que importa:** A participação de Lula no G20 pode influenciar decisões globais sobre comércio, clima e finanças, afetando a economia brasileira e internacional.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 9/10 · InfoMoney · 13/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica/)
+Nota 5/10 · NYT Business · 13/12/2026, 05:20 · [Ler matéria](https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html)
 
-## 2. Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei
+## 2. Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027
 
-O ajuste fiscal na Argentina, sob o governo Milei, aprofundou a crise social, com aumento da pobreza e da indigência, pois a inflação acelerou sem aumento salarial correspondente.
+Japão suspende compra de carne de frango do ES após gripe aviária em São Mateus O boi deve perder espaço, e o frango ganhar ainda mais lugar no prato dos brasileiros. A mudança tem
 
-**Por que importa:** A intensificação da crise social na Argentina pode ter repercussões regionais e afetar investidores e mercados financeiros do Brasil.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 8/10 · G1 Economia · 13/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml)
+Nota 5/10 · G1 Economia · 13/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml)
 
-## 3. FIIs têm desconto maior que na pandemia; gestores veem oportunidade em 2027
+## 3. Jaqueta de Michael Jackson usada em “Thriller” é leiloada por US$ 13,3 milhões
 
-Gestores do Pátria e da XP apontam que FIIs têm desconto maior que na pandemia e veem oportunidade em 2027, destacando fundamentos sólidos em logística e escritórios, mas alertam para um início de ano difícil.
+Peça bate recorde como a roupa usada em um videoclipe mais cara já vendida em leilão; valor supera em sete vezes o preço alcançado em 2011 The post Jaqueta de Michael Jackson usada
 
-**Por que importa:** Os FIIs apresentam oportunidades de investimento e riscos que impactam o mercado de capitais brasileiro e os investidores individuais.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 7/10 · InfoMoney · 13/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/)
+Nota 5/10 · InfoMoney · 13/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/jaqueta-de-michael-jackson-usada-em-thriller-e-leiloada-por-us-133-milhoes/)
