@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-13T09:00:28.312Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Lula embarca para o G20 e deve defender multilateralismo, comércio e ação climática",
+      "url": "https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-13T09:00:00.000Z",
+      "resumo": "O presidente Lula viaja a Miami para a cúpula do G20, onde defenderá multilateralismo, comércio baseado em regras e ação climática, além de discutir a exclusão da África do Sul e a entrada da Polônia.",
+      "porQueImporta": "A participação de Lula no G20 pode influenciar decisões globais sobre comércio, clima e finanças, afetando a economia brasileira e internacional.",
+      "nota": 9
+    },
+    {
+      "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-13T07:00:01.000Z",
+      "resumo": "O ajuste fiscal na Argentina, sob o governo Milei, aprofundou a crise social, com aumento da pobreza e da indigência, pois a inflação acelerou sem aumento salarial correspondente.",
+      "porQueImporta": "A intensificação da crise social na Argentina pode ter repercussões regionais e afetar investidores e mercados financeiros do Brasil.",
+      "nota": 8
+    },
+    {
+      "titulo": "FIIs têm desconto maior que na pandemia; gestores veem oportunidade em 2027",
+      "url": "https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-13T08:00:00.000Z",
+      "resumo": "Gestores do Pátria e da XP apontam que FIIs têm desconto maior que na pandemia e veem oportunidade em 2027, destacando fundamentos sólidos em logística e escritórios, mas alertam para um início de ano difícil.",
+      "porQueImporta": "Os FIIs apresentam oportunidades de investimento e riscos que impactam o mercado de capitais brasileiro e os investidores individuais.",
+      "nota": 7
+    }
+  ]
+}

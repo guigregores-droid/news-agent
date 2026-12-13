@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 13/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 13/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Canadá e Índia concluem negociações de acordo bilionário de livre comércio
+## 1. Lula embarca para o G20 e deve defender multilateralismo, comércio e ação climática
 
-Canadá e Índia concluíram negociações de um acordo bilionário de livre comércio que prevê a redução ou eliminação de tarifas sobre mais de 95% do comércio entre os dois países.
+O presidente Lula viaja a Miami para a cúpula do G20, onde defenderá multilateralismo, comércio baseado em regras e ação climática, além de discutir a exclusão da África do Sul e a entrada da Polônia.
 
-**Por que importa:** Um acordo bilionário de livre comércio entre Canadá e Índia pode alterar fluxos de comércio e tarifas, impactando empresas e consumidores brasileiros.
+**Por que importa:** A participação de Lula no G20 pode influenciar decisões globais sobre comércio, clima e finanças, afetando a economia brasileira e internacional.
 
-Nota 9/10 · InfoMoney · 12/12/2026, 20:02 · [Ler matéria](https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/)
+Nota 9/10 · InfoMoney · 13/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica/)
 
-## 2. Parque temático mais visitado do Brasil investe R$ 12 milhões e ficará aberto até as 21h no verão
+## 2. Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei
 
-O parque temático mais visitado do Brasil, Beto Carrero World, investe R$ 12 milhões para ficar aberto até as 21h no verão e planeja uma expansão de R$ 2 bilhões para atrair turistas em oito estados.
+O ajuste fiscal na Argentina, sob o governo Milei, aprofundou a crise social, com aumento da pobreza e da indigência, pois a inflação acelerou sem aumento salarial correspondente.
 
-**Por que importa:** O investimento de R$ 12 milhões e expansão de R$ 2 bilhões em um parque temático de grande faturamento pode influenciar a economia turística e gerar empregos no Brasil.
+**Por que importa:** A intensificação da crise social na Argentina pode ter repercussões regionais e afetar investidores e mercados financeiros do Brasil.
 
-Nota 8/10 · Exame · 12/12/2026, 16:13 · [Ler matéria](https://exame.com/negocios/parque-tematico-mais-visitado-do-brasil-investe-r-12-milhoes-e-ficara-aberto-ate-as-21h-no-verao/)
+Nota 8/10 · G1 Economia · 13/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml)
 
-## 3. Ryanair and Jet2 hit by data breach on 575,000 passengers
+## 3. FIIs têm desconto maior que na pandemia; gestores veem oportunidade em 2027
 
-Ryanair e Jet2 sofreram violação de dados que impactou cerca de 575.000 passageiros, com Ryanair relatando cerca de 500.000 e Jet2 75.000 clientes afetados.
+Gestores do Pátria e da XP apontam que FIIs têm desconto maior que na pandemia e veem oportunidade em 2027, destacando fundamentos sólidos em logística e escritórios, mas alertam para um início de ano difícil.
 
-**Por que importa:** A violação de dados que afetou mais de meio milhão de passageiros pode afetar a confiança nas companhias aéreas e ter repercussões regulatórias.
+**Por que importa:** Os FIIs apresentam oportunidades de investimento e riscos que impactam o mercado de capitais brasileiro e os investidores individuais.
 
-Nota 8/10 · BBC Business · 12/12/2026, 08:14 · [Ler matéria](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
+Nota 7/10 · InfoMoney · 13/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/)

@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-13T03:00:31.442Z",
+  "geradoEm": "2026-12-13T09:00:28.312Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Canadá e Índia concluem negociações de acordo bilionário de livre comércio",
-      "url": "https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/",
+      "titulo": "Lula embarca para o G20 e deve defender multilateralismo, comércio e ação climática",
+      "url": "https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-12T23:02:00.000Z",
-      "resumo": "Canadá e Índia concluíram negociações de um acordo bilionário de livre comércio que prevê a redução ou eliminação de tarifas sobre mais de 95% do comércio entre os dois países.",
-      "porQueImporta": "Um acordo bilionário de livre comércio entre Canadá e Índia pode alterar fluxos de comércio e tarifas, impactando empresas e consumidores brasileiros.",
+      "publicadoEm": "2026-12-13T09:00:00.000Z",
+      "resumo": "O presidente Lula viaja a Miami para a cúpula do G20, onde defenderá multilateralismo, comércio baseado em regras e ação climática, além de discutir a exclusão da África do Sul e a entrada da Polônia.",
+      "porQueImporta": "A participação de Lula no G20 pode influenciar decisões globais sobre comércio, clima e finanças, afetando a economia brasileira e internacional.",
       "nota": 9
     },
     {
-      "titulo": "Parque temático mais visitado do Brasil investe R$ 12 milhões e ficará aberto até as 21h no verão",
-      "url": "https://exame.com/negocios/parque-tematico-mais-visitado-do-brasil-investe-r-12-milhoes-e-ficara-aberto-ate-as-21h-no-verao/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-12T19:13:42.000Z",
-      "resumo": "O parque temático mais visitado do Brasil, Beto Carrero World, investe R$ 12 milhões para ficar aberto até as 21h no verão e planeja uma expansão de R$ 2 bilhões para atrair turistas em oito estados.",
-      "porQueImporta": "O investimento de R$ 12 milhões e expansão de R$ 2 bilhões em um parque temático de grande faturamento pode influenciar a economia turística e gerar empregos no Brasil.",
+      "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-13T07:00:01.000Z",
+      "resumo": "O ajuste fiscal na Argentina, sob o governo Milei, aprofundou a crise social, com aumento da pobreza e da indigência, pois a inflação acelerou sem aumento salarial correspondente.",
+      "porQueImporta": "A intensificação da crise social na Argentina pode ter repercussões regionais e afetar investidores e mercados financeiros do Brasil.",
       "nota": 8
     },
     {
-      "titulo": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Business",
-      "publicadoEm": "2026-12-12T11:14:55.000Z",
-      "resumo": "Ryanair e Jet2 sofreram violação de dados que impactou cerca de 575.000 passageiros, com Ryanair relatando cerca de 500.000 e Jet2 75.000 clientes afetados.",
-      "porQueImporta": "A violação de dados que afetou mais de meio milhão de passageiros pode afetar a confiança nas companhias aéreas e ter repercussões regulatórias.",
-      "nota": 8
+      "titulo": "FIIs têm desconto maior que na pandemia; gestores veem oportunidade em 2027",
+      "url": "https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-13T08:00:00.000Z",
+      "resumo": "Gestores do Pátria e da XP apontam que FIIs têm desconto maior que na pandemia e veem oportunidade em 2027, destacando fundamentos sólidos em logística e escritórios, mas alertam para um início de ano difícil.",
+      "porQueImporta": "Os FIIs apresentam oportunidades de investimento e riscos que impactam o mercado de capitais brasileiro e os investidores individuais.",
+      "nota": 7
     }
   ]
 }
