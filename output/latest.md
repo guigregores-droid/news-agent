@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 13/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 13/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Irã corta gás do maior shopping do país em meio à escassez de energia
+## 1. Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques
 
-O Irã cortou o fornecimento de gás ao maior shopping do país, o Iran Mall, após identificar consumo acima dos padrões, agravando a crise energética e potencialmente impactando o comércio e a inflação local.
+O calendário econômico destaca a ata do Copom e o Relatório de Política Monetária, que trazem decisões sobre a taxa Selic e diretrizes para a política monetária.
 
-**Por que importa:** A escassez de energia no Irã pode afetar a estabilidade econômica e a confiança dos investidores no país.
+**Por que importa:** O Copom define a taxa básica de juros, influenciando inflação, crédito e mercado financeiro.
 
-Nota 9/10 · Exame · 13/12/2026, 08:17 · [Ler matéria](https://exame.com/mundo/ira-corta-gas-do-maior-shopping-do-pais-em-meio-a-escassez-de-energia/)
+Nota 9/10 · InfoMoney · 13/12/2026, 17:00 · [Ler matéria](https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/)
 
-## 2. A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.
+## 2. China habilita mais sete frigoríficos brasileiros para exportação de carnes
 
-Uma nova proibição federal entrou em vigor, banindo a venda de produtos derivados de cânhamo, encerrando uma indústria multibilionária de bebidas, gummies, cookies e vapes.
+A China habilitou sete frigoríficos brasileiros para exportação de carnes, incluindo unidades de carne bovina, de aves e de suína, ampliando a presença brasileira no mercado chinês.
 
-**Por que importa:** A proibição federal de vendas de produtos derivados de cânhamo pode afetar empresas, consumidores e o mercado de produtos de hemp nos EUA.
+**Por que importa:** A aprovação de frigoríficos brasileiros na China abre novas rotas de exportação, impactando a balança comercial e a indústria de carnes.
 
-Nota 8/10 · NYT Business · 12/12/2026, 17:09 · [Ler matéria](https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html)
+Nota 8/10 · InfoMoney · 13/12/2026, 17:45 · [Ler matéria](https://www.infomoney.com.br/business/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes/)
 
-## 3. São Roque lidera a produção de louro em SP e fazendas registram aumento da procura
+## 3. Lula embarca para o G20 e busca diálogo com Trump, Xi Jinping e Putin
 
-São Roque lidera a produção de louro em São Paulo e as fazendas registram aumento da procura, indicando crescimento da demanda e potencial valorização do produto no mercado interno.
+Lula embarca para o G20, buscando diálogo com Trump, Xi Jinping e Putin, e participará de encontros bilaterais e trilaterais, além de conversar com sindicalistas americanos.
 
-**Por que importa:** O aumento da procura por louro em São Roque pode influenciar preços agrícolas e a renda de produtores rurais.
+**Por que importa:** A participação do presidente no G20 influencia negociações globais sobre comércio, clima e finanças, afetando a economia brasileira.
 
-Nota 7/10 · G1 Economia · 13/12/2026, 07:30 · [Ler matéria](https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml)
+Nota 8/10 · Exame · 13/12/2026, 13:50 · [Ler matéria](https://exame.com/brasil/lula-embarca-para-o-g20-e-busca-dialogo-com-trump-xi-jinping-e-putin/)

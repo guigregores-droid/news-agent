@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-13T15:00:33.966Z",
+  "geradoEm": "2026-12-13T21:00:37.692Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Irã corta gás do maior shopping do país em meio à escassez de energia",
-      "url": "https://exame.com/mundo/ira-corta-gas-do-maior-shopping-do-pais-em-meio-a-escassez-de-energia/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-13T11:17:44.000Z",
-      "resumo": "O Irã cortou o fornecimento de gás ao maior shopping do país, o Iran Mall, após identificar consumo acima dos padrões, agravando a crise energética e potencialmente impactando o comércio e a inflação local.",
-      "porQueImporta": "A escassez de energia no Irã pode afetar a estabilidade econômica e a confiança dos investidores no país.",
+      "titulo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques",
+      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-13T20:00:00.000Z",
+      "resumo": "O calendário econômico destaca a ata do Copom e o Relatório de Política Monetária, que trazem decisões sobre a taxa Selic e diretrizes para a política monetária.",
+      "porQueImporta": "O Copom define a taxa básica de juros, influenciando inflação, crédito e mercado financeiro.",
       "nota": 9
     },
     {
-      "titulo": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-      "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-12T20:09:35.000Z",
-      "resumo": "Uma nova proibição federal entrou em vigor, banindo a venda de produtos derivados de cânhamo, encerrando uma indústria multibilionária de bebidas, gummies, cookies e vapes.",
-      "porQueImporta": "A proibição federal de vendas de produtos derivados de cânhamo pode afetar empresas, consumidores e o mercado de produtos de hemp nos EUA.",
+      "titulo": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
+      "url": "https://www.infomoney.com.br/business/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-13T20:45:00.000Z",
+      "resumo": "A China habilitou sete frigoríficos brasileiros para exportação de carnes, incluindo unidades de carne bovina, de aves e de suína, ampliando a presença brasileira no mercado chinês.",
+      "porQueImporta": "A aprovação de frigoríficos brasileiros na China abre novas rotas de exportação, impactando a balança comercial e a indústria de carnes.",
       "nota": 8
     },
     {
-      "titulo": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-13T10:30:00.000Z",
-      "resumo": "São Roque lidera a produção de louro em São Paulo e as fazendas registram aumento da procura, indicando crescimento da demanda e potencial valorização do produto no mercado interno.",
-      "porQueImporta": "O aumento da procura por louro em São Roque pode influenciar preços agrícolas e a renda de produtores rurais.",
-      "nota": 7
+      "titulo": "Lula embarca para o G20 e busca diálogo com Trump, Xi Jinping e Putin",
+      "url": "https://exame.com/brasil/lula-embarca-para-o-g20-e-busca-dialogo-com-trump-xi-jinping-e-putin/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-13T16:50:25.000Z",
+      "resumo": "Lula embarca para o G20, buscando diálogo com Trump, Xi Jinping e Putin, e participará de encontros bilaterais e trilaterais, além de conversar com sindicalistas americanos.",
+      "porQueImporta": "A participação do presidente no G20 influencia negociações globais sobre comércio, clima e finanças, afetando a economia brasileira.",
+      "nota": 8
     }
   ]
 }
