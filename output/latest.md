@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 13/12/2026, 06:04 (Brasília) · modo: fallback_
+_Atualizado em 13/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap
+## 1. Irã corta gás do maior shopping do país em meio à escassez de energia
 
-U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.
+O Irã cortou o fornecimento de gás ao maior shopping do país, o Iran Mall, após identificar consumo acima dos padrões, agravando a crise energética e potencialmente impactando o comércio e a inflação local.
 
-**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
+**Por que importa:** A escassez de energia no Irã pode afetar a estabilidade econômica e a confiança dos investidores no país.
 
-Nota 5/10 · NYT Business · 13/12/2026, 05:20 · [Ler matéria](https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html)
+Nota 9/10 · Exame · 13/12/2026, 08:17 · [Ler matéria](https://exame.com/mundo/ira-corta-gas-do-maior-shopping-do-pais-em-meio-a-escassez-de-energia/)
 
-## 2. Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027
+## 2. A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.
 
-Japão suspende compra de carne de frango do ES após gripe aviária em São Mateus O boi deve perder espaço, e o frango ganhar ainda mais lugar no prato dos brasileiros. A mudança tem
+Uma nova proibição federal entrou em vigor, banindo a venda de produtos derivados de cânhamo, encerrando uma indústria multibilionária de bebidas, gummies, cookies e vapes.
 
-**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
+**Por que importa:** A proibição federal de vendas de produtos derivados de cânhamo pode afetar empresas, consumidores e o mercado de produtos de hemp nos EUA.
 
-Nota 5/10 · G1 Economia · 13/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml)
+Nota 8/10 · NYT Business · 12/12/2026, 17:09 · [Ler matéria](https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html)
 
-## 3. Jaqueta de Michael Jackson usada em “Thriller” é leiloada por US$ 13,3 milhões
+## 3. São Roque lidera a produção de louro em SP e fazendas registram aumento da procura
 
-Peça bate recorde como a roupa usada em um videoclipe mais cara já vendida em leilão; valor supera em sete vezes o preço alcançado em 2011 The post Jaqueta de Michael Jackson usada
+São Roque lidera a produção de louro em São Paulo e as fazendas registram aumento da procura, indicando crescimento da demanda e potencial valorização do produto no mercado interno.
 
-**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
+**Por que importa:** O aumento da procura por louro em São Roque pode influenciar preços agrícolas e a renda de produtores rurais.
 
-Nota 5/10 · InfoMoney · 13/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/jaqueta-de-michael-jackson-usada-em-thriller-e-leiloada-por-us-133-milhoes/)
+Nota 7/10 · G1 Economia · 13/12/2026, 07:30 · [Ler matéria](https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml)
