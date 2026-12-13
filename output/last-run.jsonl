@@ -1,3 +1,3 @@
-{"t":"2026-12-12T21:00:31.914Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-12T21:00:32.758Z","evento":"modelo","passo":1,"tokensEntrada":2760,"tokensSaida":389,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-12T21:00:32.762Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":12,\"nota\":9,\"porQueImporta\":\"A decisão dos EUA de não anunciar acordos comerciais com México e Canadá durante o G20 pode afetar fluxos de comércio, tarifas e cadeias de suprimentos na ","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-13T03:00:30.703Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-13T03:00:31.438Z","evento":"modelo","passo":1,"tokensEntrada":2763,"tokensSaida":350,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-13T03:00:31.441Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"Um acordo bilionário de livre comércio entre Canadá e Índia pode alterar fluxos de comércio e tarifas, impactando empresas e consumidores brasileiros.\",\"res","ok":true,"tamanhoResultado":19}
