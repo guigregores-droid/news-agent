@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-14T18:57:26.897Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Ações da Raízen sobem mais de 20% após plano para renegociar dívida de R$ 61,4 bilhões",
+      "url": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-14T15:44:27.000Z",
+      "resumo": "As ações da Raízen subiram mais de 20% após anunciar plano para renegociar dívida de R$ 61,4 bilhões, entrando em recuperação extrajudicial.",
+      "porQueImporta": "Impacto direto no mercado de ações e na dívida corporativa brasileira, afetando investidores e a economia.",
+      "nota": 9
+    },
+    {
+      "titulo": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-14T18:19:50.000Z",
+      "resumo": "BP anuncia acordo de US$ 3,6 bilhões para sair do Mar do Norte, encerrando mais de 60 anos de operação na região.",
+      "porQueImporta": "Mudança estratégica de uma gigante do petróleo, com implicações para mercados de energia e investidores globais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Empresários veem inflação mais alta, dólar a R$ 5,50 e crescimento menor da economia em 2027",
+      "url": "https://exame.com/economia/empresarios-veem-inflacao-mais-alta-dolar-a-r-550-e-crescimento-menor-da-economia-em-2027/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-14T15:33:32.000Z",
+      "resumo": "Pesquisa Firmus do Banco Central mostra empresários vendo inflação mais alta, dólar a R$ 5,50 e crescimento menor da economia em 2027.",
+      "porQueImporta": "Reflete a percepção de empresários sobre inflação e câmbio, influenciando decisões de investimento e política monetária.",
+      "nota": 8
+    }
+  ]
+}

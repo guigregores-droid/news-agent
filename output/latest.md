@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 14/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 14/12/2026, 15:57 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Analistas elevam projeção de inflação em 2026; estimativa de crescimento do PIB se mantém
+## 1. Ações da Raízen sobem mais de 20% após plano para renegociar dívida de R$ 61,4 bilhões
 
-Os economistas do mercado financeiro elevaram a estimativa de inflação para 2026, mantendo a projeção de crescimento do PIB.
+As ações da Raízen subiram mais de 20% após anunciar plano para renegociar dívida de R$ 61,4 bilhões, entrando em recuperação extrajudicial.
 
-**Por que importa:** A projeção de inflação afeta decisões de consumo e investimento no Brasil.
+**Por que importa:** Impacto direto no mercado de ações e na dívida corporativa brasileira, afetando investidores e a economia.
 
-Nota 9/10 · G1 Economia · 14/12/2026, 09:07 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/14/analistas-elevam-projecao-de-inflacao-e-reduzem-estimativa-de-crescimento-do-pib-em-2026.ghtml)
+Nota 9/10 · G1 Economia · 14/12/2026, 12:44 · [Ler matéria](https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml)
 
-## 2. St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation
+## 2. BP announces $3.6bn deal to exit North Sea after more than 60 years
 
-O presidente do Fed de St. Louis, Musalem, indicou que mais aumentos de taxa podem ocorrer para controlar a inflação.
+BP anuncia acordo de US$ 3,6 bilhões para sair do Mar do Norte, encerrando mais de 60 anos de operação na região.
 
-**Por que importa:** Decisões de taxa de juros influenciam crédito, inflação e mercados globais.
+**Por que importa:** Mudança estratégica de uma gigante do petróleo, com implicações para mercados de energia e investidores globais.
 
-Nota 8/10 · CNBC Finance · 14/12/2026, 11:31 · [Ler matéria](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html)
+Nota 9/10 · The Guardian Business · 14/12/2026, 15:19 · [Ler matéria](https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy)
 
-## 3. BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business
+## 3. Empresários veem inflação mais alta, dólar a R$ 5,50 e crescimento menor da economia em 2027
 
-A BP firmou um acordo de US$ 3,6 bilhões para vender seu último negócio no Mar do Norte, encerrando operações de perfuração offshore.
+Pesquisa Firmus do Banco Central mostra empresários vendo inflação mais alta, dólar a R$ 5,50 e crescimento menor da economia em 2027.
 
-**Por que importa:** A venda de ativos da BP pode impactar preços de energia e investidores globais.
+**Por que importa:** Reflete a percepção de empresários sobre inflação e câmbio, influenciando decisões de investimento e política monetária.
 
-Nota 8/10 · NYT Business · 14/12/2026, 11:02 · [Ler matéria](https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html)
+Nota 8/10 · Exame · 14/12/2026, 12:33 · [Ler matéria](https://exame.com/economia/empresarios-veem-inflacao-mais-alta-dolar-a-r-550-e-crescimento-menor-da-economia-em-2027/)
