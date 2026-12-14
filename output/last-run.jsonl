@@ -1,3 +1,3 @@
-{"t":"2026-12-13T21:00:37.020Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-13T21:00:37.689Z","evento":"modelo","passo":1,"tokensEntrada":2731,"tokensSaida":302,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-13T21:00:37.692Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"O Copom define a taxa básica de juros, influenciando inflação, crédito e mercado financeiro.\",\"resumo\":\"O calendário econômico destaca a ata do Copom e o Re","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-14T00:45:51.746Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-14T00:45:52.559Z","evento":"modelo","passo":1,"tokensEntrada":2698,"tokensSaida":307,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-14T00:45:52.562Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"A escassez de metais raros pode afetar a cadeia de produção de chips avançados, impactando a indústria tecnológica global e a economia brasileira.\",\"resumo\"","ok":true,"tamanhoResultado":19}

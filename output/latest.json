@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-13T21:00:37.692Z",
+  "geradoEm": "2026-12-14T00:45:52.562Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques",
-      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-13T20:00:00.000Z",
-      "resumo": "O calendário econômico destaca a ata do Copom e o Relatório de Política Monetária, que trazem decisões sobre a taxa Selic e diretrizes para a política monetária.",
-      "porQueImporta": "O Copom define a taxa básica de juros, influenciando inflação, crédito e mercado financeiro.",
+      "titulo": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-13T22:44:26.000Z",
+      "resumo": "Preços de alguns metais raros subiram mais de 100 vezes em relação à China, e interrupções na oferta podem ameaçar a produção de chips avançados da Nvidia.",
+      "porQueImporta": "A escassez de metais raros pode afetar a cadeia de produção de chips avançados, impactando a indústria tecnológica global e a economia brasileira.",
       "nota": 9
     },
     {
-      "titulo": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
-      "url": "https://www.infomoney.com.br/business/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-13T20:45:00.000Z",
-      "resumo": "A China habilitou sete frigoríficos brasileiros para exportação de carnes, incluindo unidades de carne bovina, de aves e de suína, ampliando a presença brasileira no mercado chinês.",
-      "porQueImporta": "A aprovação de frigoríficos brasileiros na China abre novas rotas de exportação, impactando a balança comercial e a indústria de carnes.",
-      "nota": 8
+      "titulo": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-13T16:23:19.000Z",
+      "resumo": "A saga da Nvidia é considerada um divisor de águas nas relações da Europa com os EUA e a China, com implicações para a cadeia de suprimentos e tecnologia.",
+      "porQueImporta": "A saga da Nvidia reflete a tensão entre EUA e China, afetando investimentos e relações comerciais que repercutem na economia brasileira.",
+      "nota": 9
     },
     {
-      "titulo": "Lula embarca para o G20 e busca diálogo com Trump, Xi Jinping e Putin",
-      "url": "https://exame.com/brasil/lula-embarca-para-o-g20-e-busca-dialogo-com-trump-xi-jinping-e-putin/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-13T16:50:25.000Z",
-      "resumo": "Lula embarca para o G20, buscando diálogo com Trump, Xi Jinping e Putin, e participará de encontros bilaterais e trilaterais, além de conversar com sindicalistas americanos.",
-      "porQueImporta": "A participação do presidente no G20 influencia negociações globais sobre comércio, clima e finanças, afetando a economia brasileira.",
+      "titulo": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-13T19:11:15.000Z",
+      "resumo": "O presidente do IBGE defende a criação de uma big tech pública nacional que incluiria Correios, Telebras, Serpro e Dataprev, visando modernizar serviços públicos.",
+      "porQueImporta": "A criação de uma big tech pública pode alterar a estrutura de serviços públicos e a competitividade do setor, influenciando empregos e investimentos no Brasil.",
       "nota": 8
     }
   ]
