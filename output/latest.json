@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-14T00:45:52.562Z",
+  "geradoEm": "2026-12-14T03:00:33.111Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-13T22:44:26.000Z",
-      "resumo": "Preços de alguns metais raros subiram mais de 100 vezes em relação à China, e interrupções na oferta podem ameaçar a produção de chips avançados da Nvidia.",
-      "porQueImporta": "A escassez de metais raros pode afetar a cadeia de produção de chips avançados, impactando a indústria tecnológica global e a economia brasileira.",
+      "titulo": "Copersucar adota biometano no transporte de etanol marítimo",
+      "url": "https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-13T22:40:00.000Z",
+      "resumo": "A Copersucar iniciou o uso de caminhões movidos a biometano para transportar etanol ao Porto de Santos, reduzindo em dez vezes a intensidade de carbono da etapa de transporte para 0,1 gCO2eq/MJ. A operação faz parte da iniciativa BioRota e pode ampliar a adoção de biometano em todas as usinas associadas.",
+      "porQueImporta": "A redução de emissões no transporte de etanol pode influenciar custos e regulações ambientais no setor de combustíveis no Brasil e internacionalmente.",
       "nota": 9
     },
     {
-      "titulo": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-13T16:23:19.000Z",
-      "resumo": "A saga da Nvidia é considerada um divisor de águas nas relações da Europa com os EUA e a China, com implicações para a cadeia de suprimentos e tecnologia.",
-      "porQueImporta": "A saga da Nvidia reflete a tensão entre EUA e China, afetando investimentos e relações comerciais que repercutem na economia brasileira.",
-      "nota": 9
-    },
-    {
-      "titulo": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-13T19:11:15.000Z",
-      "resumo": "O presidente do IBGE defende a criação de uma big tech pública nacional que incluiria Correios, Telebras, Serpro e Dataprev, visando modernizar serviços públicos.",
-      "porQueImporta": "A criação de uma big tech pública pode alterar a estrutura de serviços públicos e a competitividade do setor, influenciando empregos e investimentos no Brasil.",
+      "titulo": "Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México",
+      "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-13T22:20:55.000Z",
+      "resumo": "Lula viajou para a reunião do G20 e prevê encontros com líderes da China, Canadá e México. A viagem ocorreu em meio a discussões sobre a agenda internacional e a escolha de ministros para a Esplanada.",
+      "porQueImporta": "A presença de Lula no G20 e os encontros com líderes de China, Canadá e México podem afetar acordos comerciais, políticas de investimento e relações internacionais do Brasil.",
       "nota": 8
+    },
+    {
+      "titulo": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-13T22:47:31.000Z",
+      "resumo": "O Fed enfrenta a possibilidade de que o Warsh não consiga evitar o caso Cook, que testou Jerome Powell. O caso envolve questões de supervisão e pode influenciar decisões de política monetária.",
+      "porQueImporta": "A possibilidade de o Fed enfrentar dificuldades em evitar o caso Cook pode sinalizar instabilidade na política monetária americana, impactando mercados globais e taxas de juros.",
+      "nota": 7
     }
   ]
 }
