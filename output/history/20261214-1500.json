@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-14T15:00:32.617Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Analistas elevam projeção de inflação em 2026; estimativa de crescimento do PIB se mantém",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/14/analistas-elevam-projecao-de-inflacao-e-reduzem-estimativa-de-crescimento-do-pib-em-2026.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-14T12:07:23.000Z",
+      "resumo": "Os economistas do mercado financeiro elevaram a estimativa de inflação para 2026, mantendo a projeção de crescimento do PIB.",
+      "porQueImporta": "A projeção de inflação afeta decisões de consumo e investimento no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-14T14:31:33.000Z",
+      "resumo": "O presidente do Fed de St. Louis, Musalem, indicou que mais aumentos de taxa podem ocorrer para controlar a inflação.",
+      "porQueImporta": "Decisões de taxa de juros influenciam crédito, inflação e mercados globais.",
+      "nota": 8
+    },
+    {
+      "titulo": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-14T14:02:51.000Z",
+      "resumo": "A BP firmou um acordo de US$ 3,6 bilhões para vender seu último negócio no Mar do Norte, encerrando operações de perfuração offshore.",
+      "porQueImporta": "A venda de ativos da BP pode impactar preços de energia e investidores globais.",
+      "nota": 8
+    }
+  ]
+}

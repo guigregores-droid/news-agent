@@ -1,3 +1,3 @@
-{"t":"2026-12-14T09:00:38.223Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-14T09:00:39.266Z","evento":"modelo","passo":1,"tokensEntrada":2803,"tokensSaida":336,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-14T09:00:39.269Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"A saída da BP do Mar do Norte pode alterar a dinâmica energética do Reino Unido e afetar preços de energia e empregos.\",\"resumo\":\"A BP concordou com um acor","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-14T15:00:31.625Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-14T15:00:32.614Z","evento":"modelo","passo":1,"tokensEntrada":2746,"tokensSaida":244,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-14T15:00:32.617Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":24,\"nota\":9,\"porQueImporta\":\"A projeção de inflação afeta decisões de consumo e investimento no Brasil.\",\"resumo\":\"Os economistas do mercado financeiro elevaram a estimativa de inflaçã","ok":true,"tamanhoResultado":19}
