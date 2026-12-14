@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 14/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 14/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Copersucar adota biometano no transporte de etanol marítimo
+## 1. BP agrees $3.6bn deal to exit North Sea after 60 years
 
-A Copersucar iniciou o uso de caminhões movidos a biometano para transportar etanol ao Porto de Santos, reduzindo em dez vezes a intensidade de carbono da etapa de transporte para 0,1 gCO2eq/MJ. A operação faz parte da iniciativa BioRota e pode ampliar a adoção de biometano em todas as usinas associadas.
+A BP concordou com um acordo de US$ 3,6 bilhões para encerrar suas operações no Mar do Norte após 60 anos, o que pode gerar debate sobre a estratégia energética britânica e o futuro da indústria de petróleo e gás.
 
-**Por que importa:** A redução de emissões no transporte de etanol pode influenciar custos e regulações ambientais no setor de combustíveis no Brasil e internacionalmente.
+**Por que importa:** A saída da BP do Mar do Norte pode alterar a dinâmica energética do Reino Unido e afetar preços de energia e empregos.
 
-Nota 9/10 · InfoMoney · 13/12/2026, 19:40 · [Ler matéria](https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/)
+Nota 9/10 · BBC Business · 14/12/2026, 05:45 · [Ler matéria](https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss)
 
-## 2. Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México
+## 2. Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços
 
-Lula viajou para a reunião do G20 e prevê encontros com líderes da China, Canadá e México. A viagem ocorreu em meio a discussões sobre a agenda internacional e a escolha de ministros para a Esplanada.
+Economistas projetam que a inflação em 2027 pode chegar a 5,6% no IPCA, acima do teto da meta, impulsionada por El Niño, fim da escala 6×1 e reforma tributária, mas consumo e preços de alimentos podem conter a pressão.
 
-**Por que importa:** A presença de Lula no G20 e os encontros com líderes de China, Canadá e México podem afetar acordos comerciais, políticas de investimento e relações internacionais do Brasil.
+**Por que importa:** As projeções de inflação alta impactam o poder de compra e as decisões de política monetária no Brasil.
 
-Nota 8/10 · InfoMoney · 13/12/2026, 19:20 · [Ler matéria](https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/)
+Nota 8/10 · InfoMoney · 14/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/)
 
-## 3. Fed's Warsh may not be able to avoid the Cook case much longer
+## 3. Ibovespa acompanha hoje encontro do G20, Focus e relatório da Opep
 
-O Fed enfrenta a possibilidade de que o Warsh não consiga evitar o caso Cook, que testou Jerome Powell. O caso envolve questões de supervisão e pode influenciar decisões de política monetária.
+O Ibovespa acompanha o encontro do G20, foco e relatório da Opep, além de indicadores da China, ata do Copom, inflação americana e decisões de juros de bancos centrais, que estão no radar dos investidores.
 
-**Por que importa:** A possibilidade de o Fed enfrentar dificuldades em evitar o caso Cook pode sinalizar instabilidade na política monetária americana, impactando mercados globais e taxas de juros.
+**Por que importa:** O Ibovespa acompanha decisões de juros e inflação globais, influenciando investidores e a economia brasileira.
 
-Nota 7/10 · CNBC Economy · 13/12/2026, 19:47 · [Ler matéria](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html)
+Nota 8/10 · Exame · 14/12/2026, 02:00 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-14-12-2026/)

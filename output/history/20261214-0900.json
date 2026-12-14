@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-14T09:00:39.269Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-14T08:45:52.000Z",
+      "resumo": "A BP concordou com um acordo de US$ 3,6 bilhões para encerrar suas operações no Mar do Norte após 60 anos, o que pode gerar debate sobre a estratégia energética britânica e o futuro da indústria de petróleo e gás.",
+      "porQueImporta": "A saída da BP do Mar do Norte pode alterar a dinâmica energética do Reino Unido e afetar preços de energia e empregos.",
+      "nota": 9
+    },
+    {
+      "titulo": "Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços",
+      "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-14T08:00:00.000Z",
+      "resumo": "Economistas projetam que a inflação em 2027 pode chegar a 5,6% no IPCA, acima do teto da meta, impulsionada por El Niño, fim da escala 6×1 e reforma tributária, mas consumo e preços de alimentos podem conter a pressão.",
+      "porQueImporta": "As projeções de inflação alta impactam o poder de compra e as decisões de política monetária no Brasil.",
+      "nota": 8
+    },
+    {
+      "titulo": "Ibovespa acompanha hoje encontro do G20, Focus e relatório da Opep",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-14-12-2026/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-14T05:00:39.000Z",
+      "resumo": "O Ibovespa acompanha o encontro do G20, foco e relatório da Opep, além de indicadores da China, ata do Copom, inflação americana e decisões de juros de bancos centrais, que estão no radar dos investidores.",
+      "porQueImporta": "O Ibovespa acompanha decisões de juros e inflação globais, influenciando investidores e a economia brasileira.",
+      "nota": 8
+    }
+  ]
+}
