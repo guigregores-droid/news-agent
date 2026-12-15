@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 15/12/2026, 12:21 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 15/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação
+## 1. Brasil não assina declaração do G20 divulgada pela Casa Branca após cúpula de Trump
 
-Bolsas dos EUA avançam após dados de inflação. Bradesco BBI revisou estimativas para bens de capital, investidores veem Ibovespa acima de 180 mil pontos em 2027 e aumento na expectativa de corte da Selic.
+O Brasil optou por não assinar a declaração do G20 divulgada pela Casa Branca, que defende a soberania nacional na governança de novas tecnologias e o fortalecimento das cadeias de minerais críticos.
 
-**Por que importa:** Reflete expectativas de mercado e política monetária que afetam investimentos e consumo.
+**Por que importa:** A decisão do Brasil de não assinar a declaração do G20 pode afetar sua influência em políticas globais de tecnologia e minerais críticos, impactando setores estratégicos nacionais.
 
-Nota 9/10 · InfoMoney · 15/12/2026, 12:11 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/)
+Nota 9/10 · InfoMoney · 15/12/2026, 17:57 · [Ler matéria](https://www.infomoney.com.br/mundo/brasil-nao-assina-declaracao-do-g20-divulgada-pela-casa-branca-apos-cupula-de-trump/)
 
-## 2. Após safra recorde, produção de grãos deve cair no Brasil em 2027
+## 2. Portos: os desafios da última milha na logística mineral brasileira
 
-Após safra recorde, produção de grãos deve cair 2% em 2027. Arroz, trigo e milho terão queda, segundo Instituto Brasileiro de Geografia e Estatística (IBGE).
+Especialistas avaliam que o Brasil precisa avançar na infraestrutura de integração mina-porto para atender aos maiores volumes de produção previstos, destacando desafios na última milha da logística mineral.
 
-**Por que importa:** Impacta preços de alimentos e a balança comercial do Brasil, influenciando inflação e renda familiar.
+**Por que importa:** Melhorar a infraestrutura de integração mina-porto é crucial para aumentar a competitividade das exportações minerais brasileiras e reduzir custos logísticos.
 
-Nota 8/10 · G1 Economia · 15/12/2026, 10:37 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/safra-cair-2027.ghtml)
+Nota 8/10 · InfoMoney · 15/12/2026, 17:51 · [Ler matéria](https://www.infomoney.com.br/mercados/portos-os-desafios-da-ultima-milha-na-logistica-mineral-brasileira/)
 
-## 3. Embraer entrega primeiro avião militar C-390 Millennium à Coreia do Sul
+## 3. Comissão do Congresso aprova medida provisória que cria o Desenrola Brasil 3.0
 
-Embraer entrega primeiro avião militar C-390 Millennium à Coreia do Sul. A aeronave foi entregue em São José dos Campos, SP, marcando avanço na exportação de tecnologia militar.
+A comissão mista do Congresso aprovou a medida provisória que cria o programa Desenrola Brasil 3.0, visando simplificar processos e facilitar o acesso a crédito para micro e pequenas empresas.
 
-**Por que importa:** Reforça posição estratégica da indústria aeroespacial brasileira e relações comerciais internacionais.
+**Por que importa:** A medida provisória cria um programa de simplificação tributária que pode reduzir a burocracia e facilitar o acesso a crédito para micro e pequenas empresas, impulsionando a economia local.
 
-Nota 7/10 · G1 Economia · 15/12/2026, 09:46 · [Ler matéria](https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/embraer-entrega-primeiro-aviao-militar-c-390-millennium-a-coreia-do-sul.ghtml)
+Nota 7/10 · G1 Economia · 15/12/2026, 16:35 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/15/comissao-do-congresso-aprova-medida-provisoria-que-cria-o-desenrola-brasil-30.ghtml)

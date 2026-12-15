@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-15T21:00:25.470Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Brasil não assina declaração do G20 divulgada pela Casa Branca após cúpula de Trump",
+      "url": "https://www.infomoney.com.br/mundo/brasil-nao-assina-declaracao-do-g20-divulgada-pela-casa-branca-apos-cupula-de-trump/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-15T20:57:44.000Z",
+      "resumo": "O Brasil optou por não assinar a declaração do G20 divulgada pela Casa Branca, que defende a soberania nacional na governança de novas tecnologias e o fortalecimento das cadeias de minerais críticos.",
+      "porQueImporta": "A decisão do Brasil de não assinar a declaração do G20 pode afetar sua influência em políticas globais de tecnologia e minerais críticos, impactando setores estratégicos nacionais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Portos: os desafios da última milha na logística mineral brasileira",
+      "url": "https://www.infomoney.com.br/mercados/portos-os-desafios-da-ultima-milha-na-logistica-mineral-brasileira/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-15T20:51:35.000Z",
+      "resumo": "Especialistas avaliam que o Brasil precisa avançar na infraestrutura de integração mina-porto para atender aos maiores volumes de produção previstos, destacando desafios na última milha da logística mineral.",
+      "porQueImporta": "Melhorar a infraestrutura de integração mina-porto é crucial para aumentar a competitividade das exportações minerais brasileiras e reduzir custos logísticos.",
+      "nota": 8
+    },
+    {
+      "titulo": "Comissão do Congresso aprova medida provisória que cria o Desenrola Brasil 3.0",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/comissao-do-congresso-aprova-medida-provisoria-que-cria-o-desenrola-brasil-30.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-15T19:35:08.000Z",
+      "resumo": "A comissão mista do Congresso aprovou a medida provisória que cria o programa Desenrola Brasil 3.0, visando simplificar processos e facilitar o acesso a crédito para micro e pequenas empresas.",
+      "porQueImporta": "A medida provisória cria um programa de simplificação tributária que pode reduzir a burocracia e facilitar o acesso a crédito para micro e pequenas empresas, impulsionando a economia local.",
+      "nota": 7
+    }
+  ]
+}
