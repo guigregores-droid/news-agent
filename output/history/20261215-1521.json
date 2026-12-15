@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-15T15:21:45.035Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-15T15:11:13.000Z",
+      "resumo": "Bolsas dos EUA avançam após dados de inflação. Bradesco BBI revisou estimativas para bens de capital, investidores veem Ibovespa acima de 180 mil pontos em 2027 e aumento na expectativa de corte da Selic.",
+      "porQueImporta": "Reflete expectativas de mercado e política monetária que afetam investimentos e consumo.",
+      "nota": 9
+    },
+    {
+      "titulo": "Após safra recorde, produção de grãos deve cair no Brasil em 2027",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/safra-cair-2027.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-15T13:37:58.000Z",
+      "resumo": "Após safra recorde, produção de grãos deve cair 2% em 2027. Arroz, trigo e milho terão queda, segundo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+      "porQueImporta": "Impacta preços de alimentos e a balança comercial do Brasil, influenciando inflação e renda familiar.",
+      "nota": 8
+    },
+    {
+      "titulo": "Embraer entrega primeiro avião militar C-390 Millennium à Coreia do Sul",
+      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/embraer-entrega-primeiro-aviao-militar-c-390-millennium-a-coreia-do-sul.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-15T12:46:21.000Z",
+      "resumo": "Embraer entrega primeiro avião militar C-390 Millennium à Coreia do Sul. A aeronave foi entregue em São José dos Campos, SP, marcando avanço na exportação de tecnologia militar.",
+      "porQueImporta": "Reforça posição estratégica da indústria aeroespacial brasileira e relações comerciais internacionais.",
+      "nota": 7
+    }
+  ]
+}

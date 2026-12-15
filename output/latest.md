@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 15/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 15/12/2026, 12:21 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar
+## 1. Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação
 
-O dólar tocou R$5,80, mas a ata do Copom reduziu as chances de alívio monetário no início de 2027, mantendo a pressão sobre a moeda.
+Bolsas dos EUA avançam após dados de inflação. Bradesco BBI revisou estimativas para bens de capital, investidores veem Ibovespa acima de 180 mil pontos em 2027 e aumento na expectativa de corte da Selic.
 
-**Por que importa:** Impacto direto na inflação e no câmbio, afetando o poder de compra e investimentos.
+**Por que importa:** Reflete expectativas de mercado e política monetária que afetam investimentos e consumo.
 
-Nota 9/10 · InfoMoney · 15/12/2026, 11:48 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/)
+Nota 9/10 · InfoMoney · 15/12/2026, 12:11 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/)
 
-## 2. Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões
+## 2. Após safra recorde, produção de grãos deve cair no Brasil em 2027
 
-As exportações do agronegócio brasileiro atingiram US$15,4 bilhões em novembro, o maior valor já registrado, impulsionando a balança comercial.
+Após safra recorde, produção de grãos deve cair 2% em 2027. Arroz, trigo e milho terão queda, segundo Instituto Brasileiro de Geografia e Estatística (IBGE).
 
-**Por que importa:** Aumento nas exportações agrícolas fortalece a balança comercial e gera empregos no setor.
+**Por que importa:** Impacta preços de alimentos e a balança comercial do Brasil, influenciando inflação e renda familiar.
 
-Nota 8/10 · G1 Economia · 15/12/2026, 11:48 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml)
+Nota 8/10 · G1 Economia · 15/12/2026, 10:37 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/safra-cair-2027.ghtml)
 
-## 3. CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido
+## 3. Embraer entrega primeiro avião militar C-390 Millennium à Coreia do Sul
 
-A CNI estima queda de 1,7 % na indústria de transformação em 2027, o segundo tombo consecutivo, sinalizando pressão sobre o PIB e empregos.
+Embraer entrega primeiro avião militar C-390 Millennium à Coreia do Sul. A aeronave foi entregue em São José dos Campos, SP, marcando avanço na exportação de tecnologia militar.
 
-**Por que importa:** Previsão de queda na indústria de transformação indica risco de desaceleração econômica e impacto no emprego.
+**Por que importa:** Reforça posição estratégica da indústria aeroespacial brasileira e relações comerciais internacionais.
 
-Nota 7/10 · G1 Economia · 15/12/2026, 10:42 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/15/cni-estima-queda-de-17percent-na-industria-de-transformacao-em-2027-o-segundo-tombo-seguido.ghtml)
+Nota 7/10 · G1 Economia · 15/12/2026, 09:46 · [Ler matéria](https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/embraer-entrega-primeiro-aviao-militar-c-390-millennium-a-coreia-do-sul.ghtml)

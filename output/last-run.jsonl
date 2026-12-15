@@ -1,3 +1,5 @@
-{"t":"2026-12-15T15:00:27.511Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-15T15:00:28.219Z","evento":"modelo","passo":1,"tokensEntrada":2731,"tokensSaida":283,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-15T15:00:28.223Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"Impacto direto na inflação e no câmbio, afetando o poder de compra e investimentos.\",\"resumo\":\"O dólar tocou R$5,80, mas a ata do Copom reduziu as chances d","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-15T15:21:43.402Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-15T15:21:44.136Z","evento":"modelo","passo":1,"tokensEntrada":2720,"tokensSaida":64,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-15T15:21:44.195Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":5}","ok":true,"tamanhoResultado":2526}
+{"t":"2026-12-15T15:21:45.033Z","evento":"modelo","passo":2,"tokensEntrada":3358,"tokensSaida":301,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-15T15:21:45.035Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"Reflete expectativas de mercado e política monetária que afetam investimentos e consumo.\",\"resumo\":\"Bolsas dos EUA avançam após dados de inflação. Bradesco ","ok":true,"tamanhoResultado":19}
