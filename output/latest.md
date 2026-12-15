@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 15/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 15/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dow Jones futuro sobe após balanço da Oracle aliviar temores com IA; Bitcoin cai 5%
+## 1. Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar
 
-Resultados da Oracle trouxeram alívio aos investidores abalados por dúvidas sobre a sustentabilidade do boom da inteligência artificial, impulsionando o Dow Jones futuro.
+O dólar tocou R$5,80, mas a ata do Copom reduziu as chances de alívio monetário no início de 2027, mantendo a pressão sobre a moeda.
 
-**Por que importa:** Os resultados da Oracle influenciam o mercado de ações e a percepção sobre a IA, afetando investidores e empresas que dependem de tecnologia.
+**Por que importa:** Impacto direto na inflação e no câmbio, afetando o poder de compra e investimentos.
 
-Nota 9/10 · InfoMoney · 15/12/2026, 05:46 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-apos-balanco-da-oracle-aliviar-temores-com-ia-bitcoin-cai-5/)
+Nota 9/10 · InfoMoney · 15/12/2026, 11:48 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/)
 
-## 2. Comércio de minerais críticos dispara 61% em um ano, mostra relatório da ONU
+## 2. Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões
 
-O comércio mundial de minerais críticos disparou 61% em um ano, acompanhando a demanda por baterias, energia eólica e equipamentos de IA, com previsão de atingir US$ 41,1 trilhões em 2026.
+As exportações do agronegócio brasileiro atingiram US$15,4 bilhões em novembro, o maior valor já registrado, impulsionando a balança comercial.
 
-**Por que importa:** O aumento de 61% no comércio de minerais críticos indica crescimento da demanda por baterias e IA, impactando preços e cadeias de suprimentos globais.
+**Por que importa:** Aumento nas exportações agrícolas fortalece a balança comercial e gera empregos no setor.
 
-Nota 8/10 · InfoMoney · 15/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/comercio-de-minerais-criticos-cresce-61-e-esta-entre-os-que-mais-avancam-em-2026/)
+Nota 8/10 · G1 Economia · 15/12/2026, 11:48 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml)
 
-## 3. US signs trade deals with Vietnam and India at G20
+## 3. CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido
 
-Os EUA assinaram acordos comerciais com Vietnã e Índia no G20, prometendo reduzir tarifas sobre exportações americanas e impulsionar setores de agricultura, defesa e aeroespacial.
+A CNI estima queda de 1,7 % na indústria de transformação em 2027, o segundo tombo consecutivo, sinalizando pressão sobre o PIB e empregos.
 
-**Por que importa:** Os acordos de comércio com Vietnã e Índia podem reduzir tarifas e abrir novos mercados para exportações americanas, afetando setores como agricultura e defesa.
+**Por que importa:** Previsão de queda na indústria de transformação indica risco de desaceleração econômica e impacto no emprego.
 
-Nota 7/10 · BBC Business · 15/12/2026, 01:05 · [Ler matéria](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss)
+Nota 7/10 · G1 Economia · 15/12/2026, 10:42 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/15/cni-estima-queda-de-17percent-na-industria-de-transformacao-em-2027-o-segundo-tombo-seguido.ghtml)

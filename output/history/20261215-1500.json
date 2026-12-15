@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-15T15:00:28.223Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-15T14:48:31.000Z",
+      "resumo": "O dólar tocou R$5,80, mas a ata do Copom reduziu as chances de alívio monetário no início de 2027, mantendo a pressão sobre a moeda.",
+      "porQueImporta": "Impacto direto na inflação e no câmbio, afetando o poder de compra e investimentos.",
+      "nota": 9
+    },
+    {
+      "titulo": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-15T14:48:00.000Z",
+      "resumo": "As exportações do agronegócio brasileiro atingiram US$15,4 bilhões em novembro, o maior valor já registrado, impulsionando a balança comercial.",
+      "porQueImporta": "Aumento nas exportações agrícolas fortalece a balança comercial e gera empregos no setor.",
+      "nota": 8
+    },
+    {
+      "titulo": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/15/cni-estima-queda-de-17percent-na-industria-de-transformacao-em-2027-o-segundo-tombo-seguido.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-15T13:42:38.000Z",
+      "resumo": "A CNI estima queda de 1,7 % na indústria de transformação em 2027, o segundo tombo consecutivo, sinalizando pressão sobre o PIB e empregos.",
+      "porQueImporta": "Previsão de queda na indústria de transformação indica risco de desaceleração econômica e impacto no emprego.",
+      "nota": 7
+    }
+  ]
+}
