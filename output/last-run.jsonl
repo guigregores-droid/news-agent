@@ -1,3 +1,3 @@
-{"t":"2026-12-15T03:00:31.636Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-15T03:00:32.534Z","evento":"modelo","passo":1,"tokensEntrada":2630,"tokensSaida":256,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-15T03:00:32.538Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A queda na economia chinesa pode afetar cadeias globais e mercados emergentes.\",\"resumo\":\"A economia da China mostrou fraqueza em novembro, com indicadores ","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-15T09:00:23.969Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-15T09:00:24.770Z","evento":"modelo","passo":1,"tokensEntrada":2728,"tokensSaida":320,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-15T09:00:24.773Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"Os resultados da Oracle influenciam o mercado de ações e a percepção sobre a IA, afetando investidores e empresas que dependem de tecnologia.\",\"resumo\":\"Res","ok":true,"tamanhoResultado":19}
