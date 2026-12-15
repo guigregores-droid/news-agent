@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-15T03:00:32.538Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-15T02:37:41.000Z",
+      "resumo": "A economia da China mostrou fraqueza em novembro, com indicadores de investimento em queda e desempenho pior do que o esperado.",
+      "porQueImporta": "A queda na economia chinesa pode afetar cadeias globais e mercados emergentes.",
+      "nota": 9
+    },
+    {
+      "titulo": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-14T11:07:32.000Z",
+      "resumo": "A inflação varejista na Índia subiu 6,17% em novembro, abaixo das previsões, mas ainda acima do limiar de 6% do banco central, podendo levar a mais aumentos de taxa.",
+      "porQueImporta": "A inflação no Brasil pode influenciar decisões de política monetária e custo de vida.",
+      "nota": 8
+    },
+    {
+      "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-14T22:49:52.000Z",
+      "resumo": "O Mercado Livre aumentou em até 40% os preços dos planos de assinatura Meli+ no Brasil, com novos valores a partir de hoje.",
+      "porQueImporta": "Aumento de preços de assinaturas afeta consumidores e pode impactar receita da empresa.",
+      "nota": 7
+    }
+  ]
+}

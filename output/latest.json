@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-14T21:00:31.198Z",
+  "geradoEm": "2026-12-15T03:00:32.538Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Crise do BRB: governadora do DF se reúne com Durigan e Trabuco e fala em 'convergência' por 'solução definitiva'",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-14T20:31:51.000Z",
-      "resumo": "A governadora do DF, Celina Leão, se reuniu com os ministros Durigan e Trabuco para discutir a crise do Banco de Brasília (BRB) e buscar uma solução definitiva.",
-      "porQueImporta": "A crise do BRB pode afetar a estabilidade financeira e a confiança dos investidores no Brasil.",
+      "titulo": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-15T02:37:41.000Z",
+      "resumo": "A economia da China mostrou fraqueza em novembro, com indicadores de investimento em queda e desempenho pior do que o esperado.",
+      "porQueImporta": "A queda na economia chinesa pode afetar cadeias globais e mercados emergentes.",
       "nota": 9
     },
     {
-      "titulo": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-14T19:05:32.000Z",
-      "resumo": "A fintech norte-americana Circle Internet Group solicitou ao Banco Central uma licença para atuar como emissora da stablecoin USDC no Brasil.",
-      "porQueImporta": "A entrada da Circle no Brasil pode ampliar o ecossistema de stablecoins e impactar o mercado de criptoativos no país.",
+      "titulo": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-14T11:07:32.000Z",
+      "resumo": "A inflação varejista na Índia subiu 6,17% em novembro, abaixo das previsões, mas ainda acima do limiar de 6% do banco central, podendo levar a mais aumentos de taxa.",
+      "porQueImporta": "A inflação no Brasil pode influenciar decisões de política monetária e custo de vida.",
       "nota": 8
     },
     {
-      "titulo": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-14T14:35:08.000Z",
-      "resumo": "O chefe de M&A da JPMorgan, Charlie Bouckaert, afirmou que os gastos com infraestrutura de IA provavelmente atingirão um pico em 2027 antes de se estabilizarem devido a restrições.",
-      "porQueImporta": "O teto de gastos em infraestrutura de IA pode influenciar investimentos corporativos e a competitividade tecnológica.",
+      "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-14T22:49:52.000Z",
+      "resumo": "O Mercado Livre aumentou em até 40% os preços dos planos de assinatura Meli+ no Brasil, com novos valores a partir de hoje.",
+      "porQueImporta": "Aumento de preços de assinaturas afeta consumidores e pode impactar receita da empresa.",
       "nota": 7
     }
   ]

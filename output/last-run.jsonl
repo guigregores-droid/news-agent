@@ -1,3 +1,3 @@
-{"t":"2026-12-14T21:00:30.267Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-14T21:00:31.195Z","evento":"modelo","passo":1,"tokensEntrada":2793,"tokensSaida":290,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-14T21:00:31.198Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"A crise do BRB pode afetar a estabilidade financeira e a confiança dos investidores no Brasil.\",\"resumo\":\"A governadora do DF, Celina Leão, se reuniu com os","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-15T03:00:31.636Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-15T03:00:32.534Z","evento":"modelo","passo":1,"tokensEntrada":2630,"tokensSaida":256,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-15T03:00:32.538Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A queda na economia chinesa pode afetar cadeias globais e mercados emergentes.\",\"resumo\":\"A economia da China mostrou fraqueza em novembro, com indicadores ","ok":true,"tamanhoResultado":19}
