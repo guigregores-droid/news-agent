@@ -1,3 +1,7 @@
-{"t":"2026-12-16T09:00:28.861Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-16T09:00:29.513Z","evento":"modelo","passo":1,"tokensEntrada":2756,"tokensSaida":258,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-16T09:00:29.517Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Impacto direto nos mercados globais e nas decisões de investimento dos brasileiros.\",\"resumo\":\"Os futuros de NY subiram após dois dias de perdas, impulsiona","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-16T09:28:58.199Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-16T09:28:58.658Z","evento":"modelo","passo":1,"tokensEntrada":2798,"tokensSaida":65,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-16T09:28:58.691Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":4}","ok":true,"tamanhoResultado":2526}
+{"t":"2026-12-16T09:28:59.298Z","evento":"tool_use_failed","passo":2}
+{"t":"2026-12-16T09:29:17.218Z","evento":"tool_use_failed","passo":3}
+{"t":"2026-12-16T09:29:45.808Z","evento":"modelo","passo":4,"tokensEntrada":3660,"tokensSaida":319,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-16T09:29:45.810Z","evento":"ferramenta","passo":4,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"A trajetória dos juros de longo prazo influencia diretamente o desempenho da Bolsa, afetando investidores e a economia brasileira.\",\"resumo\":\"Um estudo do I","ok":true,"tamanhoResultado":19}
