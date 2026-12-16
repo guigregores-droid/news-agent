@@ -1,5 +1,3 @@
-{"t":"2026-12-15T21:00:23.821Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-15T21:00:24.465Z","evento":"modelo","passo":1,"tokensEntrada":2708,"tokensSaida":62,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-15T21:00:24.667Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":4}","ok":true,"tamanhoResultado":2526}
-{"t":"2026-12-15T21:00:25.468Z","evento":"modelo","passo":2,"tokensEntrada":3449,"tokensSaida":349,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-15T21:00:25.470Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A decisão do Brasil de não assinar a declaração do G20 pode afetar sua influência em políticas globais de tecnologia e minerais críticos, impactando setores","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-16T03:00:24.414Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-16T03:00:25.241Z","evento":"modelo","passo":1,"tokensEntrada":2638,"tokensSaida":299,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-16T03:00:25.244Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":21,\"nota\":9,\"porQueImporta\":\"Decisões de taxa de juros do Fed afetam crédito, inflação e mercados globais.\",\"resumo\":\"O presidente do Fed, Williams, indicou que o banco central pode co","ok":true,"tamanhoResultado":19}

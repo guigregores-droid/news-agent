@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-16T03:00:25.244Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-15T20:34:26.000Z",
+      "resumo": "O presidente do Fed, Williams, indicou que o banco central pode continuar aumentando as taxas de juros, citando o impacto da IA na economia.",
+      "porQueImporta": "Decisões de taxa de juros do Fed afetam crédito, inflação e mercados globais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-15T23:44:46.000Z",
+      "resumo": "A Câmara aprovou o texto-base da medida provisória que cria o Desenrola Brasil 3.0, que visa ampliar o acesso a gás do povo e reduzir tarifas.",
+      "porQueImporta": "O programa Desenrola Brasil 3.0 pode reduzir custos de energia para famílias e empresas, influenciando o consumo e a competitividade.",
+      "nota": 8
+    },
+    {
+      "titulo": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-15T15:45:12.000Z",
+      "resumo": "Em novembro, os preços ao atacado caíram 0,1%, mas a inflação subjacente, excluindo alimentos e energia, subiu 0,4%.",
+      "porQueImporta": "A variação nos preços ao atacado reflete pressões inflacionárias que afetam o custo de produção e, consequentemente, os preços ao consumidor.",
+      "nota": 7
+    }
+  ]
+}
