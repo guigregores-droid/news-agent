@@ -1,7 +1,3 @@
-{"t":"2026-12-16T09:28:58.199Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-16T09:28:58.658Z","evento":"modelo","passo":1,"tokensEntrada":2798,"tokensSaida":65,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-16T09:28:58.691Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":4}","ok":true,"tamanhoResultado":2526}
-{"t":"2026-12-16T09:28:59.298Z","evento":"tool_use_failed","passo":2}
-{"t":"2026-12-16T09:29:17.218Z","evento":"tool_use_failed","passo":3}
-{"t":"2026-12-16T09:29:45.808Z","evento":"modelo","passo":4,"tokensEntrada":3660,"tokensSaida":319,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-16T09:29:45.810Z","evento":"ferramenta","passo":4,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"A trajetória dos juros de longo prazo influencia diretamente o desempenho da Bolsa, afetando investidores e a economia brasileira.\",\"resumo\":\"Um estudo do I","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-16T15:00:37.480Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-16T15:00:38.234Z","evento":"modelo","passo":1,"tokensEntrada":2681,"tokensSaida":314,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-16T15:00:38.237Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"A expansão dos ETFs de renda fixa reflete mudanças na preferência dos investidores e pode influenciar a liquidez e os custos de captação no mercado brasilei","ok":true,"tamanhoResultado":19}

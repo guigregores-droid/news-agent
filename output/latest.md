@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 16/12/2026, 06:29 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 16/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA
+## 1. ETFs de renda fixa mais que dobram de tamanho na B3 e somam R$ 76,3 bilhões
 
-Um estudo do Itaú BBA mostra que a queda dos juros de dez anos pode impulsionar o Ibovespa, mesmo com a Selic parada, destacando a importância das taxas de longo prazo para o mercado acionário.
+Os ETFs de renda fixa na B3 mais que dobraram de tamanho entre janeiro e novembro, somando R$ 76,3 bilhões, com 84 produtos em negociação.
 
-**Por que importa:** A trajetória dos juros de longo prazo influencia diretamente o desempenho da Bolsa, afetando investidores e a economia brasileira.
+**Por que importa:** A expansão dos ETFs de renda fixa reflete mudanças na preferência dos investidores e pode influenciar a liquidez e os custos de captação no mercado brasileiro.
 
-Nota 9/10 · InfoMoney · 16/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/mercados/queda-da-selic-garante-alta-da-bolsa-itau-bba-aponta-o-que-realmente-move-o-ibovespa/)
+Nota 9/10 · InfoMoney · 16/12/2026, 11:48 · [Ler matéria](https://www.infomoney.com.br/onde-investir/etfs-de-renda-fixa-mais-que-dobram-de-tamanho-na-b3-e-somam-r-763-bilhoes/)
 
-## 2. No mês da Black Friday, varejo cai 2,9% e tem a maior queda em quase dois anos
+## 2. Carros terão etiqueta com origem das peças e só alguns poderão dizer 'feito no Brasil', entenda
 
-O índice de varejo caiu 2,9% no mês da Black Friday, registrando a maior queda em quase dois anos, com retração em 23 dos 27 estados e em todos os oito segmentos.
+A partir de janeiro de 2028, carros vendidos no Brasil terão etiqueta indicando origem das peças; apenas alguns poderão afirmar que o veículo é "feito no Brasil".
 
-**Por que importa:** A queda do varejo na Black Friday reflete a saúde do consumo interno, impactando empresas, empregos e a inflação brasileira.
+**Por que importa:** A exigência de etiqueta de origem das peças altera a cadeia de produção e pode impactar custos, preços e a percepção de valor dos consumidores.
 
-Nota 8/10 · InfoMoney · 16/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/economia/mesmo-com-black-friday-varejo-tem-em-novembro-a-maior-queda-mensal-desde-2024/)
+Nota 8/10 · G1 Economia · 16/12/2026, 10:19 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/16/carros-etiqueta-com-origem-das-pecas.ghtml)
 
-## 3. Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory
+## 3. Cade aprova compra da farmacêutica Medley pela EMS
 
-Mercados de previsão indicam que a chance de o S&P 500 fechar o ano em alta caiu para 70%, de mais de 90% anteriormente, sinalizando maior incerteza nos mercados globais.
+A Cade aprovou a compra da farmacêutica Medley pela EMS, negócio avaliado em R$ 3,2 bilhões, após análise de impactos concorrenciais no mercado farmacêutico brasileiro.
 
-**Por que importa:** As previsões de queda na probabilidade de o S&P 500 terminar o ano em positivo afetam investidores globais e podem influenciar fluxos de capitais para o Brasil.
+**Por que importa:** A aquisição de Medley pela EMS por R$ 3,2 bilhões pode consolidar a posição de mercado, afetar concorrência e influenciar preços de medicamentos.
 
-Nota 7/10 · CNBC Finance · 15/12/2026, 16:25 · [Ler matéria](https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html)
+Nota 8/10 · Exame · 16/12/2026, 08:15 · [Ler matéria](https://exame.com/exame-in/cade-aprova-compra-da-farmaceutica-medley-pela-ems/)
