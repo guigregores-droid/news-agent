@@ -1,3 +1,3 @@
-{"t":"2026-12-16T03:00:24.414Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-16T03:00:25.241Z","evento":"modelo","passo":1,"tokensEntrada":2638,"tokensSaida":299,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-16T03:00:25.244Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":21,\"nota\":9,\"porQueImporta\":\"Decisões de taxa de juros do Fed afetam crédito, inflação e mercados globais.\",\"resumo\":\"O presidente do Fed, Williams, indicou que o banco central pode co","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-16T09:00:28.861Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-16T09:00:29.513Z","evento":"modelo","passo":1,"tokensEntrada":2756,"tokensSaida":258,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-16T09:00:29.517Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Impacto direto nos mercados globais e nas decisões de investimento dos brasileiros.\",\"resumo\":\"Os futuros de NY subiram após dois dias de perdas, impulsiona","ok":true,"tamanhoResultado":19}
