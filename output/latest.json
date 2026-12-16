@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-16T15:00:38.237Z",
+  "geradoEm": "2026-12-16T21:00:24.966Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "ETFs de renda fixa mais que dobram de tamanho na B3 e somam R$ 76,3 bilhões",
-      "url": "https://www.infomoney.com.br/onde-investir/etfs-de-renda-fixa-mais-que-dobram-de-tamanho-na-b3-e-somam-r-763-bilhoes/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-16T14:48:34.000Z",
-      "resumo": "Os ETFs de renda fixa na B3 mais que dobraram de tamanho entre janeiro e novembro, somando R$ 76,3 bilhões, com 84 produtos em negociação.",
-      "porQueImporta": "A expansão dos ETFs de renda fixa reflete mudanças na preferência dos investidores e pode influenciar a liquidez e os custos de captação no mercado brasileiro.",
+      "titulo": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-16T20:56:02.000Z",
+      "resumo": "O Google pagará US$1 bilhão e permitirá que escolas dos EUA façam buscas sem usar o modo de IA, conforme acordo com a FTC.",
+      "porQueImporta": "O acordo afeta o mercado educacional e a regulação de tecnologia nos EUA, impactando custos e práticas de pesquisa.",
       "nota": 9
     },
     {
-      "titulo": "Carros terão etiqueta com origem das peças e só alguns poderão dizer 'feito no Brasil', entenda",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/16/carros-etiqueta-com-origem-das-pecas.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-16T13:19:18.000Z",
-      "resumo": "A partir de janeiro de 2028, carros vendidos no Brasil terão etiqueta indicando origem das peças; apenas alguns poderão afirmar que o veículo é \"feito no Brasil\".",
-      "porQueImporta": "A exigência de etiqueta de origem das peças altera a cadeia de produção e pode impactar custos, preços e a percepção de valor dos consumidores.",
+      "titulo": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
+      "url": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-16T19:57:07.000Z",
+      "resumo": "O PIB argentino caiu 1,6% no 3º trimestre de 2026, confirmando recessão técnica, com apenas 6 de 17 setores registrando alta anual.",
+      "porQueImporta": "A queda do PIB confirma a recessão da Argentina, influenciando investidores e políticas econômicas regionais.",
       "nota": 8
     },
     {
-      "titulo": "Cade aprova compra da farmacêutica Medley pela EMS",
-      "url": "https://exame.com/exame-in/cade-aprova-compra-da-farmaceutica-medley-pela-ems/",
+      "titulo": "Senado aprova Política Nacional de Economia Circular; entenda o que muda com a lei",
+      "url": "https://exame.com/esg/senado-aprova-politica-nacional-de-economia-circular-entenda-o-que-muda-com-a-lei/",
       "fonte": "Exame",
-      "publicadoEm": "2026-12-16T11:15:15.000Z",
-      "resumo": "A Cade aprovou a compra da farmacêutica Medley pela EMS, negócio avaliado em R$ 3,2 bilhões, após análise de impactos concorrenciais no mercado farmacêutico brasileiro.",
-      "porQueImporta": "A aquisição de Medley pela EMS por R$ 3,2 bilhões pode consolidar a posição de mercado, afetar concorrência e influenciar preços de medicamentos.",
-      "nota": 8
+      "publicadoEm": "2026-12-16T17:47:14.000Z",
+      "resumo": "O Senado aprovou a Política Nacional de Economia Circular, visando reduzir em 80% o volume de plástico nos oceanos até 2040 e eliminar a geração de resíduos.",
+      "porQueImporta": "A lei pode reduzir drasticamente a geração de resíduos e impactar setores industriais e consumidores no Brasil.",
+      "nota": 7
     }
   ]
 }

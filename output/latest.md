@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 16/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 16/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. ETFs de renda fixa mais que dobram de tamanho na B3 e somam R$ 76,3 bilhões
+## 1. Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.
 
-Os ETFs de renda fixa na B3 mais que dobraram de tamanho entre janeiro e novembro, somando R$ 76,3 bilhões, com 84 produtos em negociação.
+O Google pagará US$1 bilhão e permitirá que escolas dos EUA façam buscas sem usar o modo de IA, conforme acordo com a FTC.
 
-**Por que importa:** A expansão dos ETFs de renda fixa reflete mudanças na preferência dos investidores e pode influenciar a liquidez e os custos de captação no mercado brasileiro.
+**Por que importa:** O acordo afeta o mercado educacional e a regulação de tecnologia nos EUA, impactando custos e práticas de pesquisa.
 
-Nota 9/10 · InfoMoney · 16/12/2026, 11:48 · [Ler matéria](https://www.infomoney.com.br/onde-investir/etfs-de-renda-fixa-mais-que-dobram-de-tamanho-na-b3-e-somam-r-763-bilhoes/)
+Nota 9/10 · NYT Business · 16/12/2026, 17:56 · [Ler matéria](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html)
 
-## 2. Carros terão etiqueta com origem das peças e só alguns poderão dizer 'feito no Brasil', entenda
+## 2. PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país
 
-A partir de janeiro de 2028, carros vendidos no Brasil terão etiqueta indicando origem das peças; apenas alguns poderão afirmar que o veículo é "feito no Brasil".
+O PIB argentino caiu 1,6% no 3º trimestre de 2026, confirmando recessão técnica, com apenas 6 de 17 setores registrando alta anual.
 
-**Por que importa:** A exigência de etiqueta de origem das peças altera a cadeia de produção e pode impactar custos, preços e a percepção de valor dos consumidores.
+**Por que importa:** A queda do PIB confirma a recessão da Argentina, influenciando investidores e políticas econômicas regionais.
 
-Nota 8/10 · G1 Economia · 16/12/2026, 10:19 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/16/carros-etiqueta-com-origem-das-pecas.ghtml)
+Nota 8/10 · InfoMoney · 16/12/2026, 16:57 · [Ler matéria](https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/)
 
-## 3. Cade aprova compra da farmacêutica Medley pela EMS
+## 3. Senado aprova Política Nacional de Economia Circular; entenda o que muda com a lei
 
-A Cade aprovou a compra da farmacêutica Medley pela EMS, negócio avaliado em R$ 3,2 bilhões, após análise de impactos concorrenciais no mercado farmacêutico brasileiro.
+O Senado aprovou a Política Nacional de Economia Circular, visando reduzir em 80% o volume de plástico nos oceanos até 2040 e eliminar a geração de resíduos.
 
-**Por que importa:** A aquisição de Medley pela EMS por R$ 3,2 bilhões pode consolidar a posição de mercado, afetar concorrência e influenciar preços de medicamentos.
+**Por que importa:** A lei pode reduzir drasticamente a geração de resíduos e impactar setores industriais e consumidores no Brasil.
 
-Nota 8/10 · Exame · 16/12/2026, 08:15 · [Ler matéria](https://exame.com/exame-in/cade-aprova-compra-da-farmaceutica-medley-pela-ems/)
+Nota 7/10 · Exame · 16/12/2026, 14:47 · [Ler matéria](https://exame.com/esg/senado-aprova-politica-nacional-de-economia-circular-entenda-o-que-muda-com-a-lei/)
