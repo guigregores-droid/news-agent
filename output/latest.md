@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 16/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 16/12/2026, 19:34 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.
+## 1. Dólar sobe com visão de Fed duro, enquanto peso resiste à recessão técnica argentina
 
-O Google pagará US$1 bilhão e permitirá que escolas dos EUA façam buscas sem usar o modo de IA, conforme acordo com a FTC.
+O dólar subiu com a visão de Fed duro, enquanto o peso argentino resistiu à recessão técnica. Indicadores americanos impulsionaram a alta do câmbio.
 
-**Por que importa:** O acordo afeta o mercado educacional e a regulação de tecnologia nos EUA, impactando custos e práticas de pesquisa.
+**Por que importa:** A valorização do dólar afeta importações, inflação e a competitividade das exportações brasileiras.
 
-Nota 9/10 · NYT Business · 16/12/2026, 17:56 · [Ler matéria](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html)
+Nota 9/10 · InfoMoney · 16/12/2026, 19:00 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-sobe-com-visao-de-fed-duro-enquanto-peso-resiste-a-recessao-tecnica-argentina/)
 
-## 2. PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país
+## 2. Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry
 
-O PIB argentino caiu 1,6% no 3º trimestre de 2026, confirmando recessão técnica, com apenas 6 de 17 setores registrando alta anual.
+Os ETFs de bancos tiveram recorde de perdas, com 12 sessões consecutivas em queda, refletindo preocupações com a curva de juros e riscos cibernéticos.
 
-**Por que importa:** A queda do PIB confirma a recessão da Argentina, influenciando investidores e políticas econômicas regionais.
+**Por que importa:** A queda contínua de ETFs bancários sinaliza risco sistêmico e pode pressionar o crédito e a confiança do mercado.
 
-Nota 8/10 · InfoMoney · 16/12/2026, 16:57 · [Ler matéria](https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/)
+Nota 9/10 · CNBC Finance · 16/12/2026, 16:37 · [Ler matéria](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html)
 
-## 3. Senado aprova Política Nacional de Economia Circular; entenda o que muda com a lei
+## 3. Bradesco (BBDC4) aprova pagamento de R$ 3,9 bi em JCP a acionistas; confira condições
 
-O Senado aprovou a Política Nacional de Economia Circular, visando reduzir em 80% o volume de plástico nos oceanos até 2040 e eliminar a geração de resíduos.
+A Bradesco (BBDC4) aprovou pagamento de R$ 3,9 bi em JCP a acionistas, beneficiando quem estiver posicionado nos ativos em 28 de dezembro.
 
-**Por que importa:** A lei pode reduzir drasticamente a geração de resíduos e impactar setores industriais e consumidores no Brasil.
+**Por que importa:** O pagamento de R$ 3,9 bi em JCP aumenta a liquidez dos acionistas e reflete a política de remuneração da Bradesco.
 
-Nota 7/10 · Exame · 16/12/2026, 14:47 · [Ler matéria](https://exame.com/esg/senado-aprova-politica-nacional-de-economia-circular-entenda-o-que-muda-com-a-lei/)
+Nota 8/10 · InfoMoney · 16/12/2026, 18:57 · [Ler matéria](https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/)
