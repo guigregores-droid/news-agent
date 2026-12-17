@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 17/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 17/12/2026, 06:00 (Brasília) · modo: fallback_
 
-## 1. Senado aprova Desenrola 3 com compra de dívidas pela União; texto volta à Câmara
+## 1. Fim da escala 6×1 pode criar quase 1,8 mil vagas em TI em São Paulo, diz estudo
 
-O Senado aprovou o Desenrola 3, permitindo que a União gaste até R$ 15 bilhões na compra de dívidas atrasadas há mais de dois anos, além de aumentar multas por alta abusiva de combustíveis e prorrogar o Gás do Povo.
+Serviços podem ficar cerca de 10% mais caros em alguns segmentos, mas contratar sai mais barato do que pagar horas extras, indica estudo do Seprosp The post Fim da escala 6×1 pode 
 
-**Por que importa:** A compra de dívidas pela União pode afetar a dívida pública e o custo de financiamento do governo.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 9/10 · InfoMoney · 16/12/2026, 23:48 · [Ler matéria](https://www.infomoney.com.br/politica/senado-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-texto-volta-a-camara/)
+Nota 5/10 · InfoMoney · 17/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-pode-gerar-cerca-de-2-mil-empregos-em-ti-em-sao-paulo/)
 
-## 2. Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042
+## 2. UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live
 
-O Senado dos EUA aprovou a proibição de carros chineses no país até pelo menos 2042, o que pode influenciar a cadeia de suprimentos e a competitividade de veículos importados no Brasil.
+Bank of England faces ‘knife-edge’ decision on whether to raise borrowing costs, as government lays out plans to tackle failing water companies Andy Burnham’s pledge to cap train t
 
-**Por que importa:** A proibição de carros chineses pode impactar o mercado automotivo brasileiro e as relações comerciais com a China.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 8/10 · G1 Economia · 16/12/2026, 20:14 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml)
+Nota 5/10 · The Guardian Business · 17/12/2026, 05:45 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates)
 
-## 3. Senado amplia poder do Cade sobre big techs e cria novas regras para mercados digitais
+## 3. Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down
 
-O Senado ampliou o poder do Cade sobre big techs, criando novas regras para mercados digitais e estabelecendo fiscalização de plataformas com faturamento superior a R$ 5 bilhões no Brasil ou R$ 50 bilhões no exterior.
+The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.
 
-**Por que importa:** Maior fiscalização sobre big techs pode alterar o ambiente regulatório e os custos de operação das empresas digitais no Brasil.
+**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
 
-Nota 8/10 · Exame · 16/12/2026, 17:40 · [Ler matéria](https://exame.com/brasil/senado-amplia-poder-do-cade-sobre-big-techs-e-cria-novas-regras-para-mercados-digitais/)
+Nota 5/10 · NYT Business · 17/12/2026, 05:30 · [Ler matéria](https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html)
