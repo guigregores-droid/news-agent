@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-17T19:39:33.731Z",
+  "geradoEm": "2026-12-17T21:00:25.270Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Comissão aprova Orçamento de 2027 com superávit de R$ 43,8 bi e R$ 68,7 bi em emendas",
-      "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-17T19:37:25.000Z",
-      "resumo": "O orçamento de 2027 foi aprovado com superávit de R$ 43,8 bi e R$ 68,7 bi em emendas, aplicando gatilhos da PEC fiscal, como cortes de verbas, até a primeira atualização em março.",
-      "porQueImporta": "O superávit e as emendas impactam a política fiscal e a confiança dos investidores.",
+      "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-17T20:41:25.000Z",
+      "resumo": "O Conselho Curador do FGTS aprovou a redução dos juros de financiamento do programa Minha Casa, Minha Vida e aumentou o teto de valor para imóveis, impactando diretamente os custos de crédito habitacional.",
+      "porQueImporta": "Mudanças nos juros e teto do Minha Casa, Minha Vida afetam financiamento de milhões de famílias e o mercado imobiliário.",
       "nota": 9
     },
     {
-      "titulo": "Reforma tributária: benefícios aprovados pelo Senado podem elevar a CBS, diz Durigan",
-      "url": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-17T16:31:41.000Z",
-      "resumo": "O Senado aprovou benefícios da reforma tributária que podem aumentar a CBS em 0,5 ponto percentual, impactando agronegócio, entidades filantrópicas e setor imobiliário.",
-      "porQueImporta": "A mudança na alíquota pode elevar a CBS, afetando empresas e contribuintes.",
+      "titulo": "Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-17T20:28:10.000Z",
+      "resumo": "O dólar fechou a sessão em R$ 5,67, caindo 1,7% em relação ao dia anterior, refletindo a busca global por ativos de risco e afetando a cotação do real.",
+      "porQueImporta": "A variação do dólar influencia importações, inflação e decisões de investimento no Brasil.",
       "nota": 8
     },
     {
-      "titulo": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
+      "titulo": "Banco Central não descarta 'risco de recessão' na economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-17T15:25:08.000Z",
-      "resumo": "O ministro da Fazenda estima que o governo fechará 2026 com déficit de até R$ 60 bi, refletindo ajustes fiscais e desafios de reequilíbrio das contas públicas.",
-      "porQueImporta": "O déficit previsto influencia a estabilidade econômica e as decisões de política monetária.",
-      "nota": 8
+      "publicadoEm": "2026-12-17T15:09:12.000Z",
+      "resumo": "O diretor de Política Econômica do Banco Central, Paulo Picchetti, não descartou a possibilidade de recessão na economia brasileira no final de 2026 ou início de 2027, alertando para riscos macroeconômicos.",
+      "porQueImporta": "A possibilidade de recessão afeta planejamento empresarial, investimentos e políticas públicas no país.",
+      "nota": 7
     }
   ]
 }

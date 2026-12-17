@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 17/12/2026, 16:39 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 17/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Comissão aprova Orçamento de 2027 com superávit de R$ 43,8 bi e R$ 68,7 bi em emendas
+## 1. Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis
 
-O orçamento de 2027 foi aprovado com superávit de R$ 43,8 bi e R$ 68,7 bi em emendas, aplicando gatilhos da PEC fiscal, como cortes de verbas, até a primeira atualização em março.
+O Conselho Curador do FGTS aprovou a redução dos juros de financiamento do programa Minha Casa, Minha Vida e aumentou o teto de valor para imóveis, impactando diretamente os custos de crédito habitacional.
 
-**Por que importa:** O superávit e as emendas impactam a política fiscal e a confiança dos investidores.
+**Por que importa:** Mudanças nos juros e teto do Minha Casa, Minha Vida afetam financiamento de milhões de famílias e o mercado imobiliário.
 
-Nota 9/10 · InfoMoney · 17/12/2026, 16:37 · [Ler matéria](https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/)
+Nota 9/10 · G1 Economia · 17/12/2026, 17:41 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml)
 
-## 2. Reforma tributária: benefícios aprovados pelo Senado podem elevar a CBS, diz Durigan
+## 2. Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco
 
-O Senado aprovou benefícios da reforma tributária que podem aumentar a CBS em 0,5 ponto percentual, impactando agronegócio, entidades filantrópicas e setor imobiliário.
+O dólar fechou a sessão em R$ 5,67, caindo 1,7% em relação ao dia anterior, refletindo a busca global por ativos de risco e afetando a cotação do real.
 
-**Por que importa:** A mudança na alíquota pode elevar a CBS, afetando empresas e contribuintes.
+**Por que importa:** A variação do dólar influencia importações, inflação e decisões de investimento no Brasil.
 
-Nota 8/10 · Exame · 17/12/2026, 13:31 · [Ler matéria](https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/)
+Nota 8/10 · InfoMoney · 17/12/2026, 17:28 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/)
 
-## 3. Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan
+## 3. Banco Central não descarta 'risco de recessão' na economia
 
-O ministro da Fazenda estima que o governo fechará 2026 com déficit de até R$ 60 bi, refletindo ajustes fiscais e desafios de reequilíbrio das contas públicas.
+O diretor de Política Econômica do Banco Central, Paulo Picchetti, não descartou a possibilidade de recessão na economia brasileira no final de 2026 ou início de 2027, alertando para riscos macroeconômicos.
 
-**Por que importa:** O déficit previsto influencia a estabilidade econômica e as decisões de política monetária.
+**Por que importa:** A possibilidade de recessão afeta planejamento empresarial, investimentos e políticas públicas no país.
 
-Nota 8/10 · G1 Economia · 17/12/2026, 12:25 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml)
+Nota 7/10 · G1 Economia · 17/12/2026, 12:09 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml)
