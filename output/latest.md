@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 17/12/2026, 06:36 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 17/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Europe’s major central banks poised to follow the Fed with year-end rate hikes
+## 1. European Central Bank follows Fed with rate hike after surprise UK hold
 
-Mercados esperam aumentos de 0,25 ponto percentual nos juros do Banco da Inglaterra e do Banco Central Europeu, elevando as taxas para 4,25% e 2,75%, respectivamente, em reunião de fim de ano.
+O Banco Central Europeu aumentou a taxa de juros pela terceira vez no ano, mantendo a inflação em 3,1% em 2026 e 2027, e não retornará ao alvo de 2% até 2029.
 
-**Por que importa:** As decisões de taxa de juros dos principais bancos centrais influenciam a inflação, crédito e investimentos no Brasil.
+**Por que importa:** A decisão do ECB sobre juros influencia mercados globais e a inflação no Brasil.
 
-Nota 9/10 · CNBC Economy · 16/12/2026, 21:01 · [Ler matéria](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html)
+Nota 9/10 · CNBC Economy · 17/12/2026, 11:09 · [Ler matéria](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)
 
-## 2. Dow Jones Futuro avança com anúncios bilionários de Samsung, Apple e Anthropic
+## 2. Galípolo diz que solução para crise do BRB deve priorizar clientes e credores
 
-Samsung anunciou investimento de até US$ 133 bilhões nos EUA, Anthropic negocia financiamento de US$ 17 bilhões e Apple fecha parceria de US$ 8,5 bilhões com a Micron, refletindo fluxos de capital internacional.
+O presidente do Banco Central, Gabriel Galípolo, afirmou que a solução para a crise do Banco de Brasília deve priorizar clientes e credores, destacando a necessidade de proteger os depositantes.
 
-**Por que importa:** Investimentos bilionários de empresas globais podem gerar empregos e impulsionar a economia brasileira.
+**Por que importa:** A crise do BRB afeta a estabilidade financeira e a confiança dos investidores no Brasil.
 
-Nota 8/10 · InfoMoney · 17/12/2026, 05:52 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/)
+Nota 8/10 · G1 Economia · 17/12/2026, 10:55 · [Ler matéria](https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml)
 
-## 3. Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals
+## 3. Ford do Brasil faz recall do SUV Territory por risco de incêndio
 
-Imperial Brands recusou oferta de £28,8 bilhões em dinheiro de Altria e Japan Tobacco, alegando que a proposta subvaloriza significativamente a empresa.
+A Ford do Brasil anunciou recall do SUV Territory 2024 e 2025 por risco de incêndio no compartimento do motor, afetando milhares de veículos em circulação.
 
-**Por que importa:** A rejeição de oferta de fusão pode afetar o valor das ações e a estrutura de mercado no setor de tabaco.
+**Por que importa:** O recall pode impactar a confiança do consumidor e a reputação da Ford no mercado brasileiro.
 
-Nota 8/10 · The Guardian Business · 17/12/2026, 06:21 · [Ler matéria](https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals)
+Nota 7/10 · G1 Economia · 17/12/2026, 10:31 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml)

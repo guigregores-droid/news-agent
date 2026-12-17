@@ -1,3 +1,3 @@
-{"t":"2026-12-17T09:36:01.113Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-17T09:36:01.840Z","evento":"modelo","passo":1,"tokensEntrada":2687,"tokensSaida":358,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-17T09:36:01.844Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":28,\"nota\":9,\"porQueImporta\":\"As decisões de taxa de juros dos principais bancos centrais influenciam a inflação, crédito e investimentos no Brasil.\",\"resumo\":\"Mercados esperam aumentos","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-17T15:00:52.611Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-17T15:00:53.275Z","evento":"modelo","passo":1,"tokensEntrada":2670,"tokensSaida":284,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-17T15:00:53.277Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":10,\"nota\":9,\"porQueImporta\":\"A decisão do ECB sobre juros influencia mercados globais e a inflação no Brasil.\",\"resumo\":\"O Banco Central Europeu aumentou a taxa de juros pela terceira ","ok":true,"tamanhoResultado":19}
