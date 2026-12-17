@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-17T19:39:33.731Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Comissão aprova Orçamento de 2027 com superávit de R$ 43,8 bi e R$ 68,7 bi em emendas",
+      "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-17T19:37:25.000Z",
+      "resumo": "O orçamento de 2027 foi aprovado com superávit de R$ 43,8 bi e R$ 68,7 bi em emendas, aplicando gatilhos da PEC fiscal, como cortes de verbas, até a primeira atualização em março.",
+      "porQueImporta": "O superávit e as emendas impactam a política fiscal e a confiança dos investidores.",
+      "nota": 9
+    },
+    {
+      "titulo": "Reforma tributária: benefícios aprovados pelo Senado podem elevar a CBS, diz Durigan",
+      "url": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-17T16:31:41.000Z",
+      "resumo": "O Senado aprovou benefícios da reforma tributária que podem aumentar a CBS em 0,5 ponto percentual, impactando agronegócio, entidades filantrópicas e setor imobiliário.",
+      "porQueImporta": "A mudança na alíquota pode elevar a CBS, afetando empresas e contribuintes.",
+      "nota": 8
+    },
+    {
+      "titulo": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-17T15:25:08.000Z",
+      "resumo": "O ministro da Fazenda estima que o governo fechará 2026 com déficit de até R$ 60 bi, refletindo ajustes fiscais e desafios de reequilíbrio das contas públicas.",
+      "porQueImporta": "O déficit previsto influencia a estabilidade econômica e as decisões de política monetária.",
+      "nota": 8
+    }
+  ]
+}

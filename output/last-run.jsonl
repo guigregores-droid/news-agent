@@ -1,3 +1,3 @@
-{"t":"2026-12-17T15:00:52.611Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-17T15:00:53.275Z","evento":"modelo","passo":1,"tokensEntrada":2670,"tokensSaida":284,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-17T15:00:53.277Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":10,\"nota\":9,\"porQueImporta\":\"A decisão do ECB sobre juros influencia mercados globais e a inflação no Brasil.\",\"resumo\":\"O Banco Central Europeu aumentou a taxa de juros pela terceira ","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-17T19:39:32.916Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-17T19:39:33.727Z","evento":"modelo","passo":1,"tokensEntrada":2719,"tokensSaida":298,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-17T19:39:33.731Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O superávit e as emendas impactam a política fiscal e a confiança dos investidores.\",\"resumo\":\"O orçamento de 2027 foi aprovado com superávit de R$ 43,8 bi ","ok":true,"tamanhoResultado":19}
