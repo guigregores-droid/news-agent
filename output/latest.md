@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 16/12/2026, 19:34 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 17/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dólar sobe com visão de Fed duro, enquanto peso resiste à recessão técnica argentina
+## 1. Senado aprova Desenrola 3 com compra de dívidas pela União; texto volta à Câmara
 
-O dólar subiu com a visão de Fed duro, enquanto o peso argentino resistiu à recessão técnica. Indicadores americanos impulsionaram a alta do câmbio.
+O Senado aprovou o Desenrola 3, permitindo que a União gaste até R$ 15 bilhões na compra de dívidas atrasadas há mais de dois anos, além de aumentar multas por alta abusiva de combustíveis e prorrogar o Gás do Povo.
 
-**Por que importa:** A valorização do dólar afeta importações, inflação e a competitividade das exportações brasileiras.
+**Por que importa:** A compra de dívidas pela União pode afetar a dívida pública e o custo de financiamento do governo.
 
-Nota 9/10 · InfoMoney · 16/12/2026, 19:00 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-sobe-com-visao-de-fed-duro-enquanto-peso-resiste-a-recessao-tecnica-argentina/)
+Nota 9/10 · InfoMoney · 16/12/2026, 23:48 · [Ler matéria](https://www.infomoney.com.br/politica/senado-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-texto-volta-a-camara/)
 
-## 2. Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry
+## 2. Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042
 
-Os ETFs de bancos tiveram recorde de perdas, com 12 sessões consecutivas em queda, refletindo preocupações com a curva de juros e riscos cibernéticos.
+O Senado dos EUA aprovou a proibição de carros chineses no país até pelo menos 2042, o que pode influenciar a cadeia de suprimentos e a competitividade de veículos importados no Brasil.
 
-**Por que importa:** A queda contínua de ETFs bancários sinaliza risco sistêmico e pode pressionar o crédito e a confiança do mercado.
+**Por que importa:** A proibição de carros chineses pode impactar o mercado automotivo brasileiro e as relações comerciais com a China.
 
-Nota 9/10 · CNBC Finance · 16/12/2026, 16:37 · [Ler matéria](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html)
+Nota 8/10 · G1 Economia · 16/12/2026, 20:14 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml)
 
-## 3. Bradesco (BBDC4) aprova pagamento de R$ 3,9 bi em JCP a acionistas; confira condições
+## 3. Senado amplia poder do Cade sobre big techs e cria novas regras para mercados digitais
 
-A Bradesco (BBDC4) aprovou pagamento de R$ 3,9 bi em JCP a acionistas, beneficiando quem estiver posicionado nos ativos em 28 de dezembro.
+O Senado ampliou o poder do Cade sobre big techs, criando novas regras para mercados digitais e estabelecendo fiscalização de plataformas com faturamento superior a R$ 5 bilhões no Brasil ou R$ 50 bilhões no exterior.
 
-**Por que importa:** O pagamento de R$ 3,9 bi em JCP aumenta a liquidez dos acionistas e reflete a política de remuneração da Bradesco.
+**Por que importa:** Maior fiscalização sobre big techs pode alterar o ambiente regulatório e os custos de operação das empresas digitais no Brasil.
 
-Nota 8/10 · InfoMoney · 16/12/2026, 18:57 · [Ler matéria](https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/)
+Nota 8/10 · Exame · 16/12/2026, 17:40 · [Ler matéria](https://exame.com/brasil/senado-amplia-poder-do-cade-sobre-big-techs-e-cria-novas-regras-para-mercados-digitais/)
