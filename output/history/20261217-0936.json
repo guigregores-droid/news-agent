@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-17T09:36:01.844Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-17T00:01:01.000Z",
+      "resumo": "Mercados esperam aumentos de 0,25 ponto percentual nos juros do Banco da Inglaterra e do Banco Central Europeu, elevando as taxas para 4,25% e 2,75%, respectivamente, em reunião de fim de ano.",
+      "porQueImporta": "As decisões de taxa de juros dos principais bancos centrais influenciam a inflação, crédito e investimentos no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Dow Jones Futuro avança com anúncios bilionários de Samsung, Apple e Anthropic",
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-17T08:52:11.000Z",
+      "resumo": "Samsung anunciou investimento de até US$ 133 bilhões nos EUA, Anthropic negocia financiamento de US$ 17 bilhões e Apple fecha parceria de US$ 8,5 bilhões com a Micron, refletindo fluxos de capital internacional.",
+      "porQueImporta": "Investimentos bilionários de empresas globais podem gerar empregos e impulsionar a economia brasileira.",
+      "nota": 8
+    },
+    {
+      "titulo": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+      "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-17T09:21:13.000Z",
+      "resumo": "Imperial Brands recusou oferta de £28,8 bilhões em dinheiro de Altria e Japan Tobacco, alegando que a proposta subvaloriza significativamente a empresa.",
+      "porQueImporta": "A rejeição de oferta de fusão pode afetar o valor das ações e a estrutura de mercado no setor de tabaco.",
+      "nota": 8
+    }
+  ]
+}

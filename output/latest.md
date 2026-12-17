@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 17/12/2026, 06:00 (Brasília) · modo: fallback_
+_Atualizado em 17/12/2026, 06:36 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Fim da escala 6×1 pode criar quase 1,8 mil vagas em TI em São Paulo, diz estudo
+## 1. Europe’s major central banks poised to follow the Fed with year-end rate hikes
 
-Serviços podem ficar cerca de 10% mais caros em alguns segmentos, mas contratar sai mais barato do que pagar horas extras, indica estudo do Seprosp The post Fim da escala 6×1 pode 
+Mercados esperam aumentos de 0,25 ponto percentual nos juros do Banco da Inglaterra e do Banco Central Europeu, elevando as taxas para 4,25% e 2,75%, respectivamente, em reunião de fim de ano.
 
-**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
+**Por que importa:** As decisões de taxa de juros dos principais bancos centrais influenciam a inflação, crédito e investimentos no Brasil.
 
-Nota 5/10 · InfoMoney · 17/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-pode-gerar-cerca-de-2-mil-empregos-em-ti-em-sao-paulo/)
+Nota 9/10 · CNBC Economy · 16/12/2026, 21:01 · [Ler matéria](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html)
 
-## 2. UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live
+## 2. Dow Jones Futuro avança com anúncios bilionários de Samsung, Apple e Anthropic
 
-Bank of England faces ‘knife-edge’ decision on whether to raise borrowing costs, as government lays out plans to tackle failing water companies Andy Burnham’s pledge to cap train t
+Samsung anunciou investimento de até US$ 133 bilhões nos EUA, Anthropic negocia financiamento de US$ 17 bilhões e Apple fecha parceria de US$ 8,5 bilhões com a Micron, refletindo fluxos de capital internacional.
 
-**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
+**Por que importa:** Investimentos bilionários de empresas globais podem gerar empregos e impulsionar a economia brasileira.
 
-Nota 5/10 · The Guardian Business · 17/12/2026, 05:45 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates)
+Nota 8/10 · InfoMoney · 17/12/2026, 05:52 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/)
 
-## 3. Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down
+## 3. Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals
 
-The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.
+Imperial Brands recusou oferta de £28,8 bilhões em dinheiro de Altria e Japan Tobacco, alegando que a proposta subvaloriza significativamente a empresa.
 
-**Por que importa:** Selecionada automaticamente por recência (modo fallback, sem IA).
+**Por que importa:** A rejeição de oferta de fusão pode afetar o valor das ações e a estrutura de mercado no setor de tabaco.
 
-Nota 5/10 · NYT Business · 17/12/2026, 05:30 · [Ler matéria](https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html)
+Nota 8/10 · The Guardian Business · 17/12/2026, 06:21 · [Ler matéria](https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals)
