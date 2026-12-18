@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-17T21:00:25.270Z",
+  "geradoEm": "2026-12-18T00:23:28.545Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-17T20:41:25.000Z",
-      "resumo": "O Conselho Curador do FGTS aprovou a redução dos juros de financiamento do programa Minha Casa, Minha Vida e aumentou o teto de valor para imóveis, impactando diretamente os custos de crédito habitacional.",
-      "porQueImporta": "Mudanças nos juros e teto do Minha Casa, Minha Vida afetam financiamento de milhões de famílias e o mercado imobiliário.",
+      "titulo": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-18T00:00:10.000Z",
+      "resumo": "A inflação core do Japão subiu para 2,5% em 2024, o maior nível em um ano, enquanto a inflação core-core ficou em 2,2%, mantendo a pressão sobre o Banco do Japão.",
+      "porQueImporta": "A alta da inflação no Japão influencia decisões de política monetária global e pode afetar mercados emergentes.",
       "nota": 9
     },
     {
-      "titulo": "Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-17T20:28:10.000Z",
-      "resumo": "O dólar fechou a sessão em R$ 5,67, caindo 1,7% em relação ao dia anterior, refletindo a busca global por ativos de risco e afetando a cotação do real.",
-      "porQueImporta": "A variação do dólar influencia importações, inflação e decisões de investimento no Brasil.",
+      "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-17T19:40:59.000Z",
+      "resumo": "O presidente do Fed de Chicago, Goolsbee, alertou que a inteligência artificial pode representar uma ameaça inflacionária perigosa, citando sinais de que aumentos de preços de energia e tarifas estão diminuindo.",
+      "porQueImporta": "O alerta de um banqueiro do Fed sobre IA como ameaça inflacionária pode mudar estratégias de controle de preços nos EUA.",
       "nota": 8
     },
     {
-      "titulo": "Banco Central não descarta 'risco de recessão' na economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-17T15:09:12.000Z",
-      "resumo": "O diretor de Política Econômica do Banco Central, Paulo Picchetti, não descartou a possibilidade de recessão na economia brasileira no final de 2026 ou início de 2027, alertando para riscos macroeconômicos.",
-      "porQueImporta": "A possibilidade de recessão afeta planejamento empresarial, investimentos e políticas públicas no país.",
-      "nota": 7
+      "titulo": "Micron lucra US$ 47 bilhões em três meses, 9 vezes mais que há um ano, com IA",
+      "url": "https://exame.com/invest/mercados/micron-lucra-us-47-bilhoes-em-tres-meses-9-vezes-mais-que-ha-um-ano-com-ia/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-17T18:21:41.000Z",
+      "resumo": "A Micron reportou US$ 47 bilhões em receita nos últimos três meses, nove vezes mais que no mesmo período do ano anterior, impulsionada pelo aumento da demanda por chips de memória para IA.",
+      "porQueImporta": "O crescimento explosivo da receita da Micron demonstra o impacto da IA no setor de semicondutores e na economia global.",
+      "nota": 8
     }
   ]
 }
