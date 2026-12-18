@@ -1,3 +1,3 @@
-{"t":"2026-12-18T00:23:26.965Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-18T00:23:28.542Z","evento":"modelo","passo":1,"tokensEntrada":2675,"tokensSaida":358,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-18T00:23:28.545Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"A alta da inflação no Japão influencia decisões de política monetária global e pode afetar mercados emergentes.\",\"resumo\":\"A inflação core do Japão subiu pa","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-18T03:00:30.840Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-18T03:00:31.711Z","evento":"modelo","passo":1,"tokensEntrada":2672,"tokensSaida":359,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-18T03:00:31.715Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"A reforma tributária pode alterar a carga fiscal e a competitividade das empresas brasileiras, impactando diretamente os custos de produção e a arrecadação ","ok":true,"tamanhoResultado":19}

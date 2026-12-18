@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 17/12/2026, 21:23 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 18/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Japan core inflation surges to highest in a year as markets brace for BOJ decision
+## 1. STF forma maioria para manter início da reforma tributária em 1º de janeiro
 
-A inflação core do Japão subiu para 2,5% em 2024, o maior nível em um ano, enquanto a inflação core-core ficou em 2,2%, mantendo a pressão sobre o Banco do Japão.
+O STF forma maioria para manter início da reforma tributária em 1º de janeiro, com transição gradual até 2033, conforme decisão do tribunal.
 
-**Por que importa:** A alta da inflação no Japão influencia decisões de política monetária global e pode afetar mercados emergentes.
+**Por que importa:** A reforma tributária pode alterar a carga fiscal e a competitividade das empresas brasileiras, impactando diretamente os custos de produção e a arrecadação do Estado.
 
-Nota 9/10 · CNBC Economy · 17/12/2026, 21:00 · [Ler matéria](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)
+Nota 9/10 · InfoMoney · 17/12/2026, 22:01 · [Ler matéria](https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/)
 
-## 2. Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat
+## 2. Crypto thefts soar past $9bn to new high, researchers say
 
-O presidente do Fed de Chicago, Goolsbee, alertou que a inteligência artificial pode representar uma ameaça inflacionária perigosa, citando sinais de que aumentos de preços de energia e tarifas estão diminuindo.
+Cripto furtos ultrapassaram US$ 9 bilhões, com destaque para o roubo de US$ 6,3 bilhões na Binance, segundo pesquisadores.
 
-**Por que importa:** O alerta de um banqueiro do Fed sobre IA como ameaça inflacionária pode mudar estratégias de controle de preços nos EUA.
+**Por que importa:** O aumento de roubos em criptomoedas afeta investidores e a confiança no mercado digital, podendo influenciar a regulação e a segurança de ativos digitais no Brasil.
 
-Nota 8/10 · CNBC Finance · 17/12/2026, 16:40 · [Ler matéria](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html)
+Nota 8/10 · BBC Business · 17/12/2026, 23:13 · [Ler matéria](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
 
-## 3. Micron lucra US$ 47 bilhões em três meses, 9 vezes mais que há um ano, com IA
+## 3. Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento
 
-A Micron reportou US$ 47 bilhões em receita nos últimos três meses, nove vezes mais que no mesmo período do ano anterior, impulsionada pelo aumento da demanda por chips de memória para IA.
+Durigan estima que a expansão do teto do Simples Nacional pode gerar impacto de até R$ 100 bilhões, conforme estimativa do ministro da Fazenda.
 
-**Por que importa:** O crescimento explosivo da receita da Micron demonstra o impacto da IA no setor de semicondutores e na economia global.
+**Por que importa:** A ampliação do limite de faturamento do Simples Nacional pode gerar até R$ 100 bilhões de impacto econômico, alterando a estrutura tributária de micro e pequenas empresas.
 
-Nota 8/10 · Exame · 17/12/2026, 15:21 · [Ler matéria](https://exame.com/invest/mercados/micron-lucra-us-47-bilhoes-em-tres-meses-9-vezes-mais-que-ha-um-ano-com-ia/)
+Nota 7/10 · G1 Economia · 17/12/2026, 13:00 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml)
