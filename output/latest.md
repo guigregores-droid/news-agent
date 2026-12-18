@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 18/12/2026, 16:38 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 18/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional
+## 1. Dólar hoje cai a R$ 5,65 ante o real em dia de avanço no exterior
 
-O Tesouro Nacional prevê que a Dívida Pública Federal pode chegar a R$ 11,5 trilhões até 2027, refletindo o aumento das despesas e a necessidade de ajustes orçamentários.
+O dólar caiu para R$ 5,65, refletindo avanço no exterior e influenciando a taxa de câmbio no mercado interno.
 
-**Por que importa:** A projeção da dívida pública afeta decisões de investimento e política fiscal no Brasil.
+**Por que importa:** A variação do dólar afeta importações, exportações e inflação no Brasil.
 
-Nota 9/10 · G1 Economia · 18/12/2026, 14:57 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml)
+Nota 9/10 · InfoMoney · 18/12/2026, 17:51 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/)
 
-## 2. The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?
+## 2. Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro
 
-O Fed está reconsiderando o uso do ‘dot plot’ para sinalizar taxas de juros, buscando alternativas que possam melhorar a transparência e a eficácia das comunicações monetárias.
+O STF manteve a data de início da reforma tributária em 1º de janeiro, encerrando ações movidas por setores como agricultura, pecuária, comércio, transporte e serviços.
 
-**Por que importa:** Mudanças na sinalização de juros influenciam expectativas de mercado e decisões de consumo e investimento.
+**Por que importa:** A manutenção da reforma tributária em 1º de janeiro impacta a estrutura fiscal e os custos das empresas.
 
-Nota 8/10 · CNBC Finance · 18/12/2026, 14:11 · [Ler matéria](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html)
+Nota 8/10 · InfoMoney · 18/12/2026, 17:42 · [Ler matéria](https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/)
 
-## 3. Por que a compra de 16 novos caças Gripen pelo Brasil turbina a indústria nacional de defesa
+## 3. Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios
 
-O Brasil firmou um acordo de R$ 12,22 bilhões com a Saab para adquirir 16 novos caças Gripen, aumentando a frota para 52 aeronaves até 2036 e consolidando a produção local.
+A Raízen concluiu sua recuperação extrajudicial de R$ 61,4 bilhões e planeja dividir seus negócios, reduzindo a dívida e reorganizando operações.
 
-**Por que importa:** A compra de caças fortalece a indústria de defesa nacional e impacta a economia e a segurança do país.
+**Por que importa:** A recuperação extrajudicial da Raízen pode influenciar o setor de energia e a economia brasileira.
 
-Nota 8/10 · Exame · 18/12/2026, 13:21 · [Ler matéria](https://exame.com/brasil/por-que-a-compra-de-16-novos-cacas-gripen-pelo-brasil-turbina-a-industria-nacional-de-defesa/)
+Nota 8/10 · G1 Economia · 18/12/2026, 12:28 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml)
