@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 18/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 18/12/2026, 06:24 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Japan Declares Its Deflationary Days Over
+## 1. Arrecadação, confiança nos EUA, juros no Japão e mais destaques desta sexta
 
-O Banco do Japão elevou as taxas de juros, encerrando o período de deflação, após uma onda sustentada de preços mais altos.
+O Banco do Japão elevou a taxa básica de juros em 0,25 ponto percentual para 1,5%, enquanto o BCE e o Fed também aumentaram suas taxas, impactando mercados e câmbio.
 
-**Por que importa:** A decisão do Banco do Japão de aumentar as taxas de juros afeta mercados globais e a inflação, impactando investidores e a economia brasileira.
+**Por que importa:** A divulgação de juros no Japão, do BCE e do Fed influencia as taxas de câmbio e os mercados globais, afetando investimentos e inflação.
 
-Nota 9/10 · NYT Business · 18/12/2026, 04:50 · [Ler matéria](https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html)
+Nota 9/10 · InfoMoney · 18/12/2026, 06:22 · [Ler matéria](https://www.infomoney.com.br/mercados/arrecadacao-confianca-eua-juros-japao-agenda-18122026/)
 
-## 2. Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação
+## 2. Futuros de Nova York caem após projeção da Micron decepcionar investidores
 
-Analistas cortam projeções de lucro dos grandes bancos para 2027, prevendo crescimento de apenas 4% em meio a juros altos e inadimplência crescente, com risco adicional da alta da CSLL.
+As ações da Micron caíram mais de 7% após projeções de desempenho abaixo do esperado, sinalizando preocupação dos investidores com a demanda de chips.
 
-**Por que importa:** As projeções de lucro e risco dos grandes bancos brasileiros influenciam decisões de investimento e a saúde do sistema financeiro nacional.
+**Por que importa:** A queda de mais de 7% nas ações da Micron reflete expectativas negativas sobre a demanda de chips, afetando investidores e cadeias de produção de tecnologia.
 
-Nota 8/10 · InfoMoney · 18/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027/)
+Nota 8/10 · InfoMoney · 18/12/2026, 06:09 · [Ler matéria](https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/)
 
-## 3. Ibovespa hoje acompanha contas externas, Orçamento de 2027 e decisão do Japão nesta sexta
+## 3. De restaurantes a farmácias: os setores mais expostos ao fim da escala 6x1
 
-O Ibovespa acompanha contas externas, orçamento de 2027 e decisão do Japão, além de contratos em Wall Street e confiança do consumidor americano.
+Estudo da Genial Investimentos analisa 65 empresas de 15 setores, indicando que a mudança na jornada de trabalho 6x1 pode pressionar a inflação e reduzir o crescimento do PIB em 2027.
 
-**Por que importa:** O Ibovespa acompanha indicadores externos e decisões do Japão, refletindo a sensibilidade do mercado brasileiro a fatores globais.
+**Por que importa:** O estudo sobre a jornada de trabalho 6x1 aponta pressão inflacionária e redução do crescimento do PIB, relevante para decisões de política econômica e planejamento empresarial.
 
-Nota 8/10 · Exame · 18/12/2026, 02:30 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-18-12-2026/)
+Nota 7/10 · Exame · 18/12/2026, 03:00 · [Ler matéria](https://exame.com/brasil/de-restaurantes-a-farmacias-os-setores-mais-expostos-ao-fim-da-escala-6x1/)

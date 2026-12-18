@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-18T09:24:35.618Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Arrecadação, confiança nos EUA, juros no Japão e mais destaques desta sexta",
+      "url": "https://www.infomoney.com.br/mercados/arrecadacao-confianca-eua-juros-japao-agenda-18122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-18T09:22:26.000Z",
+      "resumo": "O Banco do Japão elevou a taxa básica de juros em 0,25 ponto percentual para 1,5%, enquanto o BCE e o Fed também aumentaram suas taxas, impactando mercados e câmbio.",
+      "porQueImporta": "A divulgação de juros no Japão, do BCE e do Fed influencia as taxas de câmbio e os mercados globais, afetando investimentos e inflação.",
+      "nota": 9
+    },
+    {
+      "titulo": "Futuros de Nova York caem após projeção da Micron decepcionar investidores",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-18T09:09:04.000Z",
+      "resumo": "As ações da Micron caíram mais de 7% após projeções de desempenho abaixo do esperado, sinalizando preocupação dos investidores com a demanda de chips.",
+      "porQueImporta": "A queda de mais de 7% nas ações da Micron reflete expectativas negativas sobre a demanda de chips, afetando investidores e cadeias de produção de tecnologia.",
+      "nota": 8
+    },
+    {
+      "titulo": "De restaurantes a farmácias: os setores mais expostos ao fim da escala 6x1",
+      "url": "https://exame.com/brasil/de-restaurantes-a-farmacias-os-setores-mais-expostos-ao-fim-da-escala-6x1/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-18T06:00:49.000Z",
+      "resumo": "Estudo da Genial Investimentos analisa 65 empresas de 15 setores, indicando que a mudança na jornada de trabalho 6x1 pode pressionar a inflação e reduzir o crescimento do PIB em 2027.",
+      "porQueImporta": "O estudo sobre a jornada de trabalho 6x1 aponta pressão inflacionária e redução do crescimento do PIB, relevante para decisões de política econômica e planejamento empresarial.",
+      "nota": 7
+    }
+  ]
+}

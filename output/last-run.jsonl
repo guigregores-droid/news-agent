@@ -1,3 +1,6 @@
-{"t":"2026-12-18T09:00:27.694Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-18T09:00:28.614Z","evento":"modelo","passo":1,"tokensEntrada":2697,"tokensSaida":298,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-18T09:00:28.616Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":10,\"nota\":9,\"porQueImporta\":\"A decisão do Banco do Japão de aumentar as taxas de juros afeta mercados globais e a inflação, impactando investidores e a economia brasileira.\",\"resumo\":\"","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-18T09:24:17.173Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-18T09:24:17.992Z","evento":"modelo","passo":1,"tokensEntrada":2715,"tokensSaida":75,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-18T09:24:18.027Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":true,"tamanhoResultado":2526}
+{"t":"2026-12-18T09:24:18.789Z","evento":"tool_use_failed","passo":2}
+{"t":"2026-12-18T09:24:35.616Z","evento":"modelo","passo":3,"tokensEntrada":3496,"tokensSaida":301,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-18T09:24:35.618Z","evento":"ferramenta","passo":3,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A divulgação de juros no Japão, do BCE e do Fed influencia as taxas de câmbio e os mercados globais, afetando investimentos e inflação.\",\"resumo\":\"O Banco d","ok":true,"tamanhoResultado":19}
