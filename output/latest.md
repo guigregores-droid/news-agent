@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 18/12/2026, 06:24 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 18/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Arrecadação, confiança nos EUA, juros no Japão e mais destaques desta sexta
+## 1. New York Fed President Williams says AI-driven inflation likely will require higher interest rates
 
-O Banco do Japão elevou a taxa básica de juros em 0,25 ponto percentual para 1,5%, enquanto o BCE e o Fed também aumentaram suas taxas, impactando mercados e câmbio.
+O presidente do Fed, Williams, afirmou que a IA está gerando demanda que pode exigir aumentos nas taxas de juros, influenciando a inflação global.
 
-**Por que importa:** A divulgação de juros no Japão, do BCE e do Fed influencia as taxas de câmbio e os mercados globais, afetando investimentos e inflação.
+**Por que importa:** Impacto direto nas taxas de juros e na inflação que afetam o poder de compra dos brasileiros.
 
-Nota 9/10 · InfoMoney · 18/12/2026, 06:22 · [Ler matéria](https://www.infomoney.com.br/mercados/arrecadacao-confianca-eua-juros-japao-agenda-18122026/)
+Nota 9/10 · CNBC Finance · 18/12/2026, 11:48 · [Ler matéria](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)
 
-## 2. Futuros de Nova York caem após projeção da Micron decepcionar investidores
+## 2. Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado
 
-As ações da Micron caíram mais de 7% após projeções de desempenho abaixo do esperado, sinalizando preocupação dos investidores com a demanda de chips.
+O IFI estimou que o superávit primário necessário do setor público consolidado para conter a alta da dívida não seria suficiente, indicando desafios na gestão das contas públicas.
 
-**Por que importa:** A queda de mais de 7% nas ações da Micron reflete expectativas negativas sobre a demanda de chips, afetando investidores e cadeias de produção de tecnologia.
+**Por que importa:** A estimativa de superávit primário influencia as decisões de política fiscal e o nível de endividamento público que afeta a economia brasileira.
 
-Nota 8/10 · InfoMoney · 18/12/2026, 06:09 · [Ler matéria](https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/)
+Nota 8/10 · G1 Economia · 18/12/2026, 11:30 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml)
 
-## 3. De restaurantes a farmácias: os setores mais expostos ao fim da escala 6x1
+## 3. Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês
 
-Estudo da Genial Investimentos analisa 65 empresas de 15 setores, indicando que a mudança na jornada de trabalho 6x1 pode pressionar a inflação e reduzir o crescimento do PIB em 2027.
+A Receita Federal informou que a arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 253,9 bilhões em novembro, um recorde para o mês.
 
-**Por que importa:** O estudo sobre a jornada de trabalho 6x1 aponta pressão inflacionária e redução do crescimento do PIB, relevante para decisões de política econômica e planejamento empresarial.
+**Por que importa:** A arrecadação federal recorde mostra a capacidade de financiamento do governo e pode impactar investimentos e políticas públicas.
 
-Nota 7/10 · Exame · 18/12/2026, 03:00 · [Ler matéria](https://exame.com/brasil/de-restaurantes-a-farmacias-os-setores-mais-expostos-ao-fim-da-escala-6x1/)
+Nota 8/10 · G1 Economia · 18/12/2026, 11:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml)
