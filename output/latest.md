@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 18/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 18/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. STF forma maioria para manter início da reforma tributária em 1º de janeiro
+## 1. Japan Declares Its Deflationary Days Over
 
-O STF forma maioria para manter início da reforma tributária em 1º de janeiro, com transição gradual até 2033, conforme decisão do tribunal.
+O Banco do Japão elevou as taxas de juros, encerrando o período de deflação, após uma onda sustentada de preços mais altos.
 
-**Por que importa:** A reforma tributária pode alterar a carga fiscal e a competitividade das empresas brasileiras, impactando diretamente os custos de produção e a arrecadação do Estado.
+**Por que importa:** A decisão do Banco do Japão de aumentar as taxas de juros afeta mercados globais e a inflação, impactando investidores e a economia brasileira.
 
-Nota 9/10 · InfoMoney · 17/12/2026, 22:01 · [Ler matéria](https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/)
+Nota 9/10 · NYT Business · 18/12/2026, 04:50 · [Ler matéria](https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html)
 
-## 2. Crypto thefts soar past $9bn to new high, researchers say
+## 2. Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação
 
-Cripto furtos ultrapassaram US$ 9 bilhões, com destaque para o roubo de US$ 6,3 bilhões na Binance, segundo pesquisadores.
+Analistas cortam projeções de lucro dos grandes bancos para 2027, prevendo crescimento de apenas 4% em meio a juros altos e inadimplência crescente, com risco adicional da alta da CSLL.
 
-**Por que importa:** O aumento de roubos em criptomoedas afeta investidores e a confiança no mercado digital, podendo influenciar a regulação e a segurança de ativos digitais no Brasil.
+**Por que importa:** As projeções de lucro e risco dos grandes bancos brasileiros influenciam decisões de investimento e a saúde do sistema financeiro nacional.
 
-Nota 8/10 · BBC Business · 17/12/2026, 23:13 · [Ler matéria](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
+Nota 8/10 · InfoMoney · 18/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027/)
 
-## 3. Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento
+## 3. Ibovespa hoje acompanha contas externas, Orçamento de 2027 e decisão do Japão nesta sexta
 
-Durigan estima que a expansão do teto do Simples Nacional pode gerar impacto de até R$ 100 bilhões, conforme estimativa do ministro da Fazenda.
+O Ibovespa acompanha contas externas, orçamento de 2027 e decisão do Japão, além de contratos em Wall Street e confiança do consumidor americano.
 
-**Por que importa:** A ampliação do limite de faturamento do Simples Nacional pode gerar até R$ 100 bilhões de impacto econômico, alterando a estrutura tributária de micro e pequenas empresas.
+**Por que importa:** O Ibovespa acompanha indicadores externos e decisões do Japão, refletindo a sensibilidade do mercado brasileiro a fatores globais.
 
-Nota 7/10 · G1 Economia · 17/12/2026, 13:00 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml)
+Nota 8/10 · Exame · 18/12/2026, 02:30 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-18-12-2026/)

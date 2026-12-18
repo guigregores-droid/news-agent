@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-18T03:00:31.715Z",
+  "geradoEm": "2026-12-18T09:00:28.617Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
-      "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-18T01:01:22.000Z",
-      "resumo": "O STF forma maioria para manter início da reforma tributária em 1º de janeiro, com transição gradual até 2033, conforme decisão do tribunal.",
-      "porQueImporta": "A reforma tributária pode alterar a carga fiscal e a competitividade das empresas brasileiras, impactando diretamente os custos de produção e a arrecadação do Estado.",
+      "titulo": "Japan Declares Its Deflationary Days Over",
+      "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-18T07:50:01.000Z",
+      "resumo": "O Banco do Japão elevou as taxas de juros, encerrando o período de deflação, após uma onda sustentada de preços mais altos.",
+      "porQueImporta": "A decisão do Banco do Japão de aumentar as taxas de juros afeta mercados globais e a inflação, impactando investidores e a economia brasileira.",
       "nota": 9
     },
     {
-      "titulo": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Business",
-      "publicadoEm": "2026-12-18T02:13:28.000Z",
-      "resumo": "Cripto furtos ultrapassaram US$ 9 bilhões, com destaque para o roubo de US$ 6,3 bilhões na Binance, segundo pesquisadores.",
-      "porQueImporta": "O aumento de roubos em criptomoedas afeta investidores e a confiança no mercado digital, podendo influenciar a regulação e a segurança de ativos digitais no Brasil.",
+      "titulo": "Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação",
+      "url": "https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-18T08:00:00.000Z",
+      "resumo": "Analistas cortam projeções de lucro dos grandes bancos para 2027, prevendo crescimento de apenas 4% em meio a juros altos e inadimplência crescente, com risco adicional da alta da CSLL.",
+      "porQueImporta": "As projeções de lucro e risco dos grandes bancos brasileiros influenciam decisões de investimento e a saúde do sistema financeiro nacional.",
       "nota": 8
     },
     {
-      "titulo": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-17T16:00:30.000Z",
-      "resumo": "Durigan estima que a expansão do teto do Simples Nacional pode gerar impacto de até R$ 100 bilhões, conforme estimativa do ministro da Fazenda.",
-      "porQueImporta": "A ampliação do limite de faturamento do Simples Nacional pode gerar até R$ 100 bilhões de impacto econômico, alterando a estrutura tributária de micro e pequenas empresas.",
-      "nota": 7
+      "titulo": "Ibovespa hoje acompanha contas externas, Orçamento de 2027 e decisão do Japão nesta sexta",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-18-12-2026/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-18T05:30:55.000Z",
+      "resumo": "O Ibovespa acompanha contas externas, orçamento de 2027 e decisão do Japão, além de contratos em Wall Street e confiança do consumidor americano.",
+      "porQueImporta": "O Ibovespa acompanha indicadores externos e decisões do Japão, refletindo a sensibilidade do mercado brasileiro a fatores globais.",
+      "nota": 8
     }
   ]
 }
