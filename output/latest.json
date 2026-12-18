@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-18T15:00:33.291Z",
+  "geradoEm": "2026-12-18T19:38:55.875Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-18T14:48:16.000Z",
-      "resumo": "O presidente do Fed, Williams, afirmou que a IA está gerando demanda que pode exigir aumentos nas taxas de juros, influenciando a inflação global.",
-      "porQueImporta": "Impacto direto nas taxas de juros e na inflação que afetam o poder de compra dos brasileiros.",
+      "titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-18T17:57:36.000Z",
+      "resumo": "O Tesouro Nacional prevê que a Dívida Pública Federal pode chegar a R$ 11,5 trilhões até 2027, refletindo o aumento das despesas e a necessidade de ajustes orçamentários.",
+      "porQueImporta": "A projeção da dívida pública afeta decisões de investimento e política fiscal no Brasil.",
       "nota": 9
     },
     {
-      "titulo": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-18T14:30:00.000Z",
-      "resumo": "O IFI estimou que o superávit primário necessário do setor público consolidado para conter a alta da dívida não seria suficiente, indicando desafios na gestão das contas públicas.",
-      "porQueImporta": "A estimativa de superávit primário influencia as decisões de política fiscal e o nível de endividamento público que afeta a economia brasileira.",
+      "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-18T17:11:02.000Z",
+      "resumo": "O Fed está reconsiderando o uso do ‘dot plot’ para sinalizar taxas de juros, buscando alternativas que possam melhorar a transparência e a eficácia das comunicações monetárias.",
+      "porQueImporta": "Mudanças na sinalização de juros influenciam expectativas de mercado e decisões de consumo e investimento.",
       "nota": 8
     },
     {
-      "titulo": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-18T14:00:01.000Z",
-      "resumo": "A Receita Federal informou que a arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 253,9 bilhões em novembro, um recorde para o mês.",
-      "porQueImporta": "A arrecadação federal recorde mostra a capacidade de financiamento do governo e pode impactar investimentos e políticas públicas.",
+      "titulo": "Por que a compra de 16 novos caças Gripen pelo Brasil turbina a indústria nacional de defesa",
+      "url": "https://exame.com/brasil/por-que-a-compra-de-16-novos-cacas-gripen-pelo-brasil-turbina-a-industria-nacional-de-defesa/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-18T16:21:49.000Z",
+      "resumo": "O Brasil firmou um acordo de R$ 12,22 bilhões com a Saab para adquirir 16 novos caças Gripen, aumentando a frota para 52 aeronaves até 2036 e consolidando a produção local.",
+      "porQueImporta": "A compra de caças fortalece a indústria de defesa nacional e impacta a economia e a segurança do país.",
       "nota": 8
     }
   ]
