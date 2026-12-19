@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-18T21:00:33.367Z",
+  "geradoEm": "2026-12-19T00:16:46.418Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Dólar hoje cai a R$ 5,65 ante o real em dia de avanço no exterior",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/",
+      "titulo": "Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco",
+      "url": "https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-18T20:51:01.000Z",
-      "resumo": "O dólar caiu para R$ 5,65, refletindo avanço no exterior e influenciando a taxa de câmbio no mercado interno.",
-      "porQueImporta": "A variação do dólar afeta importações, exportações e inflação no Brasil.",
+      "publicadoEm": "2026-12-18T22:47:07.000Z",
+      "resumo": "O Bradesco escolheu Alexandre Glüher para presidir o conselho após a saída de Luiz Carlos Trabuco, que assumirá o Ministério da Fazenda no governo Lula.",
+      "porQueImporta": "A mudança na presidência do conselho do Bradesco pode influenciar decisões estratégicas e políticas de crédito que afetam o mercado financeiro e os consumidores brasileiros.",
       "nota": 9
     },
     {
-      "titulo": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
-      "url": "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
+      "titulo": "GM anuncia compra de fábrica no Ceará e investimento de R$ 1,4 bilhão",
+      "url": "https://www.infomoney.com.br/business/gm-anuncia-compra-de-fabrica-no-ceara-e-investimento-de-r-14-bilhao/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-18T20:42:42.000Z",
-      "resumo": "O STF manteve a data de início da reforma tributária em 1º de janeiro, encerrando ações movidas por setores como agricultura, pecuária, comércio, transporte e serviços.",
-      "porQueImporta": "A manutenção da reforma tributária em 1º de janeiro impacta a estrutura fiscal e os custos das empresas.",
+      "publicadoEm": "2026-12-18T22:40:36.000Z",
+      "resumo": "A GM anunciou a compra de uma fábrica da Comexport no Ceará, com investimento de R$ 1,4 bilhão, e espera concluir o negócio no primeiro semestre de 2027.",
+      "porQueImporta": "O investimento de R$ 1,4 bilhão na compra de uma fábrica no Ceará representa expansão industrial e geração de empregos, impactando a economia regional e nacional.",
       "nota": 8
     },
     {
-      "titulo": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
+      "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-18T15:28:45.000Z",
-      "resumo": "A Raízen concluiu sua recuperação extrajudicial de R$ 61,4 bilhões e planeja dividir seus negócios, reduzindo a dívida e reorganizando operações.",
-      "porQueImporta": "A recuperação extrajudicial da Raízen pode influenciar o setor de energia e a economia brasileira.",
+      "publicadoEm": "2026-12-18T21:40:12.000Z",
+      "resumo": "A falta de regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil, com o projeto em Campinas (SP) já perdendo cerca de US$ 5 bilhões em investimentos previstos.",
+      "porQueImporta": "A demora na regulamentação do Redata pode atrasar US$ 15 bilhões em investimentos em data centers, afetando a infraestrutura digital e a competitividade do Brasil.",
       "nota": 8
     }
   ]

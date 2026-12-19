@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-19T00:16:46.418Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco",
+      "url": "https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-18T22:47:07.000Z",
+      "resumo": "O Bradesco escolheu Alexandre Glüher para presidir o conselho após a saída de Luiz Carlos Trabuco, que assumirá o Ministério da Fazenda no governo Lula.",
+      "porQueImporta": "A mudança na presidência do conselho do Bradesco pode influenciar decisões estratégicas e políticas de crédito que afetam o mercado financeiro e os consumidores brasileiros.",
+      "nota": 9
+    },
+    {
+      "titulo": "GM anuncia compra de fábrica no Ceará e investimento de R$ 1,4 bilhão",
+      "url": "https://www.infomoney.com.br/business/gm-anuncia-compra-de-fabrica-no-ceara-e-investimento-de-r-14-bilhao/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-18T22:40:36.000Z",
+      "resumo": "A GM anunciou a compra de uma fábrica da Comexport no Ceará, com investimento de R$ 1,4 bilhão, e espera concluir o negócio no primeiro semestre de 2027.",
+      "porQueImporta": "O investimento de R$ 1,4 bilhão na compra de uma fábrica no Ceará representa expansão industrial e geração de empregos, impactando a economia regional e nacional.",
+      "nota": 8
+    },
+    {
+      "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-18T21:40:12.000Z",
+      "resumo": "A falta de regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil, com o projeto em Campinas (SP) já perdendo cerca de US$ 5 bilhões em investimentos previstos.",
+      "porQueImporta": "A demora na regulamentação do Redata pode atrasar US$ 15 bilhões em investimentos em data centers, afetando a infraestrutura digital e a competitividade do Brasil.",
+      "nota": 8
+    }
+  ]
+}
