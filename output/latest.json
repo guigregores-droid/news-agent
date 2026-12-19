@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-19T03:00:32.703Z",
+  "geradoEm": "2026-12-19T09:00:52.527Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "U.S. Adds Dozens of Companies to Trade Blacklist",
-      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-18T23:48:00.000Z",
-      "resumo": "A administração Trump adicionou 47 empresas à lista de restrições comerciais dos EUA, incluindo unidades da Megaspeed, empresa envolvida no escândalo da Nvidia.",
-      "porQueImporta": "A inclusão de empresas na lista de restrições comerciais pode afetar cadeias de suprimentos globais e impactar preços e disponibilidade de produtos no Brasil.",
+      "titulo": "O que esperar da Vale (VALE3) em 2027?",
+      "url": "https://www.infomoney.com.br/mercados/o-que-esperar-da-vale-vale3-em-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-19T08:00:00.000Z",
+      "resumo": "A Vale enfrenta pressão no preço do minério de ferro, dependendo de cortes de custos e do avanço do cobre para manter margens, com dividendos incertos.",
+      "porQueImporta": "Impacto direto nos investidores e no setor de mineração, refletindo na economia nacional.",
       "nota": 9
     },
     {
-      "titulo": "Fed Vote on Bank Rules Shows Trump’s Influence",
-      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-18T20:49:02.000Z",
-      "resumo": "Um voto do Federal Reserve sobre a redução de requisitos de capital para grandes bancos destacou a influência do presidente Trump nas regras bancárias.",
-      "porQueImporta": "A decisão do Fed sobre requisitos de capital para grandes bancos pode influenciar a liquidez e a estabilidade do sistema financeiro brasileiro.",
+      "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T08:00:00.000Z",
+      "resumo": "Fazendeiro Raijan Mascarello pediu recuperação judicial de R$ 180 milhões em 2025; credores e Ministério Público questionam seu estilo de vida com viagens internacionais.",
+      "porQueImporta": "Ilustra a fragilidade financeira de grandes produtores rurais e as implicações regulatórias e de mercado.",
       "nota": 8
     },
     {
-      "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-18T20:25:52.000Z",
-      "resumo": "A dívida pública mexicana atingiu seu nível mais alto em outubro, comparada à do Brasil e de outros países da América Latina.",
-      "porQueImporta": "Comparar a dívida pública mexicana com a brasileira ajuda a entender o contexto regional de endividamento e possíveis impactos na política fiscal do Brasil.",
+      "titulo": "Casas Bahia troca CFO e nomeia Frederico Oldani em meio à recuperação judicial",
+      "url": "https://exame.com/invest/mercados/casas-bahia-troca-cfo-e-nomeia-frederico-oldani-em-meio-a-recuperacao-judicial/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-18T19:07:08.000Z",
+      "resumo": "Casas Bahia troca CFO, nomeando Frederico Oldani, em meio à recuperação judicial, após aprovação do Conselho de Administração.",
+      "porQueImporta": "Mudança de liderança em uma das maiores varejistas pode afetar estratégias de recuperação e mercado de crédito.",
       "nota": 7
     }
   ]
