@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-19T19:03:26.161Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T18:35:06.000Z",
+      "resumo": "O governo federal, junto com os estados, propôs adiar a implementação de um novo imposto federal sobre consumo e o imposto do pecado para março de 2027, mantendo PIS e Cofins em vigor em janeiro e fevereiro.",
+      "porQueImporta": "A proposta de adiamento de novos impostos afeta diretamente a carga tributária dos consumidores e das empresas brasileiras, influenciando o poder de compra e a competitividade do país.",
+      "nota": 9
+    },
+    {
+      "titulo": "Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta",
+      "url": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-19T18:29:00.000Z",
+      "resumo": "O Congresso colombiano aprovou um ajuste fiscal que prevê 2,3% do PIB em 2027, reduzindo quase metade da proposta original de 4%, o que pode ser insuficiente para conter a dívida pública.",
+      "porQueImporta": "O ajuste fiscal aprovado na Colômbia pode servir de referência para políticas de austeridade na América Latina, impactando investidores e a estabilidade macroeconômica regional.",
+      "nota": 8
+    },
+    {
+      "titulo": "Governo Trump avança em venda de quase US$ 7 bilhões em armas a Israel",
+      "url": "https://exame.com/mundo/governo-trump-avanca-em-venda-de-quase-us-7-bilhoes-em-armas-a-israel/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-19T15:42:53.000Z",
+      "resumo": "O governo Trump avançou na venda de quase US$ 7 bilhões em armas para Israel, com o Departamento de Estado notificando o Congresso, enfrentando resistência de parlamentares democratas.",
+      "porQueImporta": "A venda de armas dos EUA para Israel tem repercussões geopolíticas e pode influenciar as relações comerciais e de segurança no Oriente Médio, afetando mercados de defesa e a estabilidade regional.",
+      "nota": 8
+    }
+  ]
+}
