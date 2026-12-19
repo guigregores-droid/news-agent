@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-19T14:56:25.748Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "EUA preparam regra para desligar chips de IA restritos que chegarem à China",
+      "url": "https://www.infomoney.com.br/business/global/eua-preparam-regra-para-desligar-chips-de-ia-restritos-que-chegarem-a-china/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-19T14:22:32.000Z",
+      "resumo": "Os EUA estão preparando uma regra que exigirá que fabricantes de chips de IA, como Nvidia, instalem um sistema semelhante a GPS no software para impedir que chips restritos cheguem à China, aumentando a fiscalização e alterando cadeias de suprimentos.",
+      "porQueImporta": "Regulação de chips de IA pode afetar exportações e competitividade das empresas brasileiras no mercado global.",
+      "nota": 9
+    },
+    {
+      "titulo": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-19T13:00:05.000Z",
+      "resumo": "Um recorde de El Niño está em curso, causando perturbações globais nos mercados, com efeitos que se estenderão ao longo do próximo ano, influenciando preços de energia, alimentos e commodities.",
+      "porQueImporta": "O El Niño pode provocar choques na inflação, na produção agrícola e nos preços de commodities que impactam a economia brasileira.",
+      "nota": 8
+    },
+    {
+      "titulo": "Fachin cria Câmara no CNJ para revisar possíveis irregularidades em precatórios",
+      "url": "https://exame.com/brasil/fachin-cria-camara-no-cnj-para-revisar-possiveis-irregularidades-em-precatorios/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-19T11:20:38.000Z",
+      "resumo": "O CNJ criou uma Câmara para revisar possíveis irregularidades em precatórios, estabelecendo procedimentos para questionar créditos, suspender pagamentos e regulamentar mecanismos previstos na EC 143.",
+      "porQueImporta": "A criação de uma Câmara no CNJ para revisar precatórios pode reduzir custos e atrasos no pagamento de dívidas públicas, afetando finanças públicas e investidores.",
+      "nota": 7
+    }
+  ]
+}

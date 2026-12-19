@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 19/12/2026, 06:01 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 19/12/2026, 11:56 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Congresso dos EUA aprova lei que barra carros chineses até 2042
+## 1. EUA preparam regra para desligar chips de IA restritos que chegarem à China
 
-O Congresso dos EUA aprovou lei que proíbe a importação de veículos chineses até 2042, impactando a cadeia de suprimentos global e a concorrência no setor automotivo.
+Os EUA estão preparando uma regra que exigirá que fabricantes de chips de IA, como Nvidia, instalem um sistema semelhante a GPS no software para impedir que chips restritos cheguem à China, aumentando a fiscalização e alterando cadeias de suprimentos.
 
-**Por que importa:** A proibição de carros chineses até 2042 afeta a competitividade do mercado automotivo brasileiro e pode influenciar preços e empregos na indústria.
+**Por que importa:** Regulação de chips de IA pode afetar exportações e competitividade das empresas brasileiras no mercado global.
 
-Nota 9/10 · G1 Economia · 19/12/2026, 03:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml)
+Nota 9/10 · InfoMoney · 19/12/2026, 11:22 · [Ler matéria](https://www.infomoney.com.br/business/global/eua-preparam-regra-para-desligar-chips-de-ia-restritos-que-chegarem-a-china/)
 
-## 2. Ouro vira ponto cego do sistema dos EUA para rastrear dinheiro do terrorismo
+## 2. A Record El Niño Is Here, and It’s Disrupting Global Markets
 
-O ouro tornou-se ponto cego no sistema financeiro dos EUA para rastrear dinheiro do terrorismo, permitindo que países sob sanções movimentem fortunas fora dos bancos.
+Um recorde de El Niño está em curso, causando perturbações globais nos mercados, com efeitos que se estenderão ao longo do próximo ano, influenciando preços de energia, alimentos e commodities.
 
-**Por que importa:** O uso do ouro como meio de movimentar dinheiro do terrorismo pode alterar a regulação financeira internacional e afetar transações bancárias no Brasil.
+**Por que importa:** O El Niño pode provocar choques na inflação, na produção agrícola e nos preços de commodities que impactam a economia brasileira.
 
-Nota 8/10 · InfoMoney · 19/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/barras-de-ouro-sao-o-ponto-cego-do-sistema-de-vigilancia-financeira-global/)
+Nota 8/10 · NYT Business · 19/12/2026, 10:00 · [Ler matéria](https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html)
 
-## 3. Trabuco renuncia à presidência dos conselhos do Bradesco e da Bradespar para assumir Fazenda em 2027
+## 3. Fachin cria Câmara no CNJ para revisar possíveis irregularidades em precatórios
 
-Trabuco renunciou à presidência dos conselhos do Bradesco e da Bradespar para assumir a Fazenda em 2027, alterando a governança das duas companhias.
+O CNJ criou uma Câmara para revisar possíveis irregularidades em precatórios, estabelecendo procedimentos para questionar créditos, suspender pagamentos e regulamentar mecanismos previstos na EC 143.
 
-**Por que importa:** A mudança de liderança nos conselhos do Bradesco e da Bradespar pode influenciar decisões estratégicas e a performance das maiores instituições financeiras do país.
+**Por que importa:** A criação de uma Câmara no CNJ para revisar precatórios pode reduzir custos e atrasos no pagamento de dívidas públicas, afetando finanças públicas e investidores.
 
-Nota 7/10 · Exame · 18/12/2026, 15:59 · [Ler matéria](https://exame.com/invest/mercados/trabuco-renuncia-a-presidencia-dos-conselhos-do-bradesco-e-da-bradespar-para-assumir-fazenda-em-2027/)
+Nota 7/10 · Exame · 19/12/2026, 08:20 · [Ler matéria](https://exame.com/brasil/fachin-cria-camara-no-cnj-para-revisar-possiveis-irregularidades-em-precatorios/)
