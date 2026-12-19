@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 18/12/2026, 21:16 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 19/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco
+## 1. U.S. Adds Dozens of Companies to Trade Blacklist
 
-O Bradesco escolheu Alexandre Glüher para presidir o conselho após a saída de Luiz Carlos Trabuco, que assumirá o Ministério da Fazenda no governo Lula.
+A administração Trump adicionou 47 empresas à lista de restrições comerciais dos EUA, incluindo unidades da Megaspeed, empresa envolvida no escândalo da Nvidia.
 
-**Por que importa:** A mudança na presidência do conselho do Bradesco pode influenciar decisões estratégicas e políticas de crédito que afetam o mercado financeiro e os consumidores brasileiros.
+**Por que importa:** A inclusão de empresas na lista de restrições comerciais pode afetar cadeias de suprimentos globais e impactar preços e disponibilidade de produtos no Brasil.
 
-Nota 9/10 · InfoMoney · 18/12/2026, 19:47 · [Ler matéria](https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/)
+Nota 9/10 · NYT Business · 18/12/2026, 20:48 · [Ler matéria](https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html)
 
-## 2. GM anuncia compra de fábrica no Ceará e investimento de R$ 1,4 bilhão
+## 2. Fed Vote on Bank Rules Shows Trump’s Influence
 
-A GM anunciou a compra de uma fábrica da Comexport no Ceará, com investimento de R$ 1,4 bilhão, e espera concluir o negócio no primeiro semestre de 2027.
+Um voto do Federal Reserve sobre a redução de requisitos de capital para grandes bancos destacou a influência do presidente Trump nas regras bancárias.
 
-**Por que importa:** O investimento de R$ 1,4 bilhão na compra de uma fábrica no Ceará representa expansão industrial e geração de empregos, impactando a economia regional e nacional.
+**Por que importa:** A decisão do Fed sobre requisitos de capital para grandes bancos pode influenciar a liquidez e a estabilidade do sistema financeiro brasileiro.
 
-Nota 8/10 · InfoMoney · 18/12/2026, 19:40 · [Ler matéria](https://www.infomoney.com.br/business/gm-anuncia-compra-de-fabrica-no-ceara-e-investimento-de-r-14-bilhao/)
+Nota 8/10 · NYT Business · 18/12/2026, 17:49 · [Ler matéria](https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html)
 
-## 3. Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil
+## 3. Como dívida recorde do México se compara à do Brasil e outros países da América Latina
 
-A falta de regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil, com o projeto em Campinas (SP) já perdendo cerca de US$ 5 bilhões em investimentos previstos.
+A dívida pública mexicana atingiu seu nível mais alto em outubro, comparada à do Brasil e de outros países da América Latina.
 
-**Por que importa:** A demora na regulamentação do Redata pode atrasar US$ 15 bilhões em investimentos em data centers, afetando a infraestrutura digital e a competitividade do Brasil.
+**Por que importa:** Comparar a dívida pública mexicana com a brasileira ajuda a entender o contexto regional de endividamento e possíveis impactos na política fiscal do Brasil.
 
-Nota 8/10 · G1 Economia · 18/12/2026, 18:40 · [Ler matéria](https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml)
+Nota 7/10 · G1 Economia · 18/12/2026, 17:25 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml)

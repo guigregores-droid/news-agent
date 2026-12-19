@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-19T03:00:32.703Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-18T23:48:00.000Z",
+      "resumo": "A administração Trump adicionou 47 empresas à lista de restrições comerciais dos EUA, incluindo unidades da Megaspeed, empresa envolvida no escândalo da Nvidia.",
+      "porQueImporta": "A inclusão de empresas na lista de restrições comerciais pode afetar cadeias de suprimentos globais e impactar preços e disponibilidade de produtos no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Fed Vote on Bank Rules Shows Trump’s Influence",
+      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-18T20:49:02.000Z",
+      "resumo": "Um voto do Federal Reserve sobre a redução de requisitos de capital para grandes bancos destacou a influência do presidente Trump nas regras bancárias.",
+      "porQueImporta": "A decisão do Fed sobre requisitos de capital para grandes bancos pode influenciar a liquidez e a estabilidade do sistema financeiro brasileiro.",
+      "nota": 8
+    },
+    {
+      "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-18T20:25:52.000Z",
+      "resumo": "A dívida pública mexicana atingiu seu nível mais alto em outubro, comparada à do Brasil e de outros países da América Latina.",
+      "porQueImporta": "Comparar a dívida pública mexicana com a brasileira ajuda a entender o contexto regional de endividamento e possíveis impactos na política fiscal do Brasil.",
+      "nota": 7
+    }
+  ]
+}
