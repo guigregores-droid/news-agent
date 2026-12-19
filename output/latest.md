@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 19/12/2026, 11:56 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 19/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. EUA preparam regra para desligar chips de IA restritos que chegarem à China
+## 1. Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período
 
-Os EUA estão preparando uma regra que exigirá que fabricantes de chips de IA, como Nvidia, instalem um sistema semelhante a GPS no software para impedir que chips restritos cheguem à China, aumentando a fiscalização e alterando cadeias de suprimentos.
+Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo.
 
-**Por que importa:** Regulação de chips de IA pode afetar exportações e competitividade das empresas brasileiras no mercado global.
+**Por que importa:** O recorde de US$ 10,1 bilhões em gastos de turistas estrangeiros reforça a importância do setor de turismo para a balança comercial e o PIB brasileiro.
 
-Nota 9/10 · InfoMoney · 19/12/2026, 11:22 · [Ler matéria](https://www.infomoney.com.br/business/global/eua-preparam-regra-para-desligar-chips-de-ia-restritos-que-chegarem-a-china/)
+Nota 9/10 · G1 Economia · 19/12/2026, 11:55 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml)
 
-## 2. A Record El Niño Is Here, and It’s Disrupting Global Markets
+## 2. Formada em literatura, cofundadora da Anthropic faz US$ 37,7 bi e promete doar 80%
 
-Um recorde de El Niño está em curso, causando perturbações globais nos mercados, com efeitos que se estenderão ao longo do próximo ano, influenciando preços de energia, alimentos e commodities.
+A cofundadora da Anthropic, formada em literatura, teve seu patrimônio disparado para US$ 37,7 bilhões após a abertura de capital da empresa, que promete doar 80% dos lucros.
 
-**Por que importa:** O El Niño pode provocar choques na inflação, na produção agrícola e nos preços de commodities que impactam a economia brasileira.
+**Por que importa:** O crescimento do patrimônio da cofundadora da Anthropic demonstra o impacto das empresas de IA no mercado de capitais e na valorização de startups globais.
 
-Nota 8/10 · NYT Business · 19/12/2026, 10:00 · [Ler matéria](https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html)
+Nota 8/10 · InfoMoney · 19/12/2026, 11:26 · [Ler matéria](https://www.infomoney.com.br/business/global/formada-em-literatura-cofundadora-da-anthropic-faz-us-377-bi-e-promete-doar-80/)
 
-## 3. Fachin cria Câmara no CNJ para revisar possíveis irregularidades em precatórios
+## 3. Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei
 
-O CNJ criou uma Câmara para revisar possíveis irregularidades em precatórios, estabelecendo procedimentos para questionar créditos, suspender pagamentos e regulamentar mecanismos previstos na EC 143.
+A Câmara dos Deputados aprovou um projeto de lei que permite que jovens de 16 anos obtenham carteira de habilitação, avançando o debate que ainda precisa ser concluído no Senado.
 
-**Por que importa:** A criação de uma Câmara no CNJ para revisar precatórios pode reduzir custos e atrasos no pagamento de dívidas públicas, afetando finanças públicas e investidores.
+**Por que importa:** Permitir dirigir a partir dos 16 anos pode alterar o mercado de veículos, seguros e mobilidade urbana, afetando consumidores e empresas de transporte.
 
-Nota 7/10 · Exame · 19/12/2026, 08:20 · [Ler matéria](https://exame.com/brasil/fachin-cria-camara-no-cnj-para-revisar-possiveis-irregularidades-em-precatorios/)
+Nota 7/10 · G1 Economia · 19/12/2026, 03:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml)

@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-19T15:00:31.096Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T14:55:32.000Z",
+      "resumo": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo.",
+      "porQueImporta": "O recorde de US$ 10,1 bilhões em gastos de turistas estrangeiros reforça a importância do setor de turismo para a balança comercial e o PIB brasileiro.",
+      "nota": 9
+    },
+    {
+      "titulo": "Formada em literatura, cofundadora da Anthropic faz US$ 37,7 bi e promete doar 80%",
+      "url": "https://www.infomoney.com.br/business/global/formada-em-literatura-cofundadora-da-anthropic-faz-us-377-bi-e-promete-doar-80/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-19T14:26:29.000Z",
+      "resumo": "A cofundadora da Anthropic, formada em literatura, teve seu patrimônio disparado para US$ 37,7 bilhões após a abertura de capital da empresa, que promete doar 80% dos lucros.",
+      "porQueImporta": "O crescimento do patrimônio da cofundadora da Anthropic demonstra o impacto das empresas de IA no mercado de capitais e na valorização de startups globais.",
+      "nota": 8
+    },
+    {
+      "titulo": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T06:00:01.000Z",
+      "resumo": "A Câmara dos Deputados aprovou um projeto de lei que permite que jovens de 16 anos obtenham carteira de habilitação, avançando o debate que ainda precisa ser concluído no Senado.",
+      "porQueImporta": "Permitir dirigir a partir dos 16 anos pode alterar o mercado de veículos, seguros e mobilidade urbana, afetando consumidores e empresas de transporte.",
+      "nota": 7
+    }
+  ]
+}
