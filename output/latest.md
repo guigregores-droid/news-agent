@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 19/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 19/12/2026, 20:49 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Os argumentos das empresas para convencer o governo a adiar a reforma tributária
+## 1. Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF
 
-O STF rejeitou o pedido das confederações para adiar o início da reforma tributária, com um placar de 7 a 3, mantendo o cronograma previsto para a implementação das mudanças fiscais.
+Lula publica MP que autoriza empréstimo de R$ 3 bilhões da Caixa ao Banco de Brasília (BRB), com contrapartidas do Distrito Federal, visando viabilizar acordo de socorro homologado pelo STF.
 
-**Por que importa:** A decisão do STF sobre a reforma tributária afeta a carga fiscal das empresas e pode influenciar a competitividade e os investimentos no Brasil.
+**Por que importa:** A medida pode afetar a liquidez e a estabilidade do sistema bancário brasileiro.
 
-Nota 9/10 · InfoMoney · 19/12/2026, 17:15 · [Ler matéria](https://www.infomoney.com.br/business/os-argumentos-das-empresas-para-convencer-o-governo-a-adiar-a-reforma-tributaria/)
+Nota 9/10 · InfoMoney · 19/12/2026, 19:30 · [Ler matéria](https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/)
 
-## 2. Governo propõe acordo para adiar novos impostos da reforma tributária para março
+## 2. Raízen contrata Moelis e Citi para vender unidade de distribuição de combustíveis
 
-O governo propôs um acordo para adiar novos impostos da reforma tributária para março, sujeito à aprovação do STF, atendendo ao pedido das confederações empresariais.
+Raízen contrata Moelis e Citi para vender sua unidade de distribuição de combustíveis, acordo ainda a ser assinado, podendo mudar a dinâmica de distribuição no setor.
 
-**Por que importa:** Um adiamento de novos impostos pode reduzir a pressão sobre as empresas e impactar a arrecadação do governo, alterando o cenário macroeconômico.
+**Por que importa:** A venda pode alterar a estrutura de mercado de combustíveis e impactar preços ao consumidor.
 
-Nota 8/10 · InfoMoney · 19/12/2026, 16:07 · [Ler matéria](https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/)
+Nota 8/10 · InfoMoney · 19/12/2026, 18:50 · [Ler matéria](https://www.infomoney.com.br/mercados/raizen-contrata-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis/)
 
-## 3. Reforma tributária: setor produtivo apoia prazo extra para empresas se adaptarem
+## 3. Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos
 
-Entidades da indústria, comércio, agronegócio e transporte apoiam um prazo extra de seis meses para que as empresas se adaptem à reforma tributária, reduzindo riscos e facilitando a transição.
+Adiar reforma tributária por dois meses traz prejuízos, segundo Hauly, do Podemos, que argumenta que a suspensão aumenta custos e prejudica a implementação das mudanças previstas.
 
-**Por que importa:** A extensão do prazo de adaptação ajuda a mitigar riscos operacionais e financeiros das empresas, influenciando o ambiente de negócios e a confiança dos investidores.
+**Por que importa:** A decisão de adiar a reforma tributária pode gerar custos adicionais para empresas e impactar a arrecadação federal.
 
-Nota 8/10 · Exame · 19/12/2026, 14:03 · [Ler matéria](https://exame.com/brasil/reforma-tributaria-setor-produtivo-apoia-prazo-extra-para-empresas-se-adaptarem/)
+Nota 7/10 · InfoMoney · 19/12/2026, 20:09 · [Ler matéria](https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/)

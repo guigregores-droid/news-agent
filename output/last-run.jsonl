@@ -1,3 +1,3 @@
-{"t":"2026-12-19T21:00:31.870Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-19T21:00:32.787Z","evento":"modelo","passo":1,"tokensEntrada":2697,"tokensSaida":379,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-19T21:00:32.789Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"A decisão do STF sobre a reforma tributária afeta a carga fiscal das empresas e pode influenciar a competitividade e os investimentos no Brasil.\",\"resumo\":\"","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-19T23:49:09.761Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-19T23:49:10.338Z","evento":"modelo","passo":1,"tokensEntrada":2710,"tokensSaida":287,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-19T23:49:10.341Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"A medida pode afetar a liquidez e a estabilidade do sistema bancário brasileiro.\",\"resumo\":\"Lula publica MP que autoriza empréstimo de R$ 3 bilhões da Caixa","ok":true,"tamanhoResultado":19}

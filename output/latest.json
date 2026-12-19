@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-19T21:00:32.790Z",
+  "geradoEm": "2026-12-19T23:49:10.341Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Os argumentos das empresas para convencer o governo a adiar a reforma tributária",
-      "url": "https://www.infomoney.com.br/business/os-argumentos-das-empresas-para-convencer-o-governo-a-adiar-a-reforma-tributaria/",
+      "titulo": "Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF",
+      "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-19T20:15:00.000Z",
-      "resumo": "O STF rejeitou o pedido das confederações para adiar o início da reforma tributária, com um placar de 7 a 3, mantendo o cronograma previsto para a implementação das mudanças fiscais.",
-      "porQueImporta": "A decisão do STF sobre a reforma tributária afeta a carga fiscal das empresas e pode influenciar a competitividade e os investimentos no Brasil.",
+      "publicadoEm": "2026-12-19T22:30:00.000Z",
+      "resumo": "Lula publica MP que autoriza empréstimo de R$ 3 bilhões da Caixa ao Banco de Brasília (BRB), com contrapartidas do Distrito Federal, visando viabilizar acordo de socorro homologado pelo STF.",
+      "porQueImporta": "A medida pode afetar a liquidez e a estabilidade do sistema bancário brasileiro.",
       "nota": 9
     },
     {
-      "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
-      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "titulo": "Raízen contrata Moelis e Citi para vender unidade de distribuição de combustíveis",
+      "url": "https://www.infomoney.com.br/mercados/raizen-contrata-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-19T19:07:43.000Z",
-      "resumo": "O governo propôs um acordo para adiar novos impostos da reforma tributária para março, sujeito à aprovação do STF, atendendo ao pedido das confederações empresariais.",
-      "porQueImporta": "Um adiamento de novos impostos pode reduzir a pressão sobre as empresas e impactar a arrecadação do governo, alterando o cenário macroeconômico.",
+      "publicadoEm": "2026-12-19T21:50:00.000Z",
+      "resumo": "Raízen contrata Moelis e Citi para vender sua unidade de distribuição de combustíveis, acordo ainda a ser assinado, podendo mudar a dinâmica de distribuição no setor.",
+      "porQueImporta": "A venda pode alterar a estrutura de mercado de combustíveis e impactar preços ao consumidor.",
       "nota": 8
     },
     {
-      "titulo": "Reforma tributária: setor produtivo apoia prazo extra para empresas se adaptarem",
-      "url": "https://exame.com/brasil/reforma-tributaria-setor-produtivo-apoia-prazo-extra-para-empresas-se-adaptarem/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-19T17:03:12.000Z",
-      "resumo": "Entidades da indústria, comércio, agronegócio e transporte apoiam um prazo extra de seis meses para que as empresas se adaptem à reforma tributária, reduzindo riscos e facilitando a transição.",
-      "porQueImporta": "A extensão do prazo de adaptação ajuda a mitigar riscos operacionais e financeiros das empresas, influenciando o ambiente de negócios e a confiança dos investidores.",
-      "nota": 8
+      "titulo": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
+      "url": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-19T23:09:00.000Z",
+      "resumo": "Adiar reforma tributária por dois meses traz prejuízos, segundo Hauly, do Podemos, que argumenta que a suspensão aumenta custos e prejudica a implementação das mudanças previstas.",
+      "porQueImporta": "A decisão de adiar a reforma tributária pode gerar custos adicionais para empresas e impactar a arrecadação federal.",
+      "nota": 7
     }
   ]
 }
