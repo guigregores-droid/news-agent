@@ -1,3 +1,3 @@
-{"t":"2026-12-19T19:03:25.200Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-19T19:03:26.157Z","evento":"modelo","passo":1,"tokensEntrada":2658,"tokensSaida":400,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-19T19:03:26.161Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"A proposta de adiamento de novos impostos afeta diretamente a carga tributária dos consumidores e das empresas brasileiras, influenciando o poder de compra ","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-19T21:00:31.870Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-19T21:00:32.787Z","evento":"modelo","passo":1,"tokensEntrada":2697,"tokensSaida":379,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-19T21:00:32.789Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"A decisão do STF sobre a reforma tributária afeta a carga fiscal das empresas e pode influenciar a competitividade e os investimentos no Brasil.\",\"resumo\":\"","ok":true,"tamanhoResultado":19}

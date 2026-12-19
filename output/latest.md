@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 19/12/2026, 16:03 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 19/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março
+## 1. Os argumentos das empresas para convencer o governo a adiar a reforma tributária
 
-O governo federal, junto com os estados, propôs adiar a implementação de um novo imposto federal sobre consumo e o imposto do pecado para março de 2027, mantendo PIS e Cofins em vigor em janeiro e fevereiro.
+O STF rejeitou o pedido das confederações para adiar o início da reforma tributária, com um placar de 7 a 3, mantendo o cronograma previsto para a implementação das mudanças fiscais.
 
-**Por que importa:** A proposta de adiamento de novos impostos afeta diretamente a carga tributária dos consumidores e das empresas brasileiras, influenciando o poder de compra e a competitividade do país.
+**Por que importa:** A decisão do STF sobre a reforma tributária afeta a carga fiscal das empresas e pode influenciar a competitividade e os investimentos no Brasil.
 
-Nota 9/10 · G1 Economia · 19/12/2026, 15:35 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml)
+Nota 9/10 · InfoMoney · 19/12/2026, 17:15 · [Ler matéria](https://www.infomoney.com.br/business/os-argumentos-das-empresas-para-convencer-o-governo-a-adiar-a-reforma-tributaria/)
 
-## 2. Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta
+## 2. Governo propõe acordo para adiar novos impostos da reforma tributária para março
 
-O Congresso colombiano aprovou um ajuste fiscal que prevê 2,3% do PIB em 2027, reduzindo quase metade da proposta original de 4%, o que pode ser insuficiente para conter a dívida pública.
+O governo propôs um acordo para adiar novos impostos da reforma tributária para março, sujeito à aprovação do STF, atendendo ao pedido das confederações empresariais.
 
-**Por que importa:** O ajuste fiscal aprovado na Colômbia pode servir de referência para políticas de austeridade na América Latina, impactando investidores e a estabilidade macroeconômica regional.
+**Por que importa:** Um adiamento de novos impostos pode reduzir a pressão sobre as empresas e impactar a arrecadação do governo, alterando o cenário macroeconômico.
 
-Nota 8/10 · InfoMoney · 19/12/2026, 15:29 · [Ler matéria](https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/)
+Nota 8/10 · InfoMoney · 19/12/2026, 16:07 · [Ler matéria](https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/)
 
-## 3. Governo Trump avança em venda de quase US$ 7 bilhões em armas a Israel
+## 3. Reforma tributária: setor produtivo apoia prazo extra para empresas se adaptarem
 
-O governo Trump avançou na venda de quase US$ 7 bilhões em armas para Israel, com o Departamento de Estado notificando o Congresso, enfrentando resistência de parlamentares democratas.
+Entidades da indústria, comércio, agronegócio e transporte apoiam um prazo extra de seis meses para que as empresas se adaptem à reforma tributária, reduzindo riscos e facilitando a transição.
 
-**Por que importa:** A venda de armas dos EUA para Israel tem repercussões geopolíticas e pode influenciar as relações comerciais e de segurança no Oriente Médio, afetando mercados de defesa e a estabilidade regional.
+**Por que importa:** A extensão do prazo de adaptação ajuda a mitigar riscos operacionais e financeiros das empresas, influenciando o ambiente de negócios e a confiança dos investidores.
 
-Nota 8/10 · Exame · 19/12/2026, 12:42 · [Ler matéria](https://exame.com/mundo/governo-trump-avanca-em-venda-de-quase-us-7-bilhoes-em-armas-a-israel/)
+Nota 8/10 · Exame · 19/12/2026, 14:03 · [Ler matéria](https://exame.com/brasil/reforma-tributaria-setor-produtivo-apoia-prazo-extra-para-empresas-se-adaptarem/)
