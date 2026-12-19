@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 19/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 19/12/2026, 06:01 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. O que esperar da Vale (VALE3) em 2027?
+## 1. Congresso dos EUA aprova lei que barra carros chineses até 2042
 
-A Vale enfrenta pressão no preço do minério de ferro, dependendo de cortes de custos e do avanço do cobre para manter margens, com dividendos incertos.
+O Congresso dos EUA aprovou lei que proíbe a importação de veículos chineses até 2042, impactando a cadeia de suprimentos global e a concorrência no setor automotivo.
 
-**Por que importa:** Impacto direto nos investidores e no setor de mineração, refletindo na economia nacional.
+**Por que importa:** A proibição de carros chineses até 2042 afeta a competitividade do mercado automotivo brasileiro e pode influenciar preços e empregos na indústria.
 
-Nota 9/10 · InfoMoney · 19/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/o-que-esperar-da-vale-vale3-em-2027/)
+Nota 9/10 · G1 Economia · 19/12/2026, 03:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml)
 
-## 2. Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial
+## 2. Ouro vira ponto cego do sistema dos EUA para rastrear dinheiro do terrorismo
 
-Fazendeiro Raijan Mascarello pediu recuperação judicial de R$ 180 milhões em 2025; credores e Ministério Público questionam seu estilo de vida com viagens internacionais.
+O ouro tornou-se ponto cego no sistema financeiro dos EUA para rastrear dinheiro do terrorismo, permitindo que países sob sanções movimentem fortunas fora dos bancos.
 
-**Por que importa:** Ilustra a fragilidade financeira de grandes produtores rurais e as implicações regulatórias e de mercado.
+**Por que importa:** O uso do ouro como meio de movimentar dinheiro do terrorismo pode alterar a regulação financeira internacional e afetar transações bancárias no Brasil.
 
-Nota 8/10 · G1 Economia · 19/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml)
+Nota 8/10 · InfoMoney · 19/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/global/barras-de-ouro-sao-o-ponto-cego-do-sistema-de-vigilancia-financeira-global/)
 
-## 3. Casas Bahia troca CFO e nomeia Frederico Oldani em meio à recuperação judicial
+## 3. Trabuco renuncia à presidência dos conselhos do Bradesco e da Bradespar para assumir Fazenda em 2027
 
-Casas Bahia troca CFO, nomeando Frederico Oldani, em meio à recuperação judicial, após aprovação do Conselho de Administração.
+Trabuco renunciou à presidência dos conselhos do Bradesco e da Bradespar para assumir a Fazenda em 2027, alterando a governança das duas companhias.
 
-**Por que importa:** Mudança de liderança em uma das maiores varejistas pode afetar estratégias de recuperação e mercado de crédito.
+**Por que importa:** A mudança de liderança nos conselhos do Bradesco e da Bradespar pode influenciar decisões estratégicas e a performance das maiores instituições financeiras do país.
 
-Nota 7/10 · Exame · 18/12/2026, 16:07 · [Ler matéria](https://exame.com/invest/mercados/casas-bahia-troca-cfo-e-nomeia-frederico-oldani-em-meio-a-recuperacao-judicial/)
+Nota 7/10 · Exame · 18/12/2026, 15:59 · [Ler matéria](https://exame.com/invest/mercados/trabuco-renuncia-a-presidencia-dos-conselhos-do-bradesco-e-da-bradespar-para-assumir-fazenda-em-2027/)

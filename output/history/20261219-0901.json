@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-19T09:01:52.670Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T06:00:00.000Z",
+      "resumo": "O Congresso dos EUA aprovou lei que proíbe a importação de veículos chineses até 2042, impactando a cadeia de suprimentos global e a concorrência no setor automotivo.",
+      "porQueImporta": "A proibição de carros chineses até 2042 afeta a competitividade do mercado automotivo brasileiro e pode influenciar preços e empregos na indústria.",
+      "nota": 9
+    },
+    {
+      "titulo": "Ouro vira ponto cego do sistema dos EUA para rastrear dinheiro do terrorismo",
+      "url": "https://www.infomoney.com.br/business/global/barras-de-ouro-sao-o-ponto-cego-do-sistema-de-vigilancia-financeira-global/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-19T08:00:00.000Z",
+      "resumo": "O ouro tornou-se ponto cego no sistema financeiro dos EUA para rastrear dinheiro do terrorismo, permitindo que países sob sanções movimentem fortunas fora dos bancos.",
+      "porQueImporta": "O uso do ouro como meio de movimentar dinheiro do terrorismo pode alterar a regulação financeira internacional e afetar transações bancárias no Brasil.",
+      "nota": 8
+    },
+    {
+      "titulo": "Trabuco renuncia à presidência dos conselhos do Bradesco e da Bradespar para assumir Fazenda em 2027",
+      "url": "https://exame.com/invest/mercados/trabuco-renuncia-a-presidencia-dos-conselhos-do-bradesco-e-da-bradespar-para-assumir-fazenda-em-2027/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-18T18:59:59.000Z",
+      "resumo": "Trabuco renunciou à presidência dos conselhos do Bradesco e da Bradespar para assumir a Fazenda em 2027, alterando a governança das duas companhias.",
+      "porQueImporta": "A mudança de liderança nos conselhos do Bradesco e da Bradespar pode influenciar decisões estratégicas e a performance das maiores instituições financeiras do país.",
+      "nota": 7
+    }
+  ]
+}
