@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-20T21:00:31.063Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Seguro prestamista paga parcelas após demissão? Veja as regras e como acionar",
+      "url": "https://exame.com/invest/minhas-financas/seguro-prestamista-paga-parcelas-apos-demissao-veja-as-regras-e-como-acionar/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-20T17:00:02.000Z",
+      "resumo": "Cobertura depende do contrato e pode poupar o dinheiro da rescisão.",
+      "porQueImporta": "O seguro prestamista pode proteger trabalhadores demitidos, afetando finanças pessoais e mercado de crédito.",
+      "nota": 8
+    },
+    {
+      "titulo": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+      "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-20T15:33:54.000Z",
+      "resumo": "Carmaker exige atualização de software que reduz capacidade de carga a 90% por risco de sobreaquecimento.",
+      "porQueImporta": "Limitação de carga de veículos elétricos pode impactar consumidores e fabricantes, influenciando a adoção de EVs no Brasil.",
+      "nota": 7
+    },
+    {
+      "titulo": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-20T08:00:00.000Z",
+      "resumo": "Imóveis sociais em São Paulo são anunciados acima do teto legal, com valores de R$ 5 mil por mês.",
+      "porQueImporta": "Aluguel de imóveis sociais acima do teto legal aumenta desigualdade e pressiona mercado imobiliário urbano.",
+      "nota": 6
+    }
+  ]
+}
