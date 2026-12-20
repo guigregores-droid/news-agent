@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-20T03:00:26.072Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
+      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T21:10:21.000Z",
+      "resumo": "O presidente Lula assinou uma Medida Provisória que garante segurança jurídica ao acordo que busca salvar o Banco de Brasília (BRB), evitando sua possível falência e protegendo a confiança dos investidores.",
+      "porQueImporta": "A medida pode evitar a falência do Banco de Brasília, preservando empregos e a estabilidade financeira regional.",
+      "nota": 9
+    },
+    {
+      "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T19:44:15.000Z",
+      "resumo": "O Ministério da Fazenda anunciou que empresas começarão 2026 a se adaptar às novas regras da reforma tributária, que introduz CBS e IBS, alterando a forma de tributação e impactando custos operacionais.",
+      "porQueImporta": "As mudanças na reforma tributária afetarão diretamente a carga fiscal das empresas e a competitividade do Brasil em 2027.",
+      "nota": 8
+    },
+    {
+      "titulo": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-19T12:03:37.000Z",
+      "resumo": "Leah Marcus e Yasaman Bakhtiar transformaram a febre por picles em um negócio de US$ 8 milhões, mostrando como um produto de nicho pode gerar receita significativa no mercado de alimentos.",
+      "porQueImporta": "Exemplo de inovação de mercado que pode inspirar empreendedores brasileiros a explorar nichos de consumo em crescimento.",
+      "nota": 7
+    }
+  ]
+}

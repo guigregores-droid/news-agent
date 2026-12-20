@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 19/12/2026, 20:49 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 20/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF
+## 1. Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB
 
-Lula publica MP que autoriza empréstimo de R$ 3 bilhões da Caixa ao Banco de Brasília (BRB), com contrapartidas do Distrito Federal, visando viabilizar acordo de socorro homologado pelo STF.
+O presidente Lula assinou uma Medida Provisória que garante segurança jurídica ao acordo que busca salvar o Banco de Brasília (BRB), evitando sua possível falência e protegendo a confiança dos investidores.
 
-**Por que importa:** A medida pode afetar a liquidez e a estabilidade do sistema bancário brasileiro.
+**Por que importa:** A medida pode evitar a falência do Banco de Brasília, preservando empregos e a estabilidade financeira regional.
 
-Nota 9/10 · InfoMoney · 19/12/2026, 19:30 · [Ler matéria](https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/)
+Nota 9/10 · G1 Economia · 19/12/2026, 18:10 · [Ler matéria](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml)
 
-## 2. Raízen contrata Moelis e Citi para vender unidade de distribuição de combustíveis
+## 2. Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027
 
-Raízen contrata Moelis e Citi para vender sua unidade de distribuição de combustíveis, acordo ainda a ser assinado, podendo mudar a dinâmica de distribuição no setor.
+O Ministério da Fazenda anunciou que empresas começarão 2026 a se adaptar às novas regras da reforma tributária, que introduz CBS e IBS, alterando a forma de tributação e impactando custos operacionais.
 
-**Por que importa:** A venda pode alterar a estrutura de mercado de combustíveis e impactar preços ao consumidor.
+**Por que importa:** As mudanças na reforma tributária afetarão diretamente a carga fiscal das empresas e a competitividade do Brasil em 2027.
 
-Nota 8/10 · InfoMoney · 19/12/2026, 18:50 · [Ler matéria](https://www.infomoney.com.br/mercados/raizen-contrata-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis/)
+Nota 8/10 · G1 Economia · 19/12/2026, 16:44 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml)
 
-## 3. Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos
+## 3. Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões
 
-Adiar reforma tributária por dois meses traz prejuízos, segundo Hauly, do Podemos, que argumenta que a suspensão aumenta custos e prejudica a implementação das mudanças previstas.
+Leah Marcus e Yasaman Bakhtiar transformaram a febre por picles em um negócio de US$ 8 milhões, mostrando como um produto de nicho pode gerar receita significativa no mercado de alimentos.
 
-**Por que importa:** A decisão de adiar a reforma tributária pode gerar custos adicionais para empresas e impactar a arrecadação federal.
+**Por que importa:** Exemplo de inovação de mercado que pode inspirar empreendedores brasileiros a explorar nichos de consumo em crescimento.
 
-Nota 7/10 · InfoMoney · 19/12/2026, 20:09 · [Ler matéria](https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/)
+Nota 7/10 · G1 Economia · 19/12/2026, 09:03 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml)
