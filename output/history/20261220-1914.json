@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-20T19:14:14.558Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
+      "url": "https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-20T18:03:00.000Z",
+      "resumo": "O Fed está aumentando juros, fortalecendo o dólar e reduzindo os retornos de títulos de mercados emergentes. Investidores globais, como BlackRock e T. Rowe Price, estão se tornando mais seletivos, preferindo títulos denominados em dólar para evitar perdas cambiais.",
+      "porQueImporta": "Impacto direto nos investidores brasileiros e na economia local, pois afeta retornos e risco cambial de títulos emitidos no país.",
+      "nota": 9
+    },
+    {
+      "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+      "url": "https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-20T15:04:33.000Z",
+      "resumo": "O Senado dos EUA aprovou novas restrições à exportação de chips após o escândalo da Nvidia. As medidas ainda precisam passar pela Câmara e podem reacender a disputa comercial entre EUA e China.",
+      "porQueImporta": "Alterações nas exportações de chips podem afetar a cadeia de suprimentos, custos de tecnologia e competitividade das empresas brasileiras que dependem de componentes eletrônicos.",
+      "nota": 8
+    },
+    {
+      "titulo": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-20T10:30:00.000Z",
+      "resumo": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros, incluindo a produção de ovos de Urupês (SP) destinada a academias locais, diversificando a renda e melhorando a eficiência.",
+      "porQueImporta": "Inovações agrícolas aumentam produtividade e lucro, influenciando preços e oferta de alimentos no mercado interno.",
+      "nota": 7
+    }
+  ]
+}

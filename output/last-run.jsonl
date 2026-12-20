@@ -1,3 +1,5 @@
-{"t":"2026-12-20T15:00:36.905Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-20T15:00:37.833Z","evento":"modelo","passo":1,"tokensEntrada":2736,"tokensSaida":362,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-20T15:00:37.835Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"A falta de aprovação de lei de defesa pode afetar gastos militares e relações internacionais, impactando a economia global e a segurança.\",\"resumo\":\"O Congr","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-20T19:14:13.486Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-20T19:14:13.982Z","evento":"modelo","passo":1,"tokensEntrada":2737,"tokensSaida":61,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-20T19:14:14.020Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":8}","ok":true,"tamanhoResultado":2526}
+{"t":"2026-12-20T19:14:14.556Z","evento":"modelo","passo":2,"tokensEntrada":3346,"tokensSaida":338,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-20T19:14:14.557Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":8,\"nota\":9,\"porQueImporta\":\"Impacto direto nos investidores brasileiros e na economia local, pois afeta retornos e risco cambial de títulos emitidos no país.\",\"resumo\":\"O Fed está aume","ok":true,"tamanhoResultado":19}

@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-20T15:00:37.836Z",
+  "geradoEm": "2026-12-20T19:14:14.558Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Congresso dos EUA não aprova lei anual de Defesa pela primeira vez em 65 anos",
-      "url": "https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos/",
+      "titulo": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
+      "url": "https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T14:01:00.000Z",
-      "resumo": "O Congresso dos EUA não aprovou a lei anual de defesa pela primeira vez em 65 anos, bloqueando o orçamento de defesa e alterando a capacidade de ação militar do presidente.",
-      "porQueImporta": "A falta de aprovação de lei de defesa pode afetar gastos militares e relações internacionais, impactando a economia global e a segurança.",
+      "publicadoEm": "2026-12-20T18:03:00.000Z",
+      "resumo": "O Fed está aumentando juros, fortalecendo o dólar e reduzindo os retornos de títulos de mercados emergentes. Investidores globais, como BlackRock e T. Rowe Price, estão se tornando mais seletivos, preferindo títulos denominados em dólar para evitar perdas cambiais.",
+      "porQueImporta": "Impacto direto nos investidores brasileiros e na economia local, pois afeta retornos e risco cambial de títulos emitidos no país.",
       "nota": 9
     },
     {
-      "titulo": "Santander conclui 1ª operação de duplicata escritural e já avalia oferta digital",
-      "url": "https://www.infomoney.com.br/business/santander-conclui-1a-operacao-de-duplicata-escritural-e-ja-avalia-oferta-digital/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T13:42:03.000Z",
-      "resumo": "O Santander concluiu sua primeira operação de duplicata escritural, avaliando uma oferta digital, marcando um passo na estratégia de abrir um mercado de duplicatas que movimenta cerca de R$10 trilhões anualmente.",
-      "porQueImporta": "A operação de duplicata escritural do Santander abre um mercado de R$10 trilhões, influenciando crédito e liquidez no Brasil.",
+      "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+      "url": "https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-20T15:04:33.000Z",
+      "resumo": "O Senado dos EUA aprovou novas restrições à exportação de chips após o escândalo da Nvidia. As medidas ainda precisam passar pela Câmara e podem reacender a disputa comercial entre EUA e China.",
+      "porQueImporta": "Alterações nas exportações de chips podem afetar a cadeia de suprimentos, custos de tecnologia e competitividade das empresas brasileiras que dependem de componentes eletrônicos.",
       "nota": 8
     },
     {
-      "titulo": "Talibã suspende limites para saques bancários no Afeganistão após cinco anos",
-      "url": "https://exame.com/mundo/taliba-suspende-limites-para-saques-bancarios-no-afeganistao-apos-cinco-anos/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-20T11:20:12.000Z",
-      "resumo": "O Talibã suspendeu os limites para saques bancários no Afeganistão após cinco anos, pedindo o fim das sanções internacionais ao sistema financeiro do país.",
-      "porQueImporta": "A suspensão de limites de saques no Afeganistão pode alterar fluxos financeiros internacionais e afetar investidores e bancos globais.",
+      "titulo": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-20T10:30:00.000Z",
+      "resumo": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros, incluindo a produção de ovos de Urupês (SP) destinada a academias locais, diversificando a renda e melhorando a eficiência.",
+      "porQueImporta": "Inovações agrícolas aumentam produtividade e lucro, influenciando preços e oferta de alimentos no mercado interno.",
       "nota": 7
     }
   ]

@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 20/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 20/12/2026, 16:14 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Congresso dos EUA não aprova lei anual de Defesa pela primeira vez em 65 anos
+## 1. Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil
 
-O Congresso dos EUA não aprovou a lei anual de defesa pela primeira vez em 65 anos, bloqueando o orçamento de defesa e alterando a capacidade de ação militar do presidente.
+O Fed está aumentando juros, fortalecendo o dólar e reduzindo os retornos de títulos de mercados emergentes. Investidores globais, como BlackRock e T. Rowe Price, estão se tornando mais seletivos, preferindo títulos denominados em dólar para evitar perdas cambiais.
 
-**Por que importa:** A falta de aprovação de lei de defesa pode afetar gastos militares e relações internacionais, impactando a economia global e a segurança.
+**Por que importa:** Impacto direto nos investidores brasileiros e na economia local, pois afeta retornos e risco cambial de títulos emitidos no país.
 
-Nota 9/10 · InfoMoney · 20/12/2026, 11:01 · [Ler matéria](https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos/)
+Nota 9/10 · InfoMoney · 20/12/2026, 15:03 · [Ler matéria](https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/)
 
-## 2. Santander conclui 1ª operação de duplicata escritural e já avalia oferta digital
+## 2. Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia
 
-O Santander concluiu sua primeira operação de duplicata escritural, avaliando uma oferta digital, marcando um passo na estratégia de abrir um mercado de duplicatas que movimenta cerca de R$10 trilhões anualmente.
+O Senado dos EUA aprovou novas restrições à exportação de chips após o escândalo da Nvidia. As medidas ainda precisam passar pela Câmara e podem reacender a disputa comercial entre EUA e China.
 
-**Por que importa:** A operação de duplicata escritural do Santander abre um mercado de R$10 trilhões, influenciando crédito e liquidez no Brasil.
+**Por que importa:** Alterações nas exportações de chips podem afetar a cadeia de suprimentos, custos de tecnologia e competitividade das empresas brasileiras que dependem de componentes eletrônicos.
 
-Nota 8/10 · InfoMoney · 20/12/2026, 10:42 · [Ler matéria](https://www.infomoney.com.br/business/santander-conclui-1a-operacao-de-duplicata-escritural-e-ja-avalia-oferta-digital/)
+Nota 8/10 · Exame · 20/12/2026, 12:04 · [Ler matéria](https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/)
 
-## 3. Talibã suspende limites para saques bancários no Afeganistão após cinco anos
+## 3. Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros
 
-O Talibã suspendeu os limites para saques bancários no Afeganistão após cinco anos, pedindo o fim das sanções internacionais ao sistema financeiro do país.
+Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros, incluindo a produção de ovos de Urupês (SP) destinada a academias locais, diversificando a renda e melhorando a eficiência.
 
-**Por que importa:** A suspensão de limites de saques no Afeganistão pode alterar fluxos financeiros internacionais e afetar investidores e bancos globais.
+**Por que importa:** Inovações agrícolas aumentam produtividade e lucro, influenciando preços e oferta de alimentos no mercado interno.
 
-Nota 7/10 · Exame · 20/12/2026, 08:20 · [Ler matéria](https://exame.com/mundo/taliba-suspende-limites-para-saques-bancarios-no-afeganistao-apos-cinco-anos/)
+Nota 7/10 · G1 Economia · 20/12/2026, 07:30 · [Ler matéria](https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml)
