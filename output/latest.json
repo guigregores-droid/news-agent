@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-20T03:00:26.072Z",
+  "geradoEm": "2026-12-20T09:00:31.527Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml",
+      "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-19T21:10:21.000Z",
-      "resumo": "O presidente Lula assinou uma Medida Provisória que garante segurança jurídica ao acordo que busca salvar o Banco de Brasília (BRB), evitando sua possível falência e protegendo a confiança dos investidores.",
-      "porQueImporta": "A medida pode evitar a falência do Banco de Brasília, preservando empregos e a estabilidade financeira regional.",
+      "publicadoEm": "2026-12-20T08:00:00.000Z",
+      "resumo": "A partir de 1º de janeiro de 2027, LCI, LCA e outros títulos de renda fixa perderão a isenção de Imposto de Renda, passando a ser tributados a alíquota de 5%.",
+      "porQueImporta": "A mudança de tributação afetará diretamente os rendimentos de investidores que aplicam em LCI e LCA, alterando a atratividade desses títulos no mercado brasileiro.",
       "nota": 9
     },
     {
-      "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+      "titulo": "Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-19T19:44:15.000Z",
-      "resumo": "O Ministério da Fazenda anunciou que empresas começarão 2026 a se adaptar às novas regras da reforma tributária, que introduz CBS e IBS, alterando a forma de tributação e impactando custos operacionais.",
-      "porQueImporta": "As mudanças na reforma tributária afetarão diretamente a carga fiscal das empresas e a competitividade do Brasil em 2027.",
+      "publicadoEm": "2026-12-20T07:00:00.000Z",
+      "resumo": "O encerramento da taxa das blusinhas favorece Shein e Shopee no Brasil, enquanto as restrições de exportação continuam nos EUA e na Europa.",
+      "porQueImporta": "O fim da taxa das blusinhas abre oportunidades de crescimento para plataformas de comércio eletrônico como Shein e Shopee, impactando a concorrência e os preços no varejo online.",
       "nota": 8
     },
     {
-      "titulo": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-19T12:03:37.000Z",
-      "resumo": "Leah Marcus e Yasaman Bakhtiar transformaram a febre por picles em um negócio de US$ 8 milhões, mostrando como um produto de nicho pode gerar receita significativa no mercado de alimentos.",
-      "porQueImporta": "Exemplo de inovação de mercado que pode inspirar empreendedores brasileiros a explorar nichos de consumo em crescimento.",
+      "titulo": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-20T03:19:54.000Z",
+      "resumo": "Voos de Natal foram cancelados enquanto pilotos regionais da Qantas lutam por melhores salários e condições, afetando cerca de 12% das rotas domésticas.",
+      "porQueImporta": "A paralisação de voos regionais devido a disputa salarial com a Qantas pode afetar a mobilidade e os custos de transporte para consumidores e empresas na Austrália.",
       "nota": 7
     }
   ]

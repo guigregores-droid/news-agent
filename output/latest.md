@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 20/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 20/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB
+## 1. LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos
 
-O presidente Lula assinou uma Medida Provisória que garante segurança jurídica ao acordo que busca salvar o Banco de Brasília (BRB), evitando sua possível falência e protegendo a confiança dos investidores.
+A partir de 1º de janeiro de 2027, LCI, LCA e outros títulos de renda fixa perderão a isenção de Imposto de Renda, passando a ser tributados a alíquota de 5%.
 
-**Por que importa:** A medida pode evitar a falência do Banco de Brasília, preservando empregos e a estabilidade financeira regional.
+**Por que importa:** A mudança de tributação afetará diretamente os rendimentos de investidores que aplicam em LCI e LCA, alterando a atratividade desses títulos no mercado brasileiro.
 
-Nota 9/10 · G1 Economia · 19/12/2026, 18:10 · [Ler matéria](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml)
+Nota 9/10 · G1 Economia · 20/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml)
 
-## 2. Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027
+## 2. Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa
 
-O Ministério da Fazenda anunciou que empresas começarão 2026 a se adaptar às novas regras da reforma tributária, que introduz CBS e IBS, alterando a forma de tributação e impactando custos operacionais.
+O encerramento da taxa das blusinhas favorece Shein e Shopee no Brasil, enquanto as restrições de exportação continuam nos EUA e na Europa.
 
-**Por que importa:** As mudanças na reforma tributária afetarão diretamente a carga fiscal das empresas e a competitividade do Brasil em 2027.
+**Por que importa:** O fim da taxa das blusinhas abre oportunidades de crescimento para plataformas de comércio eletrônico como Shein e Shopee, impactando a concorrência e os preços no varejo online.
 
-Nota 8/10 · G1 Economia · 19/12/2026, 16:44 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml)
+Nota 8/10 · G1 Economia · 20/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml)
 
-## 3. Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões
+## 3. Christmas flights cancelled as regional pilots battle Qantas over pay and conditions
 
-Leah Marcus e Yasaman Bakhtiar transformaram a febre por picles em um negócio de US$ 8 milhões, mostrando como um produto de nicho pode gerar receita significativa no mercado de alimentos.
+Voos de Natal foram cancelados enquanto pilotos regionais da Qantas lutam por melhores salários e condições, afetando cerca de 12% das rotas domésticas.
 
-**Por que importa:** Exemplo de inovação de mercado que pode inspirar empreendedores brasileiros a explorar nichos de consumo em crescimento.
+**Por que importa:** A paralisação de voos regionais devido a disputa salarial com a Qantas pode afetar a mobilidade e os custos de transporte para consumidores e empresas na Austrália.
 
-Nota 7/10 · G1 Economia · 19/12/2026, 09:03 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml)
+Nota 7/10 · The Guardian Business · 20/12/2026, 00:19 · [Ler matéria](https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute)

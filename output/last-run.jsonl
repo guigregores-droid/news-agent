@@ -1,3 +1,3 @@
-{"t":"2026-12-20T03:00:25.312Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-20T03:00:26.070Z","evento":"modelo","passo":1,"tokensEntrada":2704,"tokensSaida":358,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-20T03:00:26.072Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":9,\"nota\":9,\"porQueImporta\":\"A medida pode evitar a falência do Banco de Brasília, preservando empregos e a estabilidade financeira regional.\",\"resumo\":\"O presidente Lula assinou uma Me","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-20T09:00:30.694Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-20T09:00:31.523Z","evento":"modelo","passo":1,"tokensEntrada":2886,"tokensSaida":391,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-20T09:00:31.527Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"A mudança de tributação afetará diretamente os rendimentos de investidores que aplicam em LCI e LCA, alterando a atratividade desses títulos no mercado bras","ok":true,"tamanhoResultado":19}
