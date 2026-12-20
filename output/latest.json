@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-20T09:00:31.527Z",
+  "geradoEm": "2026-12-20T09:14:27.492Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-20T08:00:00.000Z",
-      "resumo": "A partir de 1º de janeiro de 2027, LCI, LCA e outros títulos de renda fixa perderão a isenção de Imposto de Renda, passando a ser tributados a alíquota de 5%.",
-      "porQueImporta": "A mudança de tributação afetará diretamente os rendimentos de investidores que aplicam em LCI e LCA, alterando a atratividade desses títulos no mercado brasileiro.",
+      "titulo": "Investidor estratégico e corte de dívidas puxam fusões e aquisições no Brasil em 2026",
+      "url": "https://www.infomoney.com.br/business/mas-no-brasil-em-2026-sao-puxados-por-estrategicos-e-desalavancagem/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-20T09:00:00.000Z",
+      "resumo": "O levantamento do Banco Genial lista as 11 maiores operações de fusões e aquisições no Brasil em 2026, somando R$ 61 bilhões, com a Serra Verde liderando o ranking.",
+      "porQueImporta": "As fusões e aquisições de bilhões de reais influenciam o mercado de capitais, a liquidez e a competitividade das empresas brasileiras.",
       "nota": 9
     },
     {
-      "titulo": "Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-20T07:00:00.000Z",
-      "resumo": "O encerramento da taxa das blusinhas favorece Shein e Shopee no Brasil, enquanto as restrições de exportação continuam nos EUA e na Europa.",
-      "porQueImporta": "O fim da taxa das blusinhas abre oportunidades de crescimento para plataformas de comércio eletrônico como Shein e Shopee, impactando a concorrência e os preços no varejo online.",
+      "titulo": "Chuva e alta temporada provocam filas e atrasos nos aeroportos de São Paulo",
+      "url": "https://exame.com/brasil/chuva-e-alta-temporada-provocam-filas-e-atrasos-nos-aeroportos-de-sao-paulo/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-19T19:11:22.000Z",
+      "resumo": "A chuva e a alta temporada provocam filas e atrasos nos aeroportos de São Paulo, com passageiros enfrentando congestionamento em Congonhas e Guarulhos, levando companhias a recomendarem checar voos antes de sair de casa.",
+      "porQueImporta": "A alta demanda e as filas nos aeroportos de São Paulo afetam a logística, o comércio e o turismo, impactando a economia regional e nacional.",
       "nota": 8
     },
     {
-      "titulo": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-20T03:19:54.000Z",
-      "resumo": "Voos de Natal foram cancelados enquanto pilotos regionais da Qantas lutam por melhores salários e condições, afetando cerca de 12% das rotas domésticas.",
-      "porQueImporta": "A paralisação de voos regionais devido a disputa salarial com a Qantas pode afetar a mobilidade e os custos de transporte para consumidores e empresas na Austrália.",
+      "titulo": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-19T21:38:35.000Z",
+      "resumo": "O filme ‘Avengers: Doomsday’ estava no caminho para registrar $380 milhões na América do Norte, enquanto ‘Dune: Part Three’ visava $80 milhões de estreia, indicando forte demanda em Hollywood.",
+      "porQueImporta": "O desempenho de bilheteria de grandes franquias influencia o setor de entretenimento, investimentos em produção e a economia do varejo de cinema.",
       "nota": 7
     }
   ]

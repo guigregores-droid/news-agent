@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 20/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 20/12/2026, 06:14 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos
+## 1. Investidor estratégico e corte de dívidas puxam fusões e aquisições no Brasil em 2026
 
-A partir de 1º de janeiro de 2027, LCI, LCA e outros títulos de renda fixa perderão a isenção de Imposto de Renda, passando a ser tributados a alíquota de 5%.
+O levantamento do Banco Genial lista as 11 maiores operações de fusões e aquisições no Brasil em 2026, somando R$ 61 bilhões, com a Serra Verde liderando o ranking.
 
-**Por que importa:** A mudança de tributação afetará diretamente os rendimentos de investidores que aplicam em LCI e LCA, alterando a atratividade desses títulos no mercado brasileiro.
+**Por que importa:** As fusões e aquisições de bilhões de reais influenciam o mercado de capitais, a liquidez e a competitividade das empresas brasileiras.
 
-Nota 9/10 · G1 Economia · 20/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml)
+Nota 9/10 · InfoMoney · 20/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/business/mas-no-brasil-em-2026-sao-puxados-por-estrategicos-e-desalavancagem/)
 
-## 2. Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa
+## 2. Chuva e alta temporada provocam filas e atrasos nos aeroportos de São Paulo
 
-O encerramento da taxa das blusinhas favorece Shein e Shopee no Brasil, enquanto as restrições de exportação continuam nos EUA e na Europa.
+A chuva e a alta temporada provocam filas e atrasos nos aeroportos de São Paulo, com passageiros enfrentando congestionamento em Congonhas e Guarulhos, levando companhias a recomendarem checar voos antes de sair de casa.
 
-**Por que importa:** O fim da taxa das blusinhas abre oportunidades de crescimento para plataformas de comércio eletrônico como Shein e Shopee, impactando a concorrência e os preços no varejo online.
+**Por que importa:** A alta demanda e as filas nos aeroportos de São Paulo afetam a logística, o comércio e o turismo, impactando a economia regional e nacional.
 
-Nota 8/10 · G1 Economia · 20/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml)
+Nota 8/10 · Exame · 19/12/2026, 16:11 · [Ler matéria](https://exame.com/brasil/chuva-e-alta-temporada-provocam-filas-e-atrasos-nos-aeroportos-de-sao-paulo/)
 
-## 3. Christmas flights cancelled as regional pilots battle Qantas over pay and conditions
+## 3. ‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews
 
-Voos de Natal foram cancelados enquanto pilotos regionais da Qantas lutam por melhores salários e condições, afetando cerca de 12% das rotas domésticas.
+O filme ‘Avengers: Doomsday’ estava no caminho para registrar $380 milhões na América do Norte, enquanto ‘Dune: Part Three’ visava $80 milhões de estreia, indicando forte demanda em Hollywood.
 
-**Por que importa:** A paralisação de voos regionais devido a disputa salarial com a Qantas pode afetar a mobilidade e os custos de transporte para consumidores e empresas na Austrália.
+**Por que importa:** O desempenho de bilheteria de grandes franquias influencia o setor de entretenimento, investimentos em produção e a economia do varejo de cinema.
 
-Nota 7/10 · The Guardian Business · 20/12/2026, 00:19 · [Ler matéria](https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute)
+Nota 7/10 · NYT Business · 19/12/2026, 18:38 · [Ler matéria](https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html)
