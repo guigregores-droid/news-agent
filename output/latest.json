@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-20T09:14:27.492Z",
+  "geradoEm": "2026-12-20T15:00:37.836Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Investidor estratégico e corte de dívidas puxam fusões e aquisições no Brasil em 2026",
-      "url": "https://www.infomoney.com.br/business/mas-no-brasil-em-2026-sao-puxados-por-estrategicos-e-desalavancagem/",
+      "titulo": "Congresso dos EUA não aprova lei anual de Defesa pela primeira vez em 65 anos",
+      "url": "https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T09:00:00.000Z",
-      "resumo": "O levantamento do Banco Genial lista as 11 maiores operações de fusões e aquisições no Brasil em 2026, somando R$ 61 bilhões, com a Serra Verde liderando o ranking.",
-      "porQueImporta": "As fusões e aquisições de bilhões de reais influenciam o mercado de capitais, a liquidez e a competitividade das empresas brasileiras.",
+      "publicadoEm": "2026-12-20T14:01:00.000Z",
+      "resumo": "O Congresso dos EUA não aprovou a lei anual de defesa pela primeira vez em 65 anos, bloqueando o orçamento de defesa e alterando a capacidade de ação militar do presidente.",
+      "porQueImporta": "A falta de aprovação de lei de defesa pode afetar gastos militares e relações internacionais, impactando a economia global e a segurança.",
       "nota": 9
     },
     {
-      "titulo": "Chuva e alta temporada provocam filas e atrasos nos aeroportos de São Paulo",
-      "url": "https://exame.com/brasil/chuva-e-alta-temporada-provocam-filas-e-atrasos-nos-aeroportos-de-sao-paulo/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-19T19:11:22.000Z",
-      "resumo": "A chuva e a alta temporada provocam filas e atrasos nos aeroportos de São Paulo, com passageiros enfrentando congestionamento em Congonhas e Guarulhos, levando companhias a recomendarem checar voos antes de sair de casa.",
-      "porQueImporta": "A alta demanda e as filas nos aeroportos de São Paulo afetam a logística, o comércio e o turismo, impactando a economia regional e nacional.",
+      "titulo": "Santander conclui 1ª operação de duplicata escritural e já avalia oferta digital",
+      "url": "https://www.infomoney.com.br/business/santander-conclui-1a-operacao-de-duplicata-escritural-e-ja-avalia-oferta-digital/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-20T13:42:03.000Z",
+      "resumo": "O Santander concluiu sua primeira operação de duplicata escritural, avaliando uma oferta digital, marcando um passo na estratégia de abrir um mercado de duplicatas que movimenta cerca de R$10 trilhões anualmente.",
+      "porQueImporta": "A operação de duplicata escritural do Santander abre um mercado de R$10 trilhões, influenciando crédito e liquidez no Brasil.",
       "nota": 8
     },
     {
-      "titulo": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-19T21:38:35.000Z",
-      "resumo": "O filme ‘Avengers: Doomsday’ estava no caminho para registrar $380 milhões na América do Norte, enquanto ‘Dune: Part Three’ visava $80 milhões de estreia, indicando forte demanda em Hollywood.",
-      "porQueImporta": "O desempenho de bilheteria de grandes franquias influencia o setor de entretenimento, investimentos em produção e a economia do varejo de cinema.",
+      "titulo": "Talibã suspende limites para saques bancários no Afeganistão após cinco anos",
+      "url": "https://exame.com/mundo/taliba-suspende-limites-para-saques-bancarios-no-afeganistao-apos-cinco-anos/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-20T11:20:12.000Z",
+      "resumo": "O Talibã suspendeu os limites para saques bancários no Afeganistão após cinco anos, pedindo o fim das sanções internacionais ao sistema financeiro do país.",
+      "porQueImporta": "A suspensão de limites de saques no Afeganistão pode alterar fluxos financeiros internacionais e afetar investidores e bancos globais.",
       "nota": 7
     }
   ]

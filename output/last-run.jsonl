@@ -1,3 +1,3 @@
-{"t":"2026-12-20T09:14:26.712Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-20T09:14:27.489Z","evento":"modelo","passo":1,"tokensEntrada":2861,"tokensSaida":407,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-20T09:14:27.491Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"As fusões e aquisições de bilhões de reais influenciam o mercado de capitais, a liquidez e a competitividade das empresas brasileiras.\",\"resumo\":\"O levantam","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-20T15:00:36.905Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-20T15:00:37.833Z","evento":"modelo","passo":1,"tokensEntrada":2736,"tokensSaida":362,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-20T15:00:37.835Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"A falta de aprovação de lei de defesa pode afetar gastos militares e relações internacionais, impactando a economia global e a segurança.\",\"resumo\":\"O Congr","ok":true,"tamanhoResultado":19}
