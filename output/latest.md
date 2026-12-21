@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 20/12/2026, 21:20 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 21/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria
+## 1. Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal
 
-O ministro das Relações Exteriores, Mauro Vieira, se despede do Itamaraty após Lula anunciar a substituição por Audo Faleiro, marcando uma mudança na condução da política externa brasileira.
+O Ministério da Justiça aprovou minuta que mantém Lula, Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal, seguindo regras do ano passado com alteração pontual sobre gestantes.
 
-**Por que importa:** Mudança na política externa pode alterar alianças e acordos comerciais do Brasil.
+**Por que importa:** Decisões sobre indulto podem afetar a percepção de justiça e a estabilidade política, influenciando o clima de confiança no sistema judicial e, consequentemente, o ambiente de negócios no Brasil.
 
-Nota 9/10 · InfoMoney · 20/12/2026, 19:40 · [Ler matéria](https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/)
+Nota 9/10 · InfoMoney · 20/12/2026, 19:23 · [Ler matéria](https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/)
 
-## 2. Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China
+## 2. TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador
 
-O Senado dos EUA aprovou novas restrições a chips, aumentando a fiscalização sobre exportações e ampliando a pressão sobre a China, o que pode afetar empresas de países aliados.
+O Tribunal Superior Eleitoral admitiu ação contra Flávio Bolsonaro e prefeito de Salvador por reduzir ônibus no 2º turno, incluindo também o deputado Alfredo Gaspar e o secretário municipal de Mobilidade.
 
-**Por que importa:** Novas restrições de chips pelos EUA podem impactar cadeias de produção e preços de tecnologia no Brasil.
+**Por que importa:** A ação judicial contra autoridades por reduzir ônibus pode impactar a logística e o transporte público, afetando custos operacionais e a mobilidade urbana, fatores críticos para empresas e trabalhadores.
 
-Nota 8/10 · InfoMoney · 20/12/2026, 18:12 · [Ler matéria](https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/)
+Nota 8/10 · InfoMoney · 20/12/2026, 18:30 · [Ler matéria](https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/)
 
-## 3. Quem são os ministros anunciados por Lula para o novo governo em 2027
+## 3. Dois petroleiros são atingidos por drone em portos no Iraque
 
-O presidente Lula confirmou quatro ministros para o novo governo em 2027 e já definiu oito integrantes da futura equipe ministerial, com anúncio dos demais previsto para 26 de dezembro.
+Dois petroleiros foram atingidos por drone em portos no Iraque; detritos do drone caíram sobre o petroleiro OPHELIA1, com bandeira do Panamá, que estava ancorado nas proximidades.
 
-**Por que importa:** Os nomes dos ministros para 2027 definirão as diretrizes de políticas públicas e econômicas do país.
+**Por que importa:** Ataques com drones em portos do Iraque representam risco à segurança da cadeia de suprimentos global de petróleo, podendo elevar custos de frete e afetar preços internacionais.
 
-Nota 7/10 · Exame · 20/12/2026, 15:15 · [Ler matéria](https://exame.com/brasil/quem-sao-os-ministros-anunciados-por-lula-para-o-novo-governo-em-2027/)
+Nota 8/10 · InfoMoney · 20/12/2026, 17:13 · [Ler matéria](https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/)

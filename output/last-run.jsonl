@@ -1,5 +1,3 @@
-{"t":"2026-12-21T00:20:11.540Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-21T00:20:11.962Z","evento":"modelo","passo":1,"tokensEntrada":2733,"tokensSaida":61,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-21T00:20:12.032Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":true,"tamanhoResultado":1267}
-{"t":"2026-12-21T00:20:12.812Z","evento":"modelo","passo":2,"tokensEntrada":3037,"tokensSaida":288,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-21T00:20:12.814Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Mudança na política externa pode alterar alianças e acordos comerciais do Brasil.\",\"resumo\":\"O ministro das Relações Exteriores, Mauro Vieira, se despede do","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-21T03:00:29.984Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-21T03:00:31.036Z","evento":"modelo","passo":1,"tokensEntrada":2776,"tokensSaida":458,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-21T03:00:31.038Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"Decisões sobre indulto podem afetar a percepção de justiça e a estabilidade política, influenciando o clima de confiança no sistema judicial e, consequentem","ok":true,"tamanhoResultado":19}

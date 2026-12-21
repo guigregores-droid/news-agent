@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-21T00:20:12.814Z",
+  "geradoEm": "2026-12-21T03:00:31.038Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
-      "url": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/",
+      "titulo": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
+      "url": "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T22:40:19.000Z",
-      "resumo": "O ministro das Relações Exteriores, Mauro Vieira, se despede do Itamaraty após Lula anunciar a substituição por Audo Faleiro, marcando uma mudança na condução da política externa brasileira.",
-      "porQueImporta": "Mudança na política externa pode alterar alianças e acordos comerciais do Brasil.",
+      "publicadoEm": "2026-12-20T22:23:00.000Z",
+      "resumo": "O Ministério da Justiça aprovou minuta que mantém Lula, Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal, seguindo regras do ano passado com alteração pontual sobre gestantes.",
+      "porQueImporta": "Decisões sobre indulto podem afetar a percepção de justiça e a estabilidade política, influenciando o clima de confiança no sistema judicial e, consequentemente, o ambiente de negócios no Brasil.",
       "nota": 9
     },
     {
-      "titulo": "Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China",
-      "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/",
+      "titulo": "TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador",
+      "url": "https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T21:12:00.000Z",
-      "resumo": "O Senado dos EUA aprovou novas restrições a chips, aumentando a fiscalização sobre exportações e ampliando a pressão sobre a China, o que pode afetar empresas de países aliados.",
-      "porQueImporta": "Novas restrições de chips pelos EUA podem impactar cadeias de produção e preços de tecnologia no Brasil.",
+      "publicadoEm": "2026-12-20T21:30:00.000Z",
+      "resumo": "O Tribunal Superior Eleitoral admitiu ação contra Flávio Bolsonaro e prefeito de Salvador por reduzir ônibus no 2º turno, incluindo também o deputado Alfredo Gaspar e o secretário municipal de Mobilidade.",
+      "porQueImporta": "A ação judicial contra autoridades por reduzir ônibus pode impactar a logística e o transporte público, afetando custos operacionais e a mobilidade urbana, fatores críticos para empresas e trabalhadores.",
       "nota": 8
     },
     {
-      "titulo": "Quem são os ministros anunciados por Lula para o novo governo em 2027",
-      "url": "https://exame.com/brasil/quem-sao-os-ministros-anunciados-por-lula-para-o-novo-governo-em-2027/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-20T18:15:30.000Z",
-      "resumo": "O presidente Lula confirmou quatro ministros para o novo governo em 2027 e já definiu oito integrantes da futura equipe ministerial, com anúncio dos demais previsto para 26 de dezembro.",
-      "porQueImporta": "Os nomes dos ministros para 2027 definirão as diretrizes de políticas públicas e econômicas do país.",
-      "nota": 7
+      "titulo": "Dois petroleiros são atingidos por drone em portos no Iraque",
+      "url": "https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-20T20:13:00.000Z",
+      "resumo": "Dois petroleiros foram atingidos por drone em portos no Iraque; detritos do drone caíram sobre o petroleiro OPHELIA1, com bandeira do Panamá, que estava ancorado nas proximidades.",
+      "porQueImporta": "Ataques com drones em portos do Iraque representam risco à segurança da cadeia de suprimentos global de petróleo, podendo elevar custos de frete e afetar preços internacionais.",
+      "nota": 8
     }
   ]
 }
