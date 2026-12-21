@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 21/12/2026, 07:22 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 21/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Reforma Tributária: Adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo
+## 1. Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas
 
-O adiamento de dois meses do início da Reforma Tributária pode ter impacto fiscal de até R$11,3 bilhões, segundo o governo, alterando a estrutura tributária e a arrecadação do país.
+Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas como BTG Pactual e XP, Bradesco, Banco do Brasil e Nubank como oportunidades.
 
-**Por que importa:** O adiamento da Reforma Tributária pode gerar um impacto fiscal de até R$11,3 bilhões, afetando a arrecadação do governo e a carga tributária das empresas.
+**Por que importa:** Impacto direto no setor bancário e nas decisões de investimento dos investidores brasileiros.
 
-Nota 9/10 · G1 Economia · 21/12/2026, 07:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml)
+Nota 9/10 · InfoMoney · 21/12/2026, 12:00 · [Ler matéria](https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/)
 
-## 2. Casas Bahia tem prejuízo de quase R$ 4,5 bilhões no 3º trimestre
+## 2. IA: dívida de US$ 1 tri mexe com mercado e fará com que juros subam ainda mais
 
-A Casas Bahia registrou prejuízo líquido de R$4,48 bilhões no terceiro trimestre de 2026, refletindo dificuldades no varejo e possíveis impactos em suas operações e finanças.
+Mesmo após um ano recorde de emissões, espera-se que as empresas de tecnologia vendam quase US$ 1 trilhão em novos empréstimos, mexendo no mercado e elevando juros.
 
-**Por que importa:** Um prejuízo de quase R$4,5 bilhões no terceiro trimestre indica fragilidade no varejo brasileiro e pode influenciar decisões de crédito e investimento.
+**Por que importa:** A dívida de US$ 1 trilhão em tecnologia pode elevar juros e afetar o mercado financeiro global.
 
-Nota 8/10 · G1 Economia · 21/12/2026, 06:54 · [Ler matéria](https://g1.globo.com/economia/negocios/noticia/2026/12/21/casas-bahia-tem-prejuizo-de-quase-r-45-bilhoes-no-3o-trimestre.ghtml)
+Nota 8/10 · InfoMoney · 21/12/2026, 11:50 · [Ler matéria](https://www.infomoney.com.br/mercados/ia-divida-de-us-1-tri-mexe-com-mercado-e-fara-com-que-juros-subam-ainda-mais/)
 
-## 3. China ameaça reagir após Senado dos EUA apertar o cerco aos chips da Nvidia
+## 3. PIX bate novo recorde e registra 331,3 milhões de transações em um único dia
 
-O Senado dos EUA deve votar um pacote que amplia a fiscalização das vendas de chips de IA, o que pode levar a China a reagir, impactando o comércio internacional de tecnologia.
+PIX bate novo recorde com 331,3 milhões de transações em um único dia, movimentando R$ 220,7 bilhões.
 
-**Por que importa:** A ameaça de reação da China ao pacote de fiscalização de chips pode afetar cadeias de suprimentos globais e a competitividade das empresas de tecnologia.
+**Por que importa:** O recorde de transações Pix reflete a digitalização da economia e influencia o fluxo de caixa das empresas e consumidores.
 
-Nota 8/10 · Exame · 21/12/2026, 03:36 · [Ler matéria](https://exame.com/mundo/china-eua-restricoes-exportacao-chips/)
+Nota 7/10 · G1 Economia · 21/12/2026, 10:30 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml)
