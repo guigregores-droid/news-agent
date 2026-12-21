@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 21/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 21/12/2026, 19:29 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez
+## 1. CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira
 
-O dólar fechou estável, com atenção ao Focus e em dia de baixa liquidez, enquanto investidores aguardavam dados de inflação no Brasil e EUA.
+As ações da CSN (CSNA3) subiram mais de 10% após a empresa anunciar negociações com bancos para obter adiantamento dos recursos da venda da cimenteira do grupo, impulsionando a alta do Ibovespa.
 
-**Por que importa:** O dólar influencia custos de importação e exportação, afetando inflação e competitividade das empresas brasileiras.
+**Por que importa:** A alta de mais de 10% nas ações da CSN influencia diretamente o Ibovespa e reflete a confiança dos investidores no setor de cimento, impactando o mercado acionário brasileiro.
 
-Nota 9/10 · InfoMoney · 21/12/2026, 17:42 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/)
+Nota 9/10 · InfoMoney · 21/12/2026, 18:56 · [Ler matéria](https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/)
 
-## 2. Novas regras para precatórios podem afetar bancos? JPMorgan aponta os mais expostos
+## 2. STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027
 
-Novas regras para precatórios podem afetar bancos; JPMorgan aponta os mais expostos, indicando impacto negativo, mas limitado, para o setor financeiro.
+O STF julga a data de entrada em vigor da reforma tributária, com o ministro Toffoli homologando o adiamento para 1º de março de 2027, mudando as regras para renda com aluguel e outras áreas.
 
-**Por que importa:** Novas regras sobre precatórios podem alterar a liquidez e risco de bancos, impactando crédito e investimentos.
+**Por que importa:** O adiamento da reforma tributária para 2027 altera o calendário de mudanças fiscais, afetando empresas e consumidores que dependem de previsões de carga tributária.
 
-Nota 8/10 · InfoMoney · 21/12/2026, 17:19 · [Ler matéria](https://www.infomoney.com.br/mercados/novas-regras-para-precatorios-podem-afetar-bancos-jpmorgan-aponta-os-mais-expostos/)
+Nota 8/10 · G1 Economia · 21/12/2026, 18:15 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml)
 
-## 3. Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão
+## 3. Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio
 
-Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão; o mês de dezembro acumula superávit de US$ 4,145 bilhões, resultado de US$ 22,812 bilhões em exportações e US$ 18,667 bilhões em importações.
+O preço do petróleo fechou em alta, com o mercado dividido entre excesso de oferta e tensões no Oriente Médio, afetando os preços globais e a inflação.
 
-**Por que importa:** O superávit da balança comercial reflete a saúde das exportações brasileiras e pode influenciar a taxa de câmbio e a política monetária.
+**Por que importa:** A alta do petróleo influencia custos de energia, inflação e preços ao consumidor, sendo crucial para a economia brasileira e global.
 
-Nota 8/10 · InfoMoney · 21/12/2026, 17:10 · [Ler matéria](https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/)
+Nota 7/10 · G1 Economia · 21/12/2026, 18:04 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml)

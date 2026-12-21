@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-21T21:00:32.407Z",
+  "geradoEm": "2026-12-21T22:29:43.755Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
+      "titulo": "CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira",
+      "url": "https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-21T20:42:17.000Z",
-      "resumo": "O dólar fechou estável, com atenção ao Focus e em dia de baixa liquidez, enquanto investidores aguardavam dados de inflação no Brasil e EUA.",
-      "porQueImporta": "O dólar influencia custos de importação e exportação, afetando inflação e competitividade das empresas brasileiras.",
+      "publicadoEm": "2026-12-21T21:56:50.000Z",
+      "resumo": "As ações da CSN (CSNA3) subiram mais de 10% após a empresa anunciar negociações com bancos para obter adiantamento dos recursos da venda da cimenteira do grupo, impulsionando a alta do Ibovespa.",
+      "porQueImporta": "A alta de mais de 10% nas ações da CSN influencia diretamente o Ibovespa e reflete a confiança dos investidores no setor de cimento, impactando o mercado acionário brasileiro.",
       "nota": 9
     },
     {
-      "titulo": "Novas regras para precatórios podem afetar bancos? JPMorgan aponta os mais expostos",
-      "url": "https://www.infomoney.com.br/mercados/novas-regras-para-precatorios-podem-afetar-bancos-jpmorgan-aponta-os-mais-expostos/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-21T20:19:08.000Z",
-      "resumo": "Novas regras para precatórios podem afetar bancos; JPMorgan aponta os mais expostos, indicando impacto negativo, mas limitado, para o setor financeiro.",
-      "porQueImporta": "Novas regras sobre precatórios podem alterar a liquidez e risco de bancos, impactando crédito e investimentos.",
+      "titulo": "STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-21T21:15:20.000Z",
+      "resumo": "O STF julga a data de entrada em vigor da reforma tributária, com o ministro Toffoli homologando o adiamento para 1º de março de 2027, mudando as regras para renda com aluguel e outras áreas.",
+      "porQueImporta": "O adiamento da reforma tributária para 2027 altera o calendário de mudanças fiscais, afetando empresas e consumidores que dependem de previsões de carga tributária.",
       "nota": 8
     },
     {
-      "titulo": "Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão",
-      "url": "https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-21T20:10:41.000Z",
-      "resumo": "Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão; o mês de dezembro acumula superávit de US$ 4,145 bilhões, resultado de US$ 22,812 bilhões em exportações e US$ 18,667 bilhões em importações.",
-      "porQueImporta": "O superávit da balança comercial reflete a saúde das exportações brasileiras e pode influenciar a taxa de câmbio e a política monetária.",
-      "nota": 8
+      "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-21T21:04:16.000Z",
+      "resumo": "O preço do petróleo fechou em alta, com o mercado dividido entre excesso de oferta e tensões no Oriente Médio, afetando os preços globais e a inflação.",
+      "porQueImporta": "A alta do petróleo influencia custos de energia, inflação e preços ao consumidor, sendo crucial para a economia brasileira e global.",
+      "nota": 7
     }
   ]
 }
