@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 21/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 21/12/2026, 07:22 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Futuros de Nova York sobem à espera de inflação PCE na semana do Natal
+## 1. Reforma Tributária: Adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo
 
-Os futuros de Nova York subiram à espera da divulgação do PCE, o principal indicador de inflação do Fed, que será publicado na quarta-feira.
+O adiamento de dois meses do início da Reforma Tributária pode ter impacto fiscal de até R$11,3 bilhões, segundo o governo, alterando a estrutura tributária e a arrecadação do país.
 
-**Por que importa:** O indicador de inflação PCE influencia decisões de política monetária do Fed, afetando juros, câmbio e mercados globais.
+**Por que importa:** O adiamento da Reforma Tributária pode gerar um impacto fiscal de até R$11,3 bilhões, afetando a arrecadação do governo e a carga tributária das empresas.
 
-Nota 9/10 · InfoMoney · 21/12/2026, 05:41 · [Ler matéria](https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/)
+Nota 9/10 · G1 Economia · 21/12/2026, 07:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml)
 
-## 2. Nova regra pode turbinar renda fixa digital em 2027; veja o que muda
+## 2. Casas Bahia tem prejuízo de quase R$ 4,5 bilhões no 3º trimestre
 
-A proposta de 2027 exige registro das securitizadoras, amplia o tamanho das ofertas e facilita a revenda de papéis antes do vencimento, sem eliminar risco de crédito.
+A Casas Bahia registrou prejuízo líquido de R$4,48 bilhões no terceiro trimestre de 2026, refletindo dificuldades no varejo e possíveis impactos em suas operações e finanças.
 
-**Por que importa:** A nova regra pode aumentar a liquidez e atratividade da renda fixa digital, impactando investidores e o mercado de capitais brasileiro.
+**Por que importa:** Um prejuízo de quase R$4,5 bilhões no terceiro trimestre indica fragilidade no varejo brasileiro e pode influenciar decisões de crédito e investimento.
 
-Nota 8/10 · InfoMoney · 21/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/renda-fixa-digital-crowdfunding-o-que-muda-2027/)
+Nota 8/10 · G1 Economia · 21/12/2026, 06:54 · [Ler matéria](https://g1.globo.com/economia/negocios/noticia/2026/12/21/casas-bahia-tem-prejuizo-de-quase-r-45-bilhoes-no-3o-trimestre.ghtml)
 
-## 3. BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial
+## 3. China ameaça reagir após Senado dos EUA apertar o cerco aos chips da Nvidia
 
-O Banco Central vai estabelecer limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial, visando controle de risco e prevenção de lavagem.
+O Senado dos EUA deve votar um pacote que amplia a fiscalização das vendas de chips de IA, o que pode levar a China a reagir, impactando o comércio internacional de tecnologia.
 
-**Por que importa:** Limites de movimentação de dinheiro à noite podem afetar transações de empresas e consumidores, influenciando fluxo de caixa e operações bancárias.
+**Por que importa:** A ameaça de reação da China ao pacote de fiscalização de chips pode afetar cadeias de suprimentos globais e a competitividade das empresas de tecnologia.
 
-Nota 7/10 · G1 Economia · 21/12/2026, 03:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml)
+Nota 8/10 · Exame · 21/12/2026, 03:36 · [Ler matéria](https://exame.com/mundo/china-eua-restricoes-exportacao-chips/)

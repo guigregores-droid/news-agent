@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-21T09:00:29.765Z",
+  "geradoEm": "2026-12-21T10:22:45.490Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Futuros de Nova York sobem à espera de inflação PCE na semana do Natal",
-      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-21T08:41:44.000Z",
-      "resumo": "Os futuros de Nova York subiram à espera da divulgação do PCE, o principal indicador de inflação do Fed, que será publicado na quarta-feira.",
-      "porQueImporta": "O indicador de inflação PCE influencia decisões de política monetária do Fed, afetando juros, câmbio e mercados globais.",
+      "titulo": "Reforma Tributária: Adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-21T10:00:00.000Z",
+      "resumo": "O adiamento de dois meses do início da Reforma Tributária pode ter impacto fiscal de até R$11,3 bilhões, segundo o governo, alterando a estrutura tributária e a arrecadação do país.",
+      "porQueImporta": "O adiamento da Reforma Tributária pode gerar um impacto fiscal de até R$11,3 bilhões, afetando a arrecadação do governo e a carga tributária das empresas.",
       "nota": 9
     },
     {
-      "titulo": "Nova regra pode turbinar renda fixa digital em 2027; veja o que muda",
-      "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-digital-crowdfunding-o-que-muda-2027/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-21T08:00:00.000Z",
-      "resumo": "A proposta de 2027 exige registro das securitizadoras, amplia o tamanho das ofertas e facilita a revenda de papéis antes do vencimento, sem eliminar risco de crédito.",
-      "porQueImporta": "A nova regra pode aumentar a liquidez e atratividade da renda fixa digital, impactando investidores e o mercado de capitais brasileiro.",
+      "titulo": "Casas Bahia tem prejuízo de quase R$ 4,5 bilhões no 3º trimestre",
+      "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/21/casas-bahia-tem-prejuizo-de-quase-r-45-bilhoes-no-3o-trimestre.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-21T09:54:20.000Z",
+      "resumo": "A Casas Bahia registrou prejuízo líquido de R$4,48 bilhões no terceiro trimestre de 2026, refletindo dificuldades no varejo e possíveis impactos em suas operações e finanças.",
+      "porQueImporta": "Um prejuízo de quase R$4,5 bilhões no terceiro trimestre indica fragilidade no varejo brasileiro e pode influenciar decisões de crédito e investimento.",
       "nota": 8
     },
     {
-      "titulo": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-21T06:00:01.000Z",
-      "resumo": "O Banco Central vai estabelecer limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial, visando controle de risco e prevenção de lavagem.",
-      "porQueImporta": "Limites de movimentação de dinheiro à noite podem afetar transações de empresas e consumidores, influenciando fluxo de caixa e operações bancárias.",
-      "nota": 7
+      "titulo": "China ameaça reagir após Senado dos EUA apertar o cerco aos chips da Nvidia",
+      "url": "https://exame.com/mundo/china-eua-restricoes-exportacao-chips/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-21T06:36:10.000Z",
+      "resumo": "O Senado dos EUA deve votar um pacote que amplia a fiscalização das vendas de chips de IA, o que pode levar a China a reagir, impactando o comércio internacional de tecnologia.",
+      "porQueImporta": "A ameaça de reação da China ao pacote de fiscalização de chips pode afetar cadeias de suprimentos globais e a competitividade das empresas de tecnologia.",
+      "nota": 8
     }
   ]
 }
