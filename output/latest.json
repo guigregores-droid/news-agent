@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-21T15:00:29.426Z",
+  "geradoEm": "2026-12-21T21:00:32.407Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas",
-      "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/",
+      "titulo": "Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-21T15:00:00.000Z",
-      "resumo": "Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas como BTG Pactual e XP, Bradesco, Banco do Brasil e Nubank como oportunidades.",
-      "porQueImporta": "Impacto direto no setor bancário e nas decisões de investimento dos investidores brasileiros.",
+      "publicadoEm": "2026-12-21T20:42:17.000Z",
+      "resumo": "O dólar fechou estável, com atenção ao Focus e em dia de baixa liquidez, enquanto investidores aguardavam dados de inflação no Brasil e EUA.",
+      "porQueImporta": "O dólar influencia custos de importação e exportação, afetando inflação e competitividade das empresas brasileiras.",
       "nota": 9
     },
     {
-      "titulo": "IA: dívida de US$ 1 tri mexe com mercado e fará com que juros subam ainda mais",
-      "url": "https://www.infomoney.com.br/mercados/ia-divida-de-us-1-tri-mexe-com-mercado-e-fara-com-que-juros-subam-ainda-mais/",
+      "titulo": "Novas regras para precatórios podem afetar bancos? JPMorgan aponta os mais expostos",
+      "url": "https://www.infomoney.com.br/mercados/novas-regras-para-precatorios-podem-afetar-bancos-jpmorgan-aponta-os-mais-expostos/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-21T14:50:28.000Z",
-      "resumo": "Mesmo após um ano recorde de emissões, espera-se que as empresas de tecnologia vendam quase US$ 1 trilhão em novos empréstimos, mexendo no mercado e elevando juros.",
-      "porQueImporta": "A dívida de US$ 1 trilhão em tecnologia pode elevar juros e afetar o mercado financeiro global.",
+      "publicadoEm": "2026-12-21T20:19:08.000Z",
+      "resumo": "Novas regras para precatórios podem afetar bancos; JPMorgan aponta os mais expostos, indicando impacto negativo, mas limitado, para o setor financeiro.",
+      "porQueImporta": "Novas regras sobre precatórios podem alterar a liquidez e risco de bancos, impactando crédito e investimentos.",
       "nota": 8
     },
     {
-      "titulo": "PIX bate novo recorde e registra 331,3 milhões de transações em um único dia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-21T13:30:27.000Z",
-      "resumo": "PIX bate novo recorde com 331,3 milhões de transações em um único dia, movimentando R$ 220,7 bilhões.",
-      "porQueImporta": "O recorde de transações Pix reflete a digitalização da economia e influencia o fluxo de caixa das empresas e consumidores.",
-      "nota": 7
+      "titulo": "Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão",
+      "url": "https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-21T20:10:41.000Z",
+      "resumo": "Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão; o mês de dezembro acumula superávit de US$ 4,145 bilhões, resultado de US$ 22,812 bilhões em exportações e US$ 18,667 bilhões em importações.",
+      "porQueImporta": "O superávit da balança comercial reflete a saúde das exportações brasileiras e pode influenciar a taxa de câmbio e a política monetária.",
+      "nota": 8
     }
   ]
 }

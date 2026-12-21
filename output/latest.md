@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 21/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 21/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas
+## 1. Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez
 
-Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas como BTG Pactual e XP, Bradesco, Banco do Brasil e Nubank como oportunidades.
+O dólar fechou estável, com atenção ao Focus e em dia de baixa liquidez, enquanto investidores aguardavam dados de inflação no Brasil e EUA.
 
-**Por que importa:** Impacto direto no setor bancário e nas decisões de investimento dos investidores brasileiros.
+**Por que importa:** O dólar influencia custos de importação e exportação, afetando inflação e competitividade das empresas brasileiras.
 
-Nota 9/10 · InfoMoney · 21/12/2026, 12:00 · [Ler matéria](https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/)
+Nota 9/10 · InfoMoney · 21/12/2026, 17:42 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/)
 
-## 2. IA: dívida de US$ 1 tri mexe com mercado e fará com que juros subam ainda mais
+## 2. Novas regras para precatórios podem afetar bancos? JPMorgan aponta os mais expostos
 
-Mesmo após um ano recorde de emissões, espera-se que as empresas de tecnologia vendam quase US$ 1 trilhão em novos empréstimos, mexendo no mercado e elevando juros.
+Novas regras para precatórios podem afetar bancos; JPMorgan aponta os mais expostos, indicando impacto negativo, mas limitado, para o setor financeiro.
 
-**Por que importa:** A dívida de US$ 1 trilhão em tecnologia pode elevar juros e afetar o mercado financeiro global.
+**Por que importa:** Novas regras sobre precatórios podem alterar a liquidez e risco de bancos, impactando crédito e investimentos.
 
-Nota 8/10 · InfoMoney · 21/12/2026, 11:50 · [Ler matéria](https://www.infomoney.com.br/mercados/ia-divida-de-us-1-tri-mexe-com-mercado-e-fara-com-que-juros-subam-ainda-mais/)
+Nota 8/10 · InfoMoney · 21/12/2026, 17:19 · [Ler matéria](https://www.infomoney.com.br/mercados/novas-regras-para-precatorios-podem-afetar-bancos-jpmorgan-aponta-os-mais-expostos/)
 
-## 3. PIX bate novo recorde e registra 331,3 milhões de transações em um único dia
+## 3. Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão
 
-PIX bate novo recorde com 331,3 milhões de transações em um único dia, movimentando R$ 220,7 bilhões.
+Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão; o mês de dezembro acumula superávit de US$ 4,145 bilhões, resultado de US$ 22,812 bilhões em exportações e US$ 18,667 bilhões em importações.
 
-**Por que importa:** O recorde de transações Pix reflete a digitalização da economia e influencia o fluxo de caixa das empresas e consumidores.
+**Por que importa:** O superávit da balança comercial reflete a saúde das exportações brasileiras e pode influenciar a taxa de câmbio e a política monetária.
 
-Nota 7/10 · G1 Economia · 21/12/2026, 10:30 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml)
+Nota 8/10 · InfoMoney · 21/12/2026, 17:10 · [Ler matéria](https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/)
