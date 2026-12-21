@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-20T21:00:31.063Z",
+  "geradoEm": "2026-12-21T00:20:12.814Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Seguro prestamista paga parcelas após demissão? Veja as regras e como acionar",
-      "url": "https://exame.com/invest/minhas-financas/seguro-prestamista-paga-parcelas-apos-demissao-veja-as-regras-e-como-acionar/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-20T17:00:02.000Z",
-      "resumo": "Cobertura depende do contrato e pode poupar o dinheiro da rescisão.",
-      "porQueImporta": "O seguro prestamista pode proteger trabalhadores demitidos, afetando finanças pessoais e mercado de crédito.",
+      "titulo": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
+      "url": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-20T22:40:19.000Z",
+      "resumo": "O ministro das Relações Exteriores, Mauro Vieira, se despede do Itamaraty após Lula anunciar a substituição por Audo Faleiro, marcando uma mudança na condução da política externa brasileira.",
+      "porQueImporta": "Mudança na política externa pode alterar alianças e acordos comerciais do Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China",
+      "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-20T21:12:00.000Z",
+      "resumo": "O Senado dos EUA aprovou novas restrições a chips, aumentando a fiscalização sobre exportações e ampliando a pressão sobre a China, o que pode afetar empresas de países aliados.",
+      "porQueImporta": "Novas restrições de chips pelos EUA podem impactar cadeias de produção e preços de tecnologia no Brasil.",
       "nota": 8
     },
     {
-      "titulo": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-      "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-20T15:33:54.000Z",
-      "resumo": "Carmaker exige atualização de software que reduz capacidade de carga a 90% por risco de sobreaquecimento.",
-      "porQueImporta": "Limitação de carga de veículos elétricos pode impactar consumidores e fabricantes, influenciando a adoção de EVs no Brasil.",
+      "titulo": "Quem são os ministros anunciados por Lula para o novo governo em 2027",
+      "url": "https://exame.com/brasil/quem-sao-os-ministros-anunciados-por-lula-para-o-novo-governo-em-2027/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-20T18:15:30.000Z",
+      "resumo": "O presidente Lula confirmou quatro ministros para o novo governo em 2027 e já definiu oito integrantes da futura equipe ministerial, com anúncio dos demais previsto para 26 de dezembro.",
+      "porQueImporta": "Os nomes dos ministros para 2027 definirão as diretrizes de políticas públicas e econômicas do país.",
       "nota": 7
-    },
-    {
-      "titulo": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-20T08:00:00.000Z",
-      "resumo": "Imóveis sociais em São Paulo são anunciados acima do teto legal, com valores de R$ 5 mil por mês.",
-      "porQueImporta": "Aluguel de imóveis sociais acima do teto legal aumenta desigualdade e pressiona mercado imobiliário urbano.",
-      "nota": 6
     }
   ]
 }

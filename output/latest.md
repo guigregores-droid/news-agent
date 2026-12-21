@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 20/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 20/12/2026, 21:20 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Seguro prestamista paga parcelas após demissão? Veja as regras e como acionar
+## 1. Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria
 
-Cobertura depende do contrato e pode poupar o dinheiro da rescisão.
+O ministro das Relações Exteriores, Mauro Vieira, se despede do Itamaraty após Lula anunciar a substituição por Audo Faleiro, marcando uma mudança na condução da política externa brasileira.
 
-**Por que importa:** O seguro prestamista pode proteger trabalhadores demitidos, afetando finanças pessoais e mercado de crédito.
+**Por que importa:** Mudança na política externa pode alterar alianças e acordos comerciais do Brasil.
 
-Nota 8/10 · Exame · 20/12/2026, 14:00 · [Ler matéria](https://exame.com/invest/minhas-financas/seguro-prestamista-paga-parcelas-apos-demissao-veja-as-regras-e-como-acionar/)
+Nota 9/10 · InfoMoney · 20/12/2026, 19:40 · [Ler matéria](https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/)
 
-## 2. Thousands of Jaguar owners face EV charging limit over battery fire fears
+## 2. Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China
 
-Carmaker exige atualização de software que reduz capacidade de carga a 90% por risco de sobreaquecimento.
+O Senado dos EUA aprovou novas restrições a chips, aumentando a fiscalização sobre exportações e ampliando a pressão sobre a China, o que pode afetar empresas de países aliados.
 
-**Por que importa:** Limitação de carga de veículos elétricos pode impactar consumidores e fabricantes, influenciando a adoção de EVs no Brasil.
+**Por que importa:** Novas restrições de chips pelos EUA podem impactar cadeias de produção e preços de tecnologia no Brasil.
 
-Nota 7/10 · The Guardian Business · 20/12/2026, 12:33 · [Ler matéria](https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk)
+Nota 8/10 · InfoMoney · 20/12/2026, 18:12 · [Ler matéria](https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/)
 
-## 3. 'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal
+## 3. Quem são os ministros anunciados por Lula para o novo governo em 2027
 
-Imóveis sociais em São Paulo são anunciados acima do teto legal, com valores de R$ 5 mil por mês.
+O presidente Lula confirmou quatro ministros para o novo governo em 2027 e já definiu oito integrantes da futura equipe ministerial, com anúncio dos demais previsto para 26 de dezembro.
 
-**Por que importa:** Aluguel de imóveis sociais acima do teto legal aumenta desigualdade e pressiona mercado imobiliário urbano.
+**Por que importa:** Os nomes dos ministros para 2027 definirão as diretrizes de políticas públicas e econômicas do país.
 
-Nota 6/10 · G1 Economia · 20/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml)
+Nota 7/10 · Exame · 20/12/2026, 15:15 · [Ler matéria](https://exame.com/brasil/quem-sao-os-ministros-anunciados-por-lula-para-o-novo-governo-em-2027/)

@@ -1,3 +1,5 @@
-{"t":"2026-12-20T21:00:30.245Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-20T21:00:31.059Z","evento":"modelo","passo":1,"tokensEntrada":2706,"tokensSaida":247,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-20T21:00:31.063Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":12,\"nota\":8,\"porQueImporta\":\"O seguro prestamista pode proteger trabalhadores demitidos, afetando finanças pessoais e mercado de crédito.\",\"resumo\":\"Cobertura depende do contrato e pod","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-21T00:20:11.540Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-21T00:20:11.962Z","evento":"modelo","passo":1,"tokensEntrada":2733,"tokensSaida":61,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-21T00:20:12.032Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":true,"tamanhoResultado":1267}
+{"t":"2026-12-21T00:20:12.812Z","evento":"modelo","passo":2,"tokensEntrada":3037,"tokensSaida":288,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-21T00:20:12.814Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Mudança na política externa pode alterar alianças e acordos comerciais do Brasil.\",\"resumo\":\"O ministro das Relações Exteriores, Mauro Vieira, se despede do","ok":true,"tamanhoResultado":19}
