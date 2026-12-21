@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-21T03:00:31.038Z",
+  "geradoEm": "2026-12-21T09:00:29.765Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
-      "url": "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
+      "titulo": "Futuros de Nova York sobem à espera de inflação PCE na semana do Natal",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T22:23:00.000Z",
-      "resumo": "O Ministério da Justiça aprovou minuta que mantém Lula, Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal, seguindo regras do ano passado com alteração pontual sobre gestantes.",
-      "porQueImporta": "Decisões sobre indulto podem afetar a percepção de justiça e a estabilidade política, influenciando o clima de confiança no sistema judicial e, consequentemente, o ambiente de negócios no Brasil.",
+      "publicadoEm": "2026-12-21T08:41:44.000Z",
+      "resumo": "Os futuros de Nova York subiram à espera da divulgação do PCE, o principal indicador de inflação do Fed, que será publicado na quarta-feira.",
+      "porQueImporta": "O indicador de inflação PCE influencia decisões de política monetária do Fed, afetando juros, câmbio e mercados globais.",
       "nota": 9
     },
     {
-      "titulo": "TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador",
-      "url": "https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/",
+      "titulo": "Nova regra pode turbinar renda fixa digital em 2027; veja o que muda",
+      "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-digital-crowdfunding-o-que-muda-2027/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T21:30:00.000Z",
-      "resumo": "O Tribunal Superior Eleitoral admitiu ação contra Flávio Bolsonaro e prefeito de Salvador por reduzir ônibus no 2º turno, incluindo também o deputado Alfredo Gaspar e o secretário municipal de Mobilidade.",
-      "porQueImporta": "A ação judicial contra autoridades por reduzir ônibus pode impactar a logística e o transporte público, afetando custos operacionais e a mobilidade urbana, fatores críticos para empresas e trabalhadores.",
+      "publicadoEm": "2026-12-21T08:00:00.000Z",
+      "resumo": "A proposta de 2027 exige registro das securitizadoras, amplia o tamanho das ofertas e facilita a revenda de papéis antes do vencimento, sem eliminar risco de crédito.",
+      "porQueImporta": "A nova regra pode aumentar a liquidez e atratividade da renda fixa digital, impactando investidores e o mercado de capitais brasileiro.",
       "nota": 8
     },
     {
-      "titulo": "Dois petroleiros são atingidos por drone em portos no Iraque",
-      "url": "https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-20T20:13:00.000Z",
-      "resumo": "Dois petroleiros foram atingidos por drone em portos no Iraque; detritos do drone caíram sobre o petroleiro OPHELIA1, com bandeira do Panamá, que estava ancorado nas proximidades.",
-      "porQueImporta": "Ataques com drones em portos do Iraque representam risco à segurança da cadeia de suprimentos global de petróleo, podendo elevar custos de frete e afetar preços internacionais.",
-      "nota": 8
+      "titulo": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-21T06:00:01.000Z",
+      "resumo": "O Banco Central vai estabelecer limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial, visando controle de risco e prevenção de lavagem.",
+      "porQueImporta": "Limites de movimentação de dinheiro à noite podem afetar transações de empresas e consumidores, influenciando fluxo de caixa e operações bancárias.",
+      "nota": 7
     }
   ]
 }
