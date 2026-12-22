@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 22/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 22/12/2026, 07:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. UK government borrows less than expected in November
+## 1. Lula e Trump: quais são as perspectivas para as relações comerciais e diplomáticas?
 
-O governo do Reino Unido contraiu £8,7 bilhões em novembro, abaixo das expectativas, enquanto o crescimento econômico foi revisado para baixo.
+Presidente americano já fez elogios pessoais a Lula, mas Washington mantém postura firme sobre tarifas a produtos brasileiros.
 
-**Por que importa:** O volume de empréstimos do governo britânico afeta a dívida pública e os juros que o país paga, influenciando a economia global.
+**Por que importa:** Impacta comércio e política externa, influenciando investimentos e tarifas.
 
-Nota 9/10 · BBC Business · 22/12/2026, 05:59 · [Ler matéria](https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · InfoMoney · 22/12/2026, 07:00 · [Ler matéria](https://www.infomoney.com.br/mundo/lula-e-trump-quais-sao-as-perspectivas-para-as-relacoes-comerciais-e-diplomaticas/)
 
-## 2. UK living standards stagnated in last quarter as growth downgraded – business live
+## 2. Cemig tem concessões de duas usinas prorrogadas por 30 anos
 
-O rendimento disponível per capita das famílias britânicas permaneceu estável no trimestre de julho a setembro de 2026, refletindo a desaceleração do crescimento econômico.
+Cemig tem concessões de duas usinas prorrogadas por 30 anos, mantendo prazo de 30 anos para ambas.
 
-**Por que importa:** A estagnação do padrão de vida afeta o consumo interno e pode sinalizar problemas de crescimento econômico no Reino Unido.
+**Por que importa:** Prorrogações de concessões energéticas garantem estabilidade e custos para consumidores e investidores.
 
-Nota 8/10 · The Guardian Business · 22/12/2026, 05:45 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live)
+Nota 8/10 · InfoMoney · 22/12/2026, 06:53 · [Ler matéria](https://www.infomoney.com.br/mercados/cemig-tem-concessoes-de-duas-usinas-prorrogadas-por-30-anos/)
 
-## 3. China's record-low bond yields are stoking worries of a Japan-style stagnation
+## 3. Capital One to buy Cars.com for about $993 million
 
-Os rendimentos recorde‑baixos dos títulos chineses estão alimentando temores de estagnação semelhante ao Japão, pois famílias economizam mais e empresas hesitam em contrair empréstimos.
+Capital One vai comprar Cars.com por cerca de US$993 milhões, expandindo seu portfólio além do Auto Navigator e Dealer Navigator.
 
-**Por que importa:** As taxas de rendimento dos títulos chineses influenciam o custo de financiamento das empresas e a confiança do consumidor, com repercussões na economia asiática e global.
+**Por que importa:** Aquisição amplia atuação da Capital One no mercado automotivo, afetando financiamento e concorrência.
 
-Nota 8/10 · CNBC Economy · 21/12/2026, 23:48 · [Ler matéria](https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html)
+Nota 7/10 · CNBC Finance · 21/12/2026, 18:05 · [Ler matéria](https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html)
