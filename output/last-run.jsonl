@@ -1,3 +1,5 @@
-{"t":"2026-12-22T15:00:29.415Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-22T15:00:30.158Z","evento":"modelo","passo":1,"tokensEntrada":2729,"tokensSaida":373,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-22T15:00:30.161Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":14,\"nota\":9,\"porQueImporta\":\"A variação do dólar e do Ibovespa afeta diretamente o poder de compra dos brasileiros e os custos das importações, impactando inflação e investimentos.\",\"r","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-22T20:46:27.452Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-22T20:46:27.923Z","evento":"modelo","passo":1,"tokensEntrada":2701,"tokensSaida":57,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-22T20:46:27.983Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":4}","ok":true,"tamanhoResultado":2107}
+{"t":"2026-12-22T20:46:28.678Z","evento":"modelo","passo":2,"tokensEntrada":3258,"tokensSaida":300,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-22T20:46:28.680Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"As taxas de juros influenciam empréstimos, investimentos e inflação, afetando consumidores e empresas.\",\"resumo\":\"As taxas dos DIs recuaram, com o DI 2028 e","ok":true,"tamanhoResultado":19}
