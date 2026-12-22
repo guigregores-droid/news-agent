@@ -1,3 +1,3 @@
-{"t":"2026-12-22T03:00:29.783Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-22T03:00:31.643Z","evento":"modelo","passo":1,"tokensEntrada":2760,"tokensSaida":386,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-22T03:00:31.646Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"As restrições de exportação de chips de IA podem afetar a competitividade dos EUA e a cadeia global de tecnologia, impactando custos e inovação em setores i","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-22T09:00:30.223Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-22T09:00:30.968Z","evento":"modelo","passo":1,"tokensEntrada":2651,"tokensSaida":299,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-22T09:00:30.970Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O volume de empréstimos do governo britânico afeta a dívida pública e os juros que o país paga, influenciando a economia global.\",\"resumo\":\"O governo do Rei","ok":true,"tamanhoResultado":19}

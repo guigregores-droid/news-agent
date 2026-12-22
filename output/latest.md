@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 22/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 22/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. US Congress passes AI chip export restrictions in wake of Nvidia scandal
+## 1. UK government borrows less than expected in November
 
-O Congresso dos EUA aprovou restrições de exportação de chips de IA em resposta ao escândalo da Nvidia, visando manter a vantagem tecnológica dos EUA sobre a China.
+O governo do Reino Unido contraiu £8,7 bilhões em novembro, abaixo das expectativas, enquanto o crescimento econômico foi revisado para baixo.
 
-**Por que importa:** As restrições de exportação de chips de IA podem afetar a competitividade dos EUA e a cadeia global de tecnologia, impactando custos e inovação em setores industriais.
+**Por que importa:** O volume de empréstimos do governo britânico afeta a dívida pública e os juros que o país paga, influenciando a economia global.
 
-Nota 9/10 · BBC Business · 21/12/2026, 22:35 · [Ler matéria](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · BBC Business · 22/12/2026, 05:59 · [Ler matéria](https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss)
 
-## 2. Presidente do Senado chama restrição da UE à carne brasileira de 'injustificável' e defende reação
+## 2. UK living standards stagnated in last quarter as growth downgraded – business live
 
-O presidente do Senado, Davi Alcolumbre, criticou a restrição da UE à carne brasileira, chamando-a de injustificável e defendendo uma reação do Brasil.
+O rendimento disponível per capita das famílias britânicas permaneceu estável no trimestre de julho a setembro de 2026, refletindo a desaceleração do crescimento econômico.
 
-**Por que importa:** O veto da UE à carne brasileira pode reduzir as exportações do país e afetar a economia agrícola e a balança comercial.
+**Por que importa:** A estagnação do padrão de vida afeta o consumo interno e pode sinalizar problemas de crescimento econômico no Reino Unido.
 
-Nota 8/10 · G1 Economia · 21/12/2026, 20:47 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml)
+Nota 8/10 · The Guardian Business · 22/12/2026, 05:45 · [Ler matéria](https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live)
 
-## 3. Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda
+## 3. China's record-low bond yields are stoking worries of a Japan-style stagnation
 
-Alexandre Glüher, novo presidente do conselho do Bradesco, prevê um 2027 desafiador e afirma que Trabuco não terá vida fácil na Fazenda.
+Os rendimentos recorde‑baixos dos títulos chineses estão alimentando temores de estagnação semelhante ao Japão, pois famílias economizam mais e empresas hesitam em contrair empréstimos.
 
-**Por que importa:** As previsões do novo presidente do conselho do Bradesco sobre 2027 indicam desafios financeiros que podem influenciar decisões de investimento e crédito no mercado brasileiro.
+**Por que importa:** As taxas de rendimento dos títulos chineses influenciam o custo de financiamento das empresas e a confiança do consumidor, com repercussões na economia asiática e global.
 
-Nota 7/10 · G1 Economia · 21/12/2026, 16:25 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml)
+Nota 8/10 · CNBC Economy · 21/12/2026, 23:48 · [Ler matéria](https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html)

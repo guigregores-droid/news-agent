@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-22T09:00:30.971Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "UK government borrows less than expected in November",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-22T08:59:14.000Z",
+      "resumo": "O governo do Reino Unido contraiu £8,7 bilhões em novembro, abaixo das expectativas, enquanto o crescimento econômico foi revisado para baixo.",
+      "porQueImporta": "O volume de empréstimos do governo britânico afeta a dívida pública e os juros que o país paga, influenciando a economia global.",
+      "nota": 9
+    },
+    {
+      "titulo": "UK living standards stagnated in last quarter as growth downgraded – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-22T08:45:38.000Z",
+      "resumo": "O rendimento disponível per capita das famílias britânicas permaneceu estável no trimestre de julho a setembro de 2026, refletindo a desaceleração do crescimento econômico.",
+      "porQueImporta": "A estagnação do padrão de vida afeta o consumo interno e pode sinalizar problemas de crescimento econômico no Reino Unido.",
+      "nota": 8
+    },
+    {
+      "titulo": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-22T02:48:32.000Z",
+      "resumo": "Os rendimentos recorde‑baixos dos títulos chineses estão alimentando temores de estagnação semelhante ao Japão, pois famílias economizam mais e empresas hesitam em contrair empréstimos.",
+      "porQueImporta": "As taxas de rendimento dos títulos chineses influenciam o custo de financiamento das empresas e a confiança do consumidor, com repercussões na economia asiática e global.",
+      "nota": 8
+    }
+  ]
+}
