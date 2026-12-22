@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 22/12/2026, 17:46 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 22/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Taxas dos DIs recuam de olho em dados de inflação
+## 1. Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco
 
-As taxas dos DIs recuaram, com o DI 2028 em 13,54% e o DI 2035 em 13,765%. O mercado aguarda dados de inflação dos EUA e do Brasil, e o Fed pode aumentar juros em janeiro.
+O dólar fechou estável a R$5,65, enquanto agentes aguardam dados de inflação dos EUA e do IPCA-15, que serão divulgados na quarta-feira.
 
-**Por que importa:** As taxas de juros influenciam empréstimos, investimentos e inflação, afetando consumidores e empresas.
+**Por que importa:** O câmbio influencia importações, exportações e inflação interna.
 
-Nota 9/10 · InfoMoney · 22/12/2026, 17:05 · [Ler matéria](https://www.infomoney.com.br/mercados/taxas-dos-dis-recuam-de-olho-em-dados-de-inflacao/)
+Nota 9/10 · InfoMoney · 22/12/2026, 17:54 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/)
 
-## 2. Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira
+## 2. Após RJ da Casas Bahia (BHIA3), como fica a situação para credores e trabalhadores?
 
-A Itália intensificou a cobrança de impostos sobre gigantes de tecnologia, incluindo Spotify, TikTok e Google, ampliando regras econômicas para as "big techs".
+Após o RJ da Casas Bahia (BHIA3), credores podem enfrentar deságio de 84% nos valores e trabalhadores podem encarar deságio de 80%, com carência de 11 anos.
 
-**Por que importa:** Aumento de impostos sobre grandes empresas de tecnologia pode impactar custos e preços de serviços digitais no Brasil.
+**Por que importa:** Deságio nos créditos e na folha de pagamento afeta credores e trabalhadores.
 
-Nota 8/10 · G1 Economia · 22/12/2026, 14:58 · [Ler matéria](https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml)
+Nota 8/10 · InfoMoney · 22/12/2026, 17:28 · [Ler matéria](https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores/)
 
-## 3. Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas
+## 3. Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio
 
-O Grupo Casas Bahia apresentou plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas, buscando reorganizar suas finanças e proteger credores e trabalhadores.
+O petróleo fechou em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio, após ataques dos Houthis ao porto de Jazan e à usina de gás de Uthmaniyah.
 
-**Por que importa:** A recuperação judicial do Grupo Casas Bahia pode afetar credores, trabalhadores e o mercado de varejo brasileiro.
+**Por que importa:** A alta do petróleo impacta custos de energia e inflação global.
 
-Nota 8/10 · G1 Economia · 22/12/2026, 10:06 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml)
+Nota 7/10 · InfoMoney · 22/12/2026, 17:21 · [Ler matéria](https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/)

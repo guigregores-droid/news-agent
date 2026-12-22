@@ -1,5 +1,3 @@
-{"t":"2026-12-22T20:46:27.452Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-22T20:46:27.923Z","evento":"modelo","passo":1,"tokensEntrada":2701,"tokensSaida":57,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-22T20:46:27.983Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":4}","ok":true,"tamanhoResultado":2107}
-{"t":"2026-12-22T20:46:28.678Z","evento":"modelo","passo":2,"tokensEntrada":3258,"tokensSaida":300,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-22T20:46:28.680Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"As taxas de juros influenciam empréstimos, investimentos e inflação, afetando consumidores e empresas.\",\"resumo\":\"As taxas dos DIs recuaram, com o DI 2028 e","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-22T21:00:28.922Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-22T21:00:29.654Z","evento":"modelo","passo":1,"tokensEntrada":2702,"tokensSaida":274,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-22T21:00:29.657Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O câmbio influencia importações, exportações e inflação interna.\",\"resumo\":\"O dólar fechou estável a R$5,65, enquanto agentes aguardam dados de inflação dos","ok":true,"tamanhoResultado":19}

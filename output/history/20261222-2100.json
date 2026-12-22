@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-22T21:00:29.657Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-22T20:54:53.000Z",
+      "resumo": "O dólar fechou estável a R$5,65, enquanto agentes aguardam dados de inflação dos EUA e do IPCA-15, que serão divulgados na quarta-feira.",
+      "porQueImporta": "O câmbio influencia importações, exportações e inflação interna.",
+      "nota": 9
+    },
+    {
+      "titulo": "Após RJ da Casas Bahia (BHIA3), como fica a situação para credores e trabalhadores?",
+      "url": "https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-22T20:28:53.000Z",
+      "resumo": "Após o RJ da Casas Bahia (BHIA3), credores podem enfrentar deságio de 84% nos valores e trabalhadores podem encarar deságio de 80%, com carência de 11 anos.",
+      "porQueImporta": "Deságio nos créditos e na folha de pagamento afeta credores e trabalhadores.",
+      "nota": 8
+    },
+    {
+      "titulo": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-22T20:21:34.000Z",
+      "resumo": "O petróleo fechou em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio, após ataques dos Houthis ao porto de Jazan e à usina de gás de Uthmaniyah.",
+      "porQueImporta": "A alta do petróleo impacta custos de energia e inflação global.",
+      "nota": 7
+    }
+  ]
+}
