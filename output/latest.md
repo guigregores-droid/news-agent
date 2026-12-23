@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 23/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 23/12/2026, 17:33 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Core inflation accelerated to a three-year high, Fed’s preferred measure shows
+## 1. Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica
 
-A inflação núcleo acelerou para o nível mais alto em três anos, com o PCE de novembro subindo 3,7% ao ano, contrariando previsões de estabilidade.
+O dólar fechou em leve queda após dados de inflação do Brasil e dos EUA e anúncio de nova equipe econômica.
 
-**Por que importa:** Indicador chave da Fed, influencia juros e expectativas de inflação global.
+**Por que importa:** A variação do dólar afeta importações, exportações e inflação no Brasil.
 
-Nota 10/10 · CNBC Economy · 23/12/2026, 11:20 · [Ler matéria](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)
+Nota 9/10 · InfoMoney · 23/12/2026, 17:32 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/)
 
-## 2. Ibovespa Hoje Ao Vivo: Bolsa oscila com dados de inflação em foco
+## 2. Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco
 
-O Ibovespa oscila com foco em dados de inflação, refletindo a sensibilidade do mercado brasileiro às expectativas inflacionárias.
+Taxas curtas dos DIs caíram enquanto as longas subiram com o IPCA‑15 de 0,67% em dezembro, alinhando expectativas de inflação.
 
-**Por que importa:** Impacta investidores e decisões de política monetária no Brasil.
+**Por que importa:** As taxas de DI refletem expectativas de inflação e influenciam custos de crédito e investimentos.
 
-Nota 9/10 · InfoMoney · 23/12/2026, 11:52 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/)
+Nota 8/10 · InfoMoney · 23/12/2026, 17:24 · [Ler matéria](https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco/)
 
-## 3. Petróleo pode cair em 2027 — mas isso não significa combustível mais barato
+## 3. Lula confirma Camilo Santana na Casa Civil e anuncia mais nove ministros; veja lista
 
-O Goldman Sachs prevê Brent na faixa de US$70, enquanto outros bancos estimam até US$88, indicando potencial queda de preços de petróleo em 2027.
+Lula confirma Camilo Santana na Casa Civil e anuncia nove novos ministros, incluindo Gleisi Hoffmann e Rui Costa, redefinindo a equipe de governo.
 
-**Por que importa:** Previsões de preço do petróleo afetam custos de energia e inflação global.
+**Por que importa:** Mudanças na Casa Civil podem alterar políticas públicas e prioridades governamentais.
 
-Nota 8/10 · Exame · 23/12/2026, 08:47 · [Ler matéria](https://exame.com/invest/mercados/petroleo-pode-cair-em-2027-mas-isso-nao-significa-combustivel-mais-barato/)
+Nota 7/10 · InfoMoney · 23/12/2026, 16:53 · [Ler matéria](https://www.infomoney.com.br/politica/lula-confirma-camilo-santana-na-casa-civil-e-anuncia-mais-nove-ministros-veja-lista/)
