@@ -1,3 +1,5 @@
-{"t":"2026-12-22T21:00:28.922Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-22T21:00:29.654Z","evento":"modelo","passo":1,"tokensEntrada":2702,"tokensSaida":274,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-22T21:00:29.657Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O câmbio influencia importações, exportações e inflação interna.\",\"resumo\":\"O dólar fechou estável a R$5,65, enquanto agentes aguardam dados de inflação dos","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-23T01:14:04.390Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-23T01:14:04.849Z","evento":"modelo","passo":1,"tokensEntrada":2701,"tokensSaida":71,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-23T01:14:04.989Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":false,"tamanhoResultado":55}
+{"t":"2026-12-23T01:14:05.590Z","evento":"modelo","passo":2,"tokensEntrada":2745,"tokensSaida":285,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-23T01:14:05.591Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Regulamentação de chips de IA pode alterar cadeias globais e afetar custos de produção em setores de alta tecnologia.\",\"resumo\":\"O Congresso aprovou leis de","ok":true,"tamanhoResultado":19}

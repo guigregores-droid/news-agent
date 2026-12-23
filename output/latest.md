@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 22/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 22/12/2026, 22:14 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco
+## 1. Chip Export Bills Could Reorder Trade and Risk Retaliation
 
-O dólar fechou estável a R$5,65, enquanto agentes aguardam dados de inflação dos EUA e do IPCA-15, que serão divulgados na quarta-feira.
+O Congresso aprovou leis de controle de exportação de chips de IA, fazendo as ações de semicondutores globais caírem e gerando críticas de China e aliados.
 
-**Por que importa:** O câmbio influencia importações, exportações e inflação interna.
+**Por que importa:** Regulamentação de chips de IA pode alterar cadeias globais e afetar custos de produção em setores de alta tecnologia.
 
-Nota 9/10 · InfoMoney · 22/12/2026, 17:54 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/)
+Nota 9/10 · NYT Business · 22/12/2026, 22:11 · [Ler matéria](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html)
 
-## 2. Após RJ da Casas Bahia (BHIA3), como fica a situação para credores e trabalhadores?
+## 2. BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos
 
-Após o RJ da Casas Bahia (BHIA3), credores podem enfrentar deságio de 84% nos valores e trabalhadores podem encarar deságio de 80%, com carência de 11 anos.
+O Banco Central informou que dados pessoais vinculados a 471.843 chaves Pix da Neon Pagamentos foram vazados em incidente de segurança.
 
-**Por que importa:** Deságio nos créditos e na folha de pagamento afeta credores e trabalhadores.
+**Por que importa:** Vazamento de dados de 471 mil chaves Pix pode comprometer transações e confiança no sistema de pagamentos brasileiro.
 
-Nota 8/10 · InfoMoney · 22/12/2026, 17:28 · [Ler matéria](https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores/)
+Nota 8/10 · G1 Economia · 22/12/2026, 18:56 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml)
 
-## 3. Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio
+## 3. Carro voador da Embraer atinge velocidade de 157 km/h em voo inédito no interior de SP
 
-O petróleo fechou em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio, após ataques dos Houthis ao porto de Jazan e à usina de gás de Uthmaniyah.
+O carro voador da Embraer, desenvolvido pela Eve Air Mobility, atingiu 157 km/h em voo inédito em Gavião Peixoto, interior de São Paulo.
 
-**Por que importa:** A alta do petróleo impacta custos de energia e inflação global.
+**Por que importa:** Progresso tecnológico brasileiro em veículos aéreos pode impulsionar inovação e competitividade internacional.
 
-Nota 7/10 · InfoMoney · 22/12/2026, 17:21 · [Ler matéria](https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/)
+Nota 7/10 · G1 Economia · 22/12/2026, 16:18 · [Ler matéria](https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/22/carro-voador-da-embraer-atinge-velocidade-de-157-kmh-em-voo-inedito-no-interior-de-sp.ghtml)
