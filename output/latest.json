@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-23T01:14:05.592Z",
+  "geradoEm": "2026-12-23T03:00:33.335Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-      "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-23T01:11:17.000Z",
-      "resumo": "O Congresso aprovou leis de controle de exportação de chips de IA, fazendo as ações de semicondutores globais caírem e gerando críticas de China e aliados.",
-      "porQueImporta": "Regulamentação de chips de IA pode alterar cadeias globais e afetar custos de produção em setores de alta tecnologia.",
+      "titulo": "Share Energy set to increase electricity prices by 21%",
+      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-22T21:37:36.000Z",
+      "resumo": "A Share Energy anunciou que aumentará os preços da eletricidade em 21% devido ao aumento do custo no atacado.",
+      "porQueImporta": "Aumento de 21% nos preços da energia pode elevar custos de produção e inflação no Brasil.",
       "nota": 9
     },
     {
-      "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
+      "titulo": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-22T21:56:41.000Z",
-      "resumo": "O Banco Central informou que dados pessoais vinculados a 471.843 chaves Pix da Neon Pagamentos foram vazados em incidente de segurança.",
-      "porQueImporta": "Vazamento de dados de 471 mil chaves Pix pode comprometer transações e confiança no sistema de pagamentos brasileiro.",
+      "publicadoEm": "2026-12-22T10:36:48.000Z",
+      "resumo": "O Brasil entrou na mira dos EUA por importar chips de IA da Nvidia, gerando preocupações diplomáticas e comerciais.",
+      "porQueImporta": "A importação de chips de IA da Nvidia coloca o Brasil sob pressão dos EUA, afetando relações comerciais e tecnologia.",
       "nota": 8
     },
     {
-      "titulo": "Carro voador da Embraer atinge velocidade de 157 km/h em voo inédito no interior de SP",
-      "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/22/carro-voador-da-embraer-atinge-velocidade-de-157-kmh-em-voo-inedito-no-interior-de-sp.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-22T19:18:25.000Z",
-      "resumo": "O carro voador da Embraer, desenvolvido pela Eve Air Mobility, atingiu 157 km/h em voo inédito em Gavião Peixoto, interior de São Paulo.",
-      "porQueImporta": "Progresso tecnológico brasileiro em veículos aéreos pode impulsionar inovação e competitividade internacional.",
+      "titulo": "Christmas tree indicator points to cautious consumer spending",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-22T15:27:35.000Z",
+      "resumo": "O indicador de árvores de Natal mostra aumento tardio de compras, mas sinais de cautela no consumo geral.",
+      "porQueImporta": "Indicador de consumo de árvores de Natal reflete cautela dos consumidores, sinalizando possível desaceleração econômica.",
       "nota": 7
     }
   ]
