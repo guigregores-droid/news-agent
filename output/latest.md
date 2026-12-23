@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 23/12/2026, 06:47 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 23/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira
+## 1. Core inflation accelerated to a three-year high, Fed’s preferred measure shows
 
-A divulgação do IPCA‑15 no Brasil e do PCE nos EUA, junto com projeções de crescimento do PIB e pedidos de auxílio‑desemprego, são indicadores-chave que podem afetar juros, câmbio e mercados.
+A inflação núcleo acelerou para o nível mais alto em três anos, com o PCE de novembro subindo 3,7% ao ano, contrariando previsões de estabilidade.
 
-**Por que importa:** Os dados de inflação e PIB dos EUA influenciam decisões de política monetária e expectativas de mercado global.
+**Por que importa:** Indicador chave da Fed, influencia juros e expectativas de inflação global.
 
-Nota 9/10 · InfoMoney · 23/12/2026, 06:23 · [Ler matéria](https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/)
+Nota 10/10 · CNBC Economy · 23/12/2026, 11:20 · [Ler matéria](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)
 
-## 2. Inflação no Brasil e nos EUA e PIB americano: o que move os mercados antes do Natal
+## 2. Ibovespa Hoje Ao Vivo: Bolsa oscila com dados de inflação em foco
 
-Investidores acompanham indicadores que podem alterar projeções de juros em 2027; no Brasil, impasse sobre reforma tributária permanece no radar, enquanto nos EUA a inflação e PIB influenciam expectativas de política monetária.
+O Ibovespa oscila com foco em dados de inflação, refletindo a sensibilidade do mercado brasileiro às expectativas inflacionárias.
 
-**Por que importa:** Indicadores de inflação e PIB nos EUA e no Brasil são cruciais para ajustes de juros e políticas fiscais, afetando investidores e consumidores.
+**Por que importa:** Impacta investidores e decisões de política monetária no Brasil.
 
-Nota 8/10 · Exame · 23/12/2026, 03:24 · [Ler matéria](https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/)
+Nota 9/10 · InfoMoney · 23/12/2026, 11:52 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/)
 
-## 3. Vendas em bares e restaurantes têm em novembro a maior queda desde julho de 2024
+## 3. Petróleo pode cair em 2027 — mas isso não significa combustível mais barato
 
-Segundo o Índice Abrasel‑Stone, as vendas em bares e restaurantes caíram 5,5% em novembro em relação a outubro, a maior queda desde julho de 2024, indicando retração no consumo de serviços.
+O Goldman Sachs prevê Brent na faixa de US$70, enquanto outros bancos estimam até US$88, indicando potencial queda de preços de petróleo em 2027.
 
-**Por que importa:** A queda nas vendas de bares e restaurantes sinaliza pressão sobre o setor de serviços e pode refletir mudanças no consumo e na economia real.
+**Por que importa:** Previsões de preço do petróleo afetam custos de energia e inflação global.
 
-Nota 7/10 · InfoMoney · 23/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/economia/vendas-em-bares-e-restaurantes-tem-em-novembro-a-maior-queda-desde-julho-de-2024/)
+Nota 8/10 · Exame · 23/12/2026, 08:47 · [Ler matéria](https://exame.com/invest/mercados/petroleo-pode-cair-em-2027-mas-isso-nao-significa-combustivel-mais-barato/)

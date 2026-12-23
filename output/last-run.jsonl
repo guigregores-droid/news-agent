@@ -1,5 +1,3 @@
-{"t":"2026-12-23T09:47:10.410Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-23T09:47:10.914Z","evento":"modelo","passo":1,"tokensEntrada":2748,"tokensSaida":79,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-23T09:47:10.966Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":true,"tamanhoResultado":2526}
-{"t":"2026-12-23T09:47:11.552Z","evento":"modelo","passo":2,"tokensEntrada":3365,"tokensSaida":332,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-23T09:47:11.553Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Os dados de inflação e PIB dos EUA influenciam decisões de política monetária e expectativas de mercado global.\",\"resumo\":\"A divulgação do IPCA‑15 no Brasil","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-23T15:00:32.106Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-23T15:00:32.772Z","evento":"modelo","passo":1,"tokensEntrada":2724,"tokensSaida":262,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-23T15:00:32.774Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"Impacta investidores e decisões de política monetária no Brasil.\",\"resumo\":\"O Ibovespa oscila com foco em dados de inflação, refletindo a sensibilidade do m","ok":true,"tamanhoResultado":19}
