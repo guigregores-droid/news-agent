@@ -1,3 +1,3 @@
-{"t":"2026-12-23T20:33:33.569Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-23T20:33:34.464Z","evento":"modelo","passo":1,"tokensEntrada":2688,"tokensSaida":247,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-23T20:33:34.465Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A variação do dólar afeta importações, exportações e inflação no Brasil.\",\"resumo\":\"O dólar fechou em leve queda após dados de inflação do Brasil e dos EUA ","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-23T21:00:33.000Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-23T21:00:33.948Z","evento":"modelo","passo":1,"tokensEntrada":2696,"tokensSaida":253,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-23T21:00:33.950Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A inflação nos EUA afeta decisões de política monetária e pode influenciar mercados globais.\",\"resumo\":\"O índice de Preços ao Consumidor PCE dos EUA aumento","ok":true,"tamanhoResultado":19}

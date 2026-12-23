@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 23/12/2026, 17:33 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 23/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica
+## 1. Price Increases Kept Pressure on U.S. Consumers in November
 
-O dólar fechou em leve queda após dados de inflação do Brasil e dos EUA e anúncio de nova equipe econômica.
+O índice de Preços ao Consumidor PCE dos EUA aumentou 3,8% em relação ao ano anterior, mantendo pressão sobre os consumidores.
 
-**Por que importa:** A variação do dólar afeta importações, exportações e inflação no Brasil.
+**Por que importa:** A inflação nos EUA afeta decisões de política monetária e pode influenciar mercados globais.
 
-Nota 9/10 · InfoMoney · 23/12/2026, 17:32 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/)
+Nota 9/10 · NYT Business · 23/12/2026, 17:34 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html)
 
-## 2. Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco
+## 2. U.S. Firms Fear Renewed Restrictions on Rare Earths From China
 
-Taxas curtas dos DIs caíram enquanto as longas subiram com o IPCA‑15 de 0,67% em dezembro, alinhando expectativas de inflação.
+Empresas americanas temem novas restrições chinesas sobre terras raras, em retaliação a legislação que limita exportação de chips para a China.
 
-**Por que importa:** As taxas de DI refletem expectativas de inflação e influenciam custos de crédito e investimentos.
+**Por que importa:** Restrições chinesas a minerais críticos podem alterar cadeias de suprimentos e preços globais.
 
-Nota 8/10 · InfoMoney · 23/12/2026, 17:24 · [Ler matéria](https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco/)
+Nota 9/10 · NYT Business · 23/12/2026, 16:00 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html)
 
-## 3. Lula confirma Camilo Santana na Casa Civil e anuncia mais nove ministros; veja lista
+## 3. Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel
 
-Lula confirma Camilo Santana na Casa Civil e anuncia nove novos ministros, incluindo Gleisi Hoffmann e Rui Costa, redefinindo a equipe de governo.
+O petróleo caiu 3% em sessão de ajuste após reunião entre EUA e Israel, refletindo ajustes de oferta e demanda.
 
-**Por que importa:** Mudanças na Casa Civil podem alterar políticas públicas e prioridades governamentais.
+**Por que importa:** Variações no preço do petróleo impactam custos de energia e inflação em todo o mundo.
 
-Nota 7/10 · InfoMoney · 23/12/2026, 16:53 · [Ler matéria](https://www.infomoney.com.br/politica/lula-confirma-camilo-santana-na-casa-civil-e-anuncia-mais-nove-ministros-veja-lista/)
+Nota 8/10 · InfoMoney · 23/12/2026, 17:20 · [Ler matéria](https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/)
