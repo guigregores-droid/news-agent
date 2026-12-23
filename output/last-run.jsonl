@@ -1,3 +1,5 @@
-{"t":"2026-12-23T09:00:26.767Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-23T09:00:27.702Z","evento":"modelo","passo":1,"tokensEntrada":2701,"tokensSaida":343,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-23T09:00:27.704Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O comportamento do mercado de ações reflete expectativas sobre a política monetária do Fed, que afeta juros e inflação no Brasil.\",\"resumo\":\"Investidores ag","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-23T09:47:10.410Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-23T09:47:10.914Z","evento":"modelo","passo":1,"tokensEntrada":2748,"tokensSaida":79,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-23T09:47:10.966Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":true,"tamanhoResultado":2526}
+{"t":"2026-12-23T09:47:11.552Z","evento":"modelo","passo":2,"tokensEntrada":3365,"tokensSaida":332,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-23T09:47:11.553Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Os dados de inflação e PIB dos EUA influenciam decisões de política monetária e expectativas de mercado global.\",\"resumo\":\"A divulgação do IPCA‑15 no Brasil","ok":true,"tamanhoResultado":19}

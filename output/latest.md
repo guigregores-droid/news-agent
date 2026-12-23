@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 23/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 23/12/2026, 06:47 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed
+## 1. Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira
 
-Investidores aguardam o PCE, indicador preferido do Fed, enquanto observam dados de PIB, bens duráveis e pedidos de auxílio-desemprego, influenciando o Dow Jones Futuro.
+A divulgação do IPCA‑15 no Brasil e do PCE nos EUA, junto com projeções de crescimento do PIB e pedidos de auxílio‑desemprego, são indicadores-chave que podem afetar juros, câmbio e mercados.
 
-**Por que importa:** O comportamento do mercado de ações reflete expectativas sobre a política monetária do Fed, que afeta juros e inflação no Brasil.
+**Por que importa:** Os dados de inflação e PIB dos EUA influenciam decisões de política monetária e expectativas de mercado global.
 
-Nota 9/10 · InfoMoney · 23/12/2026, 05:49 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/)
+Nota 9/10 · InfoMoney · 23/12/2026, 06:23 · [Ler matéria](https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/)
 
-## 2. Japan’s megabanks are betting billions on India’s credit boom
+## 2. Inflação no Brasil e nos EUA e PIB americano: o que move os mercados antes do Natal
 
-Grandes bancos japoneses estão apostando bilhões no crescimento de crédito da Índia, enquanto os credores ocidentais observam cautela na expansão do mercado.
+Investidores acompanham indicadores que podem alterar projeções de juros em 2027; no Brasil, impasse sobre reforma tributária permanece no radar, enquanto nos EUA a inflação e PIB influenciam expectativas de política monetária.
 
-**Por que importa:** Os investimentos de bancos japoneses em crédito indiano podem aumentar a liquidez e os fluxos de capital que impactam a economia brasileira.
+**Por que importa:** Indicadores de inflação e PIB nos EUA e no Brasil são cruciais para ajustes de juros e políticas fiscais, afetando investidores e consumidores.
 
-Nota 8/10 · CNBC Economy · 23/12/2026, 02:07 · [Ler matéria](https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html)
+Nota 8/10 · Exame · 23/12/2026, 03:24 · [Ler matéria](https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/)
 
-## 3. Bitcoin sobe mais de 7% e ZCash dispara 30% com novo relatório da Anthropic
+## 3. Vendas em bares e restaurantes têm em novembro a maior queda desde julho de 2024
 
-Bitcoin subiu mais de 7% e ZCash disparou 30% após relatório da Anthropic, indicando que a IA pode proteger a criptografia das moedas digitais.
+Segundo o Índice Abrasel‑Stone, as vendas em bares e restaurantes caíram 5,5% em novembro em relação a outubro, a maior queda desde julho de 2024, indicando retração no consumo de serviços.
 
-**Por que importa:** A valorização de criptomoedas pode influenciar o mercado financeiro e a percepção de risco dos investidores brasileiros.
+**Por que importa:** A queda nas vendas de bares e restaurantes sinaliza pressão sobre o setor de serviços e pode refletir mudanças no consumo e na economia real.
 
-Nota 7/10 · Exame · 22/12/2026, 17:43 · [Ler matéria](https://exame.com/future-of-money/bitcoin-sobe-mais-de-7-e-zcash-dispara-30-com-novo-relatorio-da-anthropic/)
+Nota 7/10 · InfoMoney · 23/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/economia/vendas-em-bares-e-restaurantes-tem-em-novembro-a-maior-queda-desde-julho-de-2024/)

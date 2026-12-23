@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-23T09:47:11.553Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira",
+      "url": "https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-23T09:23:21.000Z",
+      "resumo": "A divulgação do IPCA‑15 no Brasil e do PCE nos EUA, junto com projeções de crescimento do PIB e pedidos de auxílio‑desemprego, são indicadores-chave que podem afetar juros, câmbio e mercados.",
+      "porQueImporta": "Os dados de inflação e PIB dos EUA influenciam decisões de política monetária e expectativas de mercado global.",
+      "nota": 9
+    },
+    {
+      "titulo": "Inflação no Brasil e nos EUA e PIB americano: o que move os mercados antes do Natal",
+      "url": "https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-23T06:24:10.000Z",
+      "resumo": "Investidores acompanham indicadores que podem alterar projeções de juros em 2027; no Brasil, impasse sobre reforma tributária permanece no radar, enquanto nos EUA a inflação e PIB influenciam expectativas de política monetária.",
+      "porQueImporta": "Indicadores de inflação e PIB nos EUA e no Brasil são cruciais para ajustes de juros e políticas fiscais, afetando investidores e consumidores.",
+      "nota": 8
+    },
+    {
+      "titulo": "Vendas em bares e restaurantes têm em novembro a maior queda desde julho de 2024",
+      "url": "https://www.infomoney.com.br/economia/vendas-em-bares-e-restaurantes-tem-em-novembro-a-maior-queda-desde-julho-de-2024/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-23T09:00:00.000Z",
+      "resumo": "Segundo o Índice Abrasel‑Stone, as vendas em bares e restaurantes caíram 5,5% em novembro em relação a outubro, a maior queda desde julho de 2024, indicando retração no consumo de serviços.",
+      "porQueImporta": "A queda nas vendas de bares e restaurantes sinaliza pressão sobre o setor de serviços e pode refletir mudanças no consumo e na economia real.",
+      "nota": 7
+    }
+  ]
+}
