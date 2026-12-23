@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-23T03:00:33.335Z",
+  "geradoEm": "2026-12-23T09:00:27.704Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Share Energy set to increase electricity prices by 21%",
-      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Business",
-      "publicadoEm": "2026-12-22T21:37:36.000Z",
-      "resumo": "A Share Energy anunciou que aumentará os preços da eletricidade em 21% devido ao aumento do custo no atacado.",
-      "porQueImporta": "Aumento de 21% nos preços da energia pode elevar custos de produção e inflação no Brasil.",
+      "titulo": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed",
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-23T08:49:15.000Z",
+      "resumo": "Investidores aguardam o PCE, indicador preferido do Fed, enquanto observam dados de PIB, bens duráveis e pedidos de auxílio-desemprego, influenciando o Dow Jones Futuro.",
+      "porQueImporta": "O comportamento do mercado de ações reflete expectativas sobre a política monetária do Fed, que afeta juros e inflação no Brasil.",
       "nota": 9
     },
     {
-      "titulo": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-22T10:36:48.000Z",
-      "resumo": "O Brasil entrou na mira dos EUA por importar chips de IA da Nvidia, gerando preocupações diplomáticas e comerciais.",
-      "porQueImporta": "A importação de chips de IA da Nvidia coloca o Brasil sob pressão dos EUA, afetando relações comerciais e tecnologia.",
+      "titulo": "Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-23T05:07:39.000Z",
+      "resumo": "Grandes bancos japoneses estão apostando bilhões no crescimento de crédito da Índia, enquanto os credores ocidentais observam cautela na expansão do mercado.",
+      "porQueImporta": "Os investimentos de bancos japoneses em crédito indiano podem aumentar a liquidez e os fluxos de capital que impactam a economia brasileira.",
       "nota": 8
     },
     {
-      "titulo": "Christmas tree indicator points to cautious consumer spending",
-      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-22T15:27:35.000Z",
-      "resumo": "O indicador de árvores de Natal mostra aumento tardio de compras, mas sinais de cautela no consumo geral.",
-      "porQueImporta": "Indicador de consumo de árvores de Natal reflete cautela dos consumidores, sinalizando possível desaceleração econômica.",
+      "titulo": "Bitcoin sobe mais de 7% e ZCash dispara 30% com novo relatório da Anthropic",
+      "url": "https://exame.com/future-of-money/bitcoin-sobe-mais-de-7-e-zcash-dispara-30-com-novo-relatorio-da-anthropic/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-22T20:43:06.000Z",
+      "resumo": "Bitcoin subiu mais de 7% e ZCash disparou 30% após relatório da Anthropic, indicando que a IA pode proteger a criptografia das moedas digitais.",
+      "porQueImporta": "A valorização de criptomoedas pode influenciar o mercado financeiro e a percepção de risco dos investidores brasileiros.",
       "nota": 7
     }
   ]

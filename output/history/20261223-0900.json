@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-23T09:00:27.704Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed",
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-23T08:49:15.000Z",
+      "resumo": "Investidores aguardam o PCE, indicador preferido do Fed, enquanto observam dados de PIB, bens duráveis e pedidos de auxílio-desemprego, influenciando o Dow Jones Futuro.",
+      "porQueImporta": "O comportamento do mercado de ações reflete expectativas sobre a política monetária do Fed, que afeta juros e inflação no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-23T05:07:39.000Z",
+      "resumo": "Grandes bancos japoneses estão apostando bilhões no crescimento de crédito da Índia, enquanto os credores ocidentais observam cautela na expansão do mercado.",
+      "porQueImporta": "Os investimentos de bancos japoneses em crédito indiano podem aumentar a liquidez e os fluxos de capital que impactam a economia brasileira.",
+      "nota": 8
+    },
+    {
+      "titulo": "Bitcoin sobe mais de 7% e ZCash dispara 30% com novo relatório da Anthropic",
+      "url": "https://exame.com/future-of-money/bitcoin-sobe-mais-de-7-e-zcash-dispara-30-com-novo-relatorio-da-anthropic/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-22T20:43:06.000Z",
+      "resumo": "Bitcoin subiu mais de 7% e ZCash disparou 30% após relatório da Anthropic, indicando que a IA pode proteger a criptografia das moedas digitais.",
+      "porQueImporta": "A valorização de criptomoedas pode influenciar o mercado financeiro e a percepção de risco dos investidores brasileiros.",
+      "nota": 7
+    }
+  ]
+}

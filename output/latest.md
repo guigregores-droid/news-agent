@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 23/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 23/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Share Energy set to increase electricity prices by 21%
+## 1. Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed
 
-A Share Energy anunciou que aumentará os preços da eletricidade em 21% devido ao aumento do custo no atacado.
+Investidores aguardam o PCE, indicador preferido do Fed, enquanto observam dados de PIB, bens duráveis e pedidos de auxílio-desemprego, influenciando o Dow Jones Futuro.
 
-**Por que importa:** Aumento de 21% nos preços da energia pode elevar custos de produção e inflação no Brasil.
+**Por que importa:** O comportamento do mercado de ações reflete expectativas sobre a política monetária do Fed, que afeta juros e inflação no Brasil.
 
-Nota 9/10 · BBC Business · 22/12/2026, 18:37 · [Ler matéria](https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · InfoMoney · 23/12/2026, 05:49 · [Ler matéria](https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/)
 
-## 2. Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia
+## 2. Japan’s megabanks are betting billions on India’s credit boom
 
-O Brasil entrou na mira dos EUA por importar chips de IA da Nvidia, gerando preocupações diplomáticas e comerciais.
+Grandes bancos japoneses estão apostando bilhões no crescimento de crédito da Índia, enquanto os credores ocidentais observam cautela na expansão do mercado.
 
-**Por que importa:** A importação de chips de IA da Nvidia coloca o Brasil sob pressão dos EUA, afetando relações comerciais e tecnologia.
+**Por que importa:** Os investimentos de bancos japoneses em crédito indiano podem aumentar a liquidez e os fluxos de capital que impactam a economia brasileira.
 
-Nota 8/10 · G1 Economia · 22/12/2026, 07:36 · [Ler matéria](https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml)
+Nota 8/10 · CNBC Economy · 23/12/2026, 02:07 · [Ler matéria](https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html)
 
-## 3. Christmas tree indicator points to cautious consumer spending
+## 3. Bitcoin sobe mais de 7% e ZCash dispara 30% com novo relatório da Anthropic
 
-O indicador de árvores de Natal mostra aumento tardio de compras, mas sinais de cautela no consumo geral.
+Bitcoin subiu mais de 7% e ZCash disparou 30% após relatório da Anthropic, indicando que a IA pode proteger a criptografia das moedas digitais.
 
-**Por que importa:** Indicador de consumo de árvores de Natal reflete cautela dos consumidores, sinalizando possível desaceleração econômica.
+**Por que importa:** A valorização de criptomoedas pode influenciar o mercado financeiro e a percepção de risco dos investidores brasileiros.
 
-Nota 7/10 · CNBC Finance · 22/12/2026, 12:27 · [Ler matéria](https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html)
+Nota 7/10 · Exame · 22/12/2026, 17:43 · [Ler matéria](https://exame.com/future-of-money/bitcoin-sobe-mais-de-7-e-zcash-dispara-30-com-novo-relatorio-da-anthropic/)
