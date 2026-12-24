@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 23/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 23/12/2026, 22:19 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Price Increases Kept Pressure on U.S. Consumers in November
+## 1. US-China trade truce extended by six months
 
-O índice de Preços ao Consumidor PCE dos EUA aumentou 3,8% em relação ao ano anterior, mantendo pressão sobre os consumidores.
+O acordo de seis meses estende a trégua comercial entre os EUA e a China, evitando possíveis retaliações chinesas a novas restrições americanas sobre chips.
 
-**Por que importa:** A inflação nos EUA afeta decisões de política monetária e pode influenciar mercados globais.
+**Por que importa:** A extensão da trégua comercial entre EUA e China pode influenciar tarifas, cadeias de suprimentos e investimentos globais.
 
-Nota 9/10 · NYT Business · 23/12/2026, 17:34 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html)
+Nota 9/10 · BBC Business · 23/12/2026, 21:39 · [Ler matéria](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss)
 
-## 2. U.S. Firms Fear Renewed Restrictions on Rare Earths From China
+## 2. EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027
 
-Empresas americanas temem novas restrições chinesas sobre terras raras, em retaliação a legislação que limita exportação de chips para a China.
+EUA e China prorrogam a trégua comercial por mais seis meses, até julho de 2027, conforme acordo firmado entre Donald Trump e Xi Jinping.
 
-**Por que importa:** Restrições chinesas a minerais críticos podem alterar cadeias de suprimentos e preços globais.
+**Por que importa:** Reforça a estabilidade nas relações comerciais bilaterais, impactando mercados e empresas que dependem de ambos os países.
 
-Nota 9/10 · NYT Business · 23/12/2026, 16:00 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html)
+Nota 8/10 · G1 Economia · 23/12/2026, 20:22 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml)
 
-## 3. Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel
+## 3. How the U.S. Blockade Has Crushed Iran’s Oil Exports
 
-O petróleo caiu 3% em sessão de ajuste após reunião entre EUA e Israel, refletindo ajustes de oferta e demanda.
+A bloqueio dos EUA reduziu quase todas as exportações de petróleo do Irã, limitando bilhões de dólares em vendas, embora o país ainda consiga exportar pequenas quantidades de produtos refinados.
 
-**Por que importa:** Variações no preço do petróleo impactam custos de energia e inflação em todo o mundo.
+**Por que importa:** A queda nas exportações de petróleo iraniano afeta preços globais e cadeias de abastecimento de energia.
 
-Nota 8/10 · InfoMoney · 23/12/2026, 17:20 · [Ler matéria](https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/)
+Nota 8/10 · NYT Business · 23/12/2026, 14:22 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html)

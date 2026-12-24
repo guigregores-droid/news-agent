@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-23T21:00:33.950Z",
+  "geradoEm": "2026-12-24T01:19:42.214Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Price Increases Kept Pressure on U.S. Consumers in November",
-      "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-23T20:34:12.000Z",
-      "resumo": "O índice de Preços ao Consumidor PCE dos EUA aumentou 3,8% em relação ao ano anterior, mantendo pressão sobre os consumidores.",
-      "porQueImporta": "A inflação nos EUA afeta decisões de política monetária e pode influenciar mercados globais.",
+      "titulo": "US-China trade truce extended by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-24T00:39:29.000Z",
+      "resumo": "O acordo de seis meses estende a trégua comercial entre os EUA e a China, evitando possíveis retaliações chinesas a novas restrições americanas sobre chips.",
+      "porQueImporta": "A extensão da trégua comercial entre EUA e China pode influenciar tarifas, cadeias de suprimentos e investimentos globais.",
       "nota": 9
     },
     {
-      "titulo": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
-      "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-23T19:00:42.000Z",
-      "resumo": "Empresas americanas temem novas restrições chinesas sobre terras raras, em retaliação a legislação que limita exportação de chips para a China.",
-      "porQueImporta": "Restrições chinesas a minerais críticos podem alterar cadeias de suprimentos e preços globais.",
-      "nota": 9
+      "titulo": "EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-23T23:22:32.000Z",
+      "resumo": "EUA e China prorrogam a trégua comercial por mais seis meses, até julho de 2027, conforme acordo firmado entre Donald Trump e Xi Jinping.",
+      "porQueImporta": "Reforça a estabilidade nas relações comerciais bilaterais, impactando mercados e empresas que dependem de ambos os países.",
+      "nota": 8
     },
     {
-      "titulo": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-23T20:20:41.000Z",
-      "resumo": "O petróleo caiu 3% em sessão de ajuste após reunião entre EUA e Israel, refletindo ajustes de oferta e demanda.",
-      "porQueImporta": "Variações no preço do petróleo impactam custos de energia e inflação em todo o mundo.",
+      "titulo": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+      "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-23T17:22:47.000Z",
+      "resumo": "A bloqueio dos EUA reduziu quase todas as exportações de petróleo do Irã, limitando bilhões de dólares em vendas, embora o país ainda consiga exportar pequenas quantidades de produtos refinados.",
+      "porQueImporta": "A queda nas exportações de petróleo iraniano afeta preços globais e cadeias de abastecimento de energia.",
       "nota": 8
     }
   ]
