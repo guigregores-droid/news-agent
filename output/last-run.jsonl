@@ -1,3 +1,3 @@
-{"t":"2026-12-24T15:00:30.327Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-24T15:00:31.295Z","evento":"modelo","passo":1,"tokensEntrada":2707,"tokensSaida":361,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-24T15:00:31.298Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"O investimento de R$ 3,2 bilhões do Itaú na Equatorial Distribuição pode influenciar a estrutura de capital e a competitividade do setor de energia no Brasi","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-24T20:33:21.661Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-24T20:33:22.503Z","evento":"modelo","passo":1,"tokensEntrada":2678,"tokensSaida":305,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-24T20:33:22.507Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":10,\"nota\":9,\"porQueImporta\":\"A restrição à exportação de chips de IA pode alterar cadeias de suprimentos globais e afetar empresas brasileiras que dependem de tecnologia chinesa.\",\"res","ok":true,"tamanhoResultado":19}

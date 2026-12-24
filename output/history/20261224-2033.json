@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-24T20:33:22.507Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Trump diz que sancionará lei que restringe venda de chips de IA à China",
+      "url": "https://exame.com/mundo/trump-diz-que-sancionara-lei-que-restringe-venda-de-chips-de-ia-a-china/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-24T17:24:47.000Z",
+      "resumo": "O Congresso americano aprovou uma lei que restringe a venda de chips de IA à China, podendo provocar retaliações de Pequim e impactar fabricantes de semicondutores.",
+      "porQueImporta": "A restrição à exportação de chips de IA pode alterar cadeias de suprimentos globais e afetar empresas brasileiras que dependem de tecnologia chinesa.",
+      "nota": 9
+    },
+    {
+      "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-24T16:45:19.000Z",
+      "resumo": "Pacientes com câncer contestam acordo bilionário de US$ 7,25 bilhões da Bayer para encerrar processos contra o agrotóxico glifosato, alegando que o produto causou câncer.",
+      "porQueImporta": "O acordo bilionário da Bayer pode influenciar a jurisprudência sobre responsabilidade de fabricantes de agrotóxicos no Brasil e no exterior.",
+      "nota": 8
+    },
+    {
+      "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-24T14:05:11.000Z",
+      "resumo": "O presidente do Banco de Brasília (BRB) informou que o balanço pendente deve ser publicado em janeiro, após a divulgação de dados financeiros que ainda não foram disponibilizados.",
+      "porQueImporta": "O atraso na publicação do balanço do BRB pode afetar investidores e a confiança no sistema bancário brasileiro.",
+      "nota": 7
+    }
+  ]
+}

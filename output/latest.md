@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 24/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 24/12/2026, 17:33 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. China e EUA mantêm tarifas congeladas até julho de 2027
+## 1. Trump diz que sancionará lei que restringe venda de chips de IA à China
 
-China e Estados Unidos mantêm as tarifas congeladas até 10 de julho de 2027, enquanto novas restrições à exportação de semicondutores podem aumentar as tensões comerciais.
+O Congresso americano aprovou uma lei que restringe a venda de chips de IA à China, podendo provocar retaliações de Pequim e impactar fabricantes de semicondutores.
 
-**Por que importa:** A manutenção das tarifas de importação até 2027 afeta diretamente os custos de produção e preços ao consumidor, além de impactar a balança comercial.
+**Por que importa:** A restrição à exportação de chips de IA pode alterar cadeias de suprimentos globais e afetar empresas brasileiras que dependem de tecnologia chinesa.
 
-Nota 10/10 · Exame · 24/12/2026, 08:58 · [Ler matéria](https://exame.com/mundo/china-e-eua-mantem-tarifas-congeladas-ate-julho-de-2027/)
+Nota 9/10 · Exame · 24/12/2026, 14:24 · [Ler matéria](https://exame.com/mundo/trump-diz-que-sancionara-lei-que-restringe-venda-de-chips-de-ia-a-china/)
 
-## 2. Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária
+## 2. Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato
 
-O Conselho da Equatorial Distribuição aprovou um investimento de R$ 3,2 bilhões do Itaú em sua subsidiária, reforçando a presença do banco no setor de distribuição de energia.
+Pacientes com câncer contestam acordo bilionário de US$ 7,25 bilhões da Bayer para encerrar processos contra o agrotóxico glifosato, alegando que o produto causou câncer.
 
-**Por que importa:** O investimento de R$ 3,2 bilhões do Itaú na Equatorial Distribuição pode influenciar a estrutura de capital e a competitividade do setor de energia no Brasil.
+**Por que importa:** O acordo bilionário da Bayer pode influenciar a jurisprudência sobre responsabilidade de fabricantes de agrotóxicos no Brasil e no exterior.
 
-Nota 9/10 · InfoMoney · 24/12/2026, 11:49 · [Ler matéria](https://www.infomoney.com.br/mercados/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria/)
+Nota 8/10 · G1 Economia · 24/12/2026, 13:45 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml)
 
-## 3. IA está tirando empregos dos jovens? Estudos reforçam preocupação
+## 3. BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco
 
-Estudos indicam que a inteligência artificial está retirando empregos de jovens, reforçando a preocupação sobre a necessidade de adaptação profissional e formação adequada.
+O presidente do Banco de Brasília (BRB) informou que o balanço pendente deve ser publicado em janeiro, após a divulgação de dados financeiros que ainda não foram disponibilizados.
 
-**Por que importa:** A automação e a IA podem reduzir oportunidades de emprego para jovens, alterando o mercado de trabalho e exigindo novas competências.
+**Por que importa:** O atraso na publicação do balanço do BRB pode afetar investidores e a confiança no sistema bancário brasileiro.
 
-Nota 8/10 · G1 Economia · 24/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml)
+Nota 7/10 · G1 Economia · 24/12/2026, 11:05 · [Ler matéria](https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml)
