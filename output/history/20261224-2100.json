@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-24T21:00:42.107Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-24T19:16:27.000Z",
+      "resumo": "Bancos canadenses alertam sobre escassez de caixa após ameaça de ataque cibernético, recomendando que os clientes mantenham dinheiro em espécie.",
+      "porQueImporta": "Impacta a confiança dos consumidores e a liquidez do sistema bancário canadense.",
+      "nota": 9
+    },
+    {
+      "titulo": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-24T15:28:06.000Z",
+      "resumo": "Imperial Brands, proprietária de Davidoff e Blu Vapes, planeja sair da Bolsa de Londres em aquisição de £30 bilhões, deixando o FTSE 100.",
+      "porQueImporta": "Mudança no índice FTSE 100 pode influenciar investidores e a percepção de valor das empresas britânicas.",
+      "nota": 8
+    },
+    {
+      "titulo": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-24T11:09:17.000Z",
+      "resumo": "SpaceX admitiu ter limitado o uso do Starlink na Ucrânia após descobrir que a rede estava sendo usada para lançar drones militares.",
+      "porQueImporta": "Limita o acesso a internet de alta velocidade na Ucrânia, afetando operações militares e civis.",
+      "nota": 8
+    }
+  ]
+}
