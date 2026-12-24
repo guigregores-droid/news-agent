@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 24/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 24/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Conta de luz: Aneel mantém bandeira tarifária verde em janeiro
+## 1. Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão
 
-A Aneel manteve a bandeira tarifária verde em janeiro de 2027, indicando que a conta de luz não terá aumento de tarifa devido à baixa produção de energia.
+O presidente dos Estados Unidos, Donald Trump, sancionou nesta quarta-feira um pacote de US$ 1,4 trilhão, que inclui medidas de estímulo e ajustes fiscais.
 
-**Por que importa:** A bandeira tarifária verde reduz a conta de luz, impactando o orçamento das famílias e a competitividade das empresas.
+**Por que importa:** O pacote de US$ 1,4 trilhão influencia diretamente a política fiscal e a inflação no Brasil, afetando salários e preços.
 
-Nota 9/10 · G1 Economia · 23/12/2026, 20:21 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml)
+Nota 9/10 · G1 Economia · 24/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/com-campo-pressionado-pela-guerra-no-ira-e-por-disputa-com-a-china-trump-sanciona-pacote-de-us-14-trilhao.ghtml)
 
-## 2. Lula assina indulto de Natal e exclui condenados pelo 8 de Janeiro e por crimes hediondos
+## 2. U.S. and China Extend Trade Truce to July
 
-Lula assinou o indulto de Natal, excluindo condenados por crimes hediondos, feminicídio e atentados contra o Estado, estabelecendo critérios para perdão ou redução de penas.
+EUA e China concordaram em estender a trégua comercial por mais seis meses, aliviando preocupações sobre retaliações e impactos nos mercados globais.
 
-**Por que importa:** O indulto de Natal altera o sistema penal, afetando direitos de presos e a percepção de justiça no país.
+**Por que importa:** A extensão do acordo comercial entre EUA e China pode moderar tensões que afetam cadeias de suprimentos globais e preços de commodities.
 
-Nota 8/10 · Exame · 23/12/2026, 17:52 · [Ler matéria](https://exame.com/brasil/lula-assina-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro-e-por-crimes-hediondos/)
+Nota 8/10 · NYT Business · 24/12/2026, 03:37 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html)
 
-## 3. Projeto de lei quer proibir carros chineses na Argentina
+## 3. Mapa da mina: quem controla os minerais do mundo?
 
-Um projeto de lei no Congresso argentino propõe proibir a importação de veículos chineses por 10 anos, após desembarque de modelos Leapmotor em Santos.
+Um banco de dados mapeia 7.104 instalações em 128 países, revelando a concentração de ferro, ouro, cobre e outros minerais estratégicos.
 
-**Por que importa:** A proibição de carros chineses na Argentina pode influenciar a cadeia de suprimentos e a concorrência no mercado automotivo brasileiro.
+**Por que importa:** O mapeamento de instalações minerais revela concentração de recursos estratégicos, influenciando decisões de investimento e políticas de segurança nacional.
 
-Nota 7/10 · G1 Economia · 23/12/2026, 15:17 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml)
+Nota 7/10 · InfoMoney · 24/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/)
