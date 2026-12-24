@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-24T09:00:40.241Z",
+  "geradoEm": "2026-12-24T10:04:56.966Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/com-campo-pressionado-pela-guerra-no-ira-e-por-disputa-com-a-china-trump-sanciona-pacote-de-us-14-trilhao.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-24T07:00:00.000Z",
-      "resumo": "O presidente dos Estados Unidos, Donald Trump, sancionou nesta quarta-feira um pacote de US$ 1,4 trilhão, que inclui medidas de estímulo e ajustes fiscais.",
-      "porQueImporta": "O pacote de US$ 1,4 trilhão influencia diretamente a política fiscal e a inflação no Brasil, afetando salários e preços.",
+      "titulo": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-24T10:01:13.000Z",
+      "resumo": "Super Micro tornou-se porta‑de‑voz de uma investigação sobre US$ 2,5 bilhões em vendas de servidores e chips restritos para compradores chineses, colocando a Nvidia em risco de sanções.",
+      "porQueImporta": "Impacto direto na cadeia de tecnologia e nas relações comerciais entre EUA e China, afetando preços e regulação de chips.",
       "nota": 9
     },
     {
-      "titulo": "U.S. and China Extend Trade Truce to July",
-      "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-24T06:37:53.000Z",
-      "resumo": "EUA e China concordaram em estender a trégua comercial por mais seis meses, aliviando preocupações sobre retaliações e impactos nos mercados globais.",
-      "porQueImporta": "A extensão do acordo comercial entre EUA e China pode moderar tensões que afetam cadeias de suprimentos globais e preços de commodities.",
+      "titulo": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-24T07:00:55.000Z",
+      "resumo": "Sete grandes empresas de petróleo e gás devem registrar mais de US$ 200 bilhões em lucros este ano, quase o dobro do ano anterior, impulsionados por altas nas tarifas de petróleo e gás.",
+      "porQueImporta": "Aumento de lucros de grandes petrolíferas eleva preços de energia e influencia inflação e mercados globais.",
       "nota": 8
     },
     {
-      "titulo": "Mapa da mina: quem controla os minerais do mundo?",
-      "url": "https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-24T09:00:00.000Z",
-      "resumo": "Um banco de dados mapeia 7.104 instalações em 128 países, revelando a concentração de ferro, ouro, cobre e outros minerais estratégicos.",
-      "porQueImporta": "O mapeamento de instalações minerais revela concentração de recursos estratégicos, influenciando decisões de investimento e políticas de segurança nacional.",
+      "titulo": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-24T03:00:01.000Z",
+      "resumo": "Novas bombas de combustível com proteção contra fraude serão instaladas em postos brasileiros, dificultando esquemas de adulteração e beneficiando motoristas e empresas.",
+      "porQueImporta": "Tecnologia de prevenção de fraudes em postos de combustível protege consumidores e reduz perdas para o setor.",
       "nota": 7
     }
   ]

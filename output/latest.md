@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 24/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 24/12/2026, 07:04 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão
+## 1. How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling
 
-O presidente dos Estados Unidos, Donald Trump, sancionou nesta quarta-feira um pacote de US$ 1,4 trilhão, que inclui medidas de estímulo e ajustes fiscais.
+Super Micro tornou-se porta‑de‑voz de uma investigação sobre US$ 2,5 bilhões em vendas de servidores e chips restritos para compradores chineses, colocando a Nvidia em risco de sanções.
 
-**Por que importa:** O pacote de US$ 1,4 trilhão influencia diretamente a política fiscal e a inflação no Brasil, afetando salários e preços.
+**Por que importa:** Impacto direto na cadeia de tecnologia e nas relações comerciais entre EUA e China, afetando preços e regulação de chips.
 
-Nota 9/10 · G1 Economia · 24/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/com-campo-pressionado-pela-guerra-no-ira-e-por-disputa-com-a-china-trump-sanciona-pacote-de-us-14-trilhao.ghtml)
+Nota 9/10 · NYT Business · 24/12/2026, 07:01 · [Ler matéria](https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html)
 
-## 2. U.S. and China Extend Trade Truce to July
+## 2. Western oil firms’ profits likely to top $200bn this year amid Iran war
 
-EUA e China concordaram em estender a trégua comercial por mais seis meses, aliviando preocupações sobre retaliações e impactos nos mercados globais.
+Sete grandes empresas de petróleo e gás devem registrar mais de US$ 200 bilhões em lucros este ano, quase o dobro do ano anterior, impulsionados por altas nas tarifas de petróleo e gás.
 
-**Por que importa:** A extensão do acordo comercial entre EUA e China pode moderar tensões que afetam cadeias de suprimentos globais e preços de commodities.
+**Por que importa:** Aumento de lucros de grandes petrolíferas eleva preços de energia e influencia inflação e mercados globais.
 
-Nota 8/10 · NYT Business · 24/12/2026, 03:37 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html)
+Nota 8/10 · The Guardian Business · 24/12/2026, 04:00 · [Ler matéria](https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices)
 
-## 3. Mapa da mina: quem controla os minerais do mundo?
+## 3. Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista
 
-Um banco de dados mapeia 7.104 instalações em 128 países, revelando a concentração de ferro, ouro, cobre e outros minerais estratégicos.
+Novas bombas de combustível com proteção contra fraude serão instaladas em postos brasileiros, dificultando esquemas de adulteração e beneficiando motoristas e empresas.
 
-**Por que importa:** O mapeamento de instalações minerais revela concentração de recursos estratégicos, influenciando decisões de investimento e políticas de segurança nacional.
+**Por que importa:** Tecnologia de prevenção de fraudes em postos de combustível protege consumidores e reduz perdas para o setor.
 
-Nota 7/10 · InfoMoney · 24/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/)
+Nota 7/10 · G1 Economia · 24/12/2026, 00:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml)

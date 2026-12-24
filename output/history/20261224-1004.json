@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-24T10:04:56.966Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-24T10:01:13.000Z",
+      "resumo": "Super Micro tornou-se porta‑de‑voz de uma investigação sobre US$ 2,5 bilhões em vendas de servidores e chips restritos para compradores chineses, colocando a Nvidia em risco de sanções.",
+      "porQueImporta": "Impacto direto na cadeia de tecnologia e nas relações comerciais entre EUA e China, afetando preços e regulação de chips.",
+      "nota": 9
+    },
+    {
+      "titulo": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-24T07:00:55.000Z",
+      "resumo": "Sete grandes empresas de petróleo e gás devem registrar mais de US$ 200 bilhões em lucros este ano, quase o dobro do ano anterior, impulsionados por altas nas tarifas de petróleo e gás.",
+      "porQueImporta": "Aumento de lucros de grandes petrolíferas eleva preços de energia e influencia inflação e mercados globais.",
+      "nota": 8
+    },
+    {
+      "titulo": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-24T03:00:01.000Z",
+      "resumo": "Novas bombas de combustível com proteção contra fraude serão instaladas em postos brasileiros, dificultando esquemas de adulteração e beneficiando motoristas e empresas.",
+      "porQueImporta": "Tecnologia de prevenção de fraudes em postos de combustível protege consumidores e reduz perdas para o setor.",
+      "nota": 7
+    }
+  ]
+}
