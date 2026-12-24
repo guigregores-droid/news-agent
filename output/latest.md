@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 24/12/2026, 07:04 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 24/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling
+## 1. China e EUA mantêm tarifas congeladas até julho de 2027
 
-Super Micro tornou-se porta‑de‑voz de uma investigação sobre US$ 2,5 bilhões em vendas de servidores e chips restritos para compradores chineses, colocando a Nvidia em risco de sanções.
+China e Estados Unidos mantêm as tarifas congeladas até 10 de julho de 2027, enquanto novas restrições à exportação de semicondutores podem aumentar as tensões comerciais.
 
-**Por que importa:** Impacto direto na cadeia de tecnologia e nas relações comerciais entre EUA e China, afetando preços e regulação de chips.
+**Por que importa:** A manutenção das tarifas de importação até 2027 afeta diretamente os custos de produção e preços ao consumidor, além de impactar a balança comercial.
 
-Nota 9/10 · NYT Business · 24/12/2026, 07:01 · [Ler matéria](https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html)
+Nota 10/10 · Exame · 24/12/2026, 08:58 · [Ler matéria](https://exame.com/mundo/china-e-eua-mantem-tarifas-congeladas-ate-julho-de-2027/)
 
-## 2. Western oil firms’ profits likely to top $200bn this year amid Iran war
+## 2. Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária
 
-Sete grandes empresas de petróleo e gás devem registrar mais de US$ 200 bilhões em lucros este ano, quase o dobro do ano anterior, impulsionados por altas nas tarifas de petróleo e gás.
+O Conselho da Equatorial Distribuição aprovou um investimento de R$ 3,2 bilhões do Itaú em sua subsidiária, reforçando a presença do banco no setor de distribuição de energia.
 
-**Por que importa:** Aumento de lucros de grandes petrolíferas eleva preços de energia e influencia inflação e mercados globais.
+**Por que importa:** O investimento de R$ 3,2 bilhões do Itaú na Equatorial Distribuição pode influenciar a estrutura de capital e a competitividade do setor de energia no Brasil.
 
-Nota 8/10 · The Guardian Business · 24/12/2026, 04:00 · [Ler matéria](https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices)
+Nota 9/10 · InfoMoney · 24/12/2026, 11:49 · [Ler matéria](https://www.infomoney.com.br/mercados/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria/)
 
-## 3. Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista
+## 3. IA está tirando empregos dos jovens? Estudos reforçam preocupação
 
-Novas bombas de combustível com proteção contra fraude serão instaladas em postos brasileiros, dificultando esquemas de adulteração e beneficiando motoristas e empresas.
+Estudos indicam que a inteligência artificial está retirando empregos de jovens, reforçando a preocupação sobre a necessidade de adaptação profissional e formação adequada.
 
-**Por que importa:** Tecnologia de prevenção de fraudes em postos de combustível protege consumidores e reduz perdas para o setor.
+**Por que importa:** A automação e a IA podem reduzir oportunidades de emprego para jovens, alterando o mercado de trabalho e exigindo novas competências.
 
-Nota 7/10 · G1 Economia · 24/12/2026, 00:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml)
+Nota 8/10 · G1 Economia · 24/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml)

@@ -1,3 +1,3 @@
-{"t":"2026-12-24T10:04:56.211Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-24T10:04:56.962Z","evento":"modelo","passo":1,"tokensEntrada":2704,"tokensSaida":298,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-24T10:04:56.966Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"Impacto direto na cadeia de tecnologia e nas relações comerciais entre EUA e China, afetando preços e regulação de chips.\",\"resumo\":\"Super Micro tornou-se p","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-24T15:00:30.327Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-24T15:00:31.295Z","evento":"modelo","passo":1,"tokensEntrada":2707,"tokensSaida":361,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-24T15:00:31.298Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"O investimento de R$ 3,2 bilhões do Itaú na Equatorial Distribuição pode influenciar a estrutura de capital e a competitividade do setor de energia no Brasi","ok":true,"tamanhoResultado":19}
