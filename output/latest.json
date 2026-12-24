@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-24T01:19:42.214Z",
+  "geradoEm": "2026-12-24T03:00:28.106Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "US-China trade truce extended by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Business",
-      "publicadoEm": "2026-12-24T00:39:29.000Z",
-      "resumo": "O acordo de seis meses estende a trégua comercial entre os EUA e a China, evitando possíveis retaliações chinesas a novas restrições americanas sobre chips.",
-      "porQueImporta": "A extensão da trégua comercial entre EUA e China pode influenciar tarifas, cadeias de suprimentos e investimentos globais.",
+      "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-23T23:21:20.000Z",
+      "resumo": "A Aneel manteve a bandeira tarifária verde em janeiro de 2027, indicando que a conta de luz não terá aumento de tarifa devido à baixa produção de energia.",
+      "porQueImporta": "A bandeira tarifária verde reduz a conta de luz, impactando o orçamento das famílias e a competitividade das empresas.",
       "nota": 9
     },
     {
-      "titulo": "EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-23T23:22:32.000Z",
-      "resumo": "EUA e China prorrogam a trégua comercial por mais seis meses, até julho de 2027, conforme acordo firmado entre Donald Trump e Xi Jinping.",
-      "porQueImporta": "Reforça a estabilidade nas relações comerciais bilaterais, impactando mercados e empresas que dependem de ambos os países.",
+      "titulo": "Lula assina indulto de Natal e exclui condenados pelo 8 de Janeiro e por crimes hediondos",
+      "url": "https://exame.com/brasil/lula-assina-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro-e-por-crimes-hediondos/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-23T20:52:06.000Z",
+      "resumo": "Lula assinou o indulto de Natal, excluindo condenados por crimes hediondos, feminicídio e atentados contra o Estado, estabelecendo critérios para perdão ou redução de penas.",
+      "porQueImporta": "O indulto de Natal altera o sistema penal, afetando direitos de presos e a percepção de justiça no país.",
       "nota": 8
     },
     {
-      "titulo": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-      "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-23T17:22:47.000Z",
-      "resumo": "A bloqueio dos EUA reduziu quase todas as exportações de petróleo do Irã, limitando bilhões de dólares em vendas, embora o país ainda consiga exportar pequenas quantidades de produtos refinados.",
-      "porQueImporta": "A queda nas exportações de petróleo iraniano afeta preços globais e cadeias de abastecimento de energia.",
-      "nota": 8
+      "titulo": "Projeto de lei quer proibir carros chineses na Argentina",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-23T18:17:19.000Z",
+      "resumo": "Um projeto de lei no Congresso argentino propõe proibir a importação de veículos chineses por 10 anos, após desembarque de modelos Leapmotor em Santos.",
+      "porQueImporta": "A proibição de carros chineses na Argentina pode influenciar a cadeia de suprimentos e a concorrência no mercado automotivo brasileiro.",
+      "nota": 7
     }
   ]
 }

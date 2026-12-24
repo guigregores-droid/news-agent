@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 23/12/2026, 22:19 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 24/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. US-China trade truce extended by six months
+## 1. Conta de luz: Aneel mantém bandeira tarifária verde em janeiro
 
-O acordo de seis meses estende a trégua comercial entre os EUA e a China, evitando possíveis retaliações chinesas a novas restrições americanas sobre chips.
+A Aneel manteve a bandeira tarifária verde em janeiro de 2027, indicando que a conta de luz não terá aumento de tarifa devido à baixa produção de energia.
 
-**Por que importa:** A extensão da trégua comercial entre EUA e China pode influenciar tarifas, cadeias de suprimentos e investimentos globais.
+**Por que importa:** A bandeira tarifária verde reduz a conta de luz, impactando o orçamento das famílias e a competitividade das empresas.
 
-Nota 9/10 · BBC Business · 23/12/2026, 21:39 · [Ler matéria](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · G1 Economia · 23/12/2026, 20:21 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml)
 
-## 2. EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027
+## 2. Lula assina indulto de Natal e exclui condenados pelo 8 de Janeiro e por crimes hediondos
 
-EUA e China prorrogam a trégua comercial por mais seis meses, até julho de 2027, conforme acordo firmado entre Donald Trump e Xi Jinping.
+Lula assinou o indulto de Natal, excluindo condenados por crimes hediondos, feminicídio e atentados contra o Estado, estabelecendo critérios para perdão ou redução de penas.
 
-**Por que importa:** Reforça a estabilidade nas relações comerciais bilaterais, impactando mercados e empresas que dependem de ambos os países.
+**Por que importa:** O indulto de Natal altera o sistema penal, afetando direitos de presos e a percepção de justiça no país.
 
-Nota 8/10 · G1 Economia · 23/12/2026, 20:22 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml)
+Nota 8/10 · Exame · 23/12/2026, 17:52 · [Ler matéria](https://exame.com/brasil/lula-assina-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro-e-por-crimes-hediondos/)
 
-## 3. How the U.S. Blockade Has Crushed Iran’s Oil Exports
+## 3. Projeto de lei quer proibir carros chineses na Argentina
 
-A bloqueio dos EUA reduziu quase todas as exportações de petróleo do Irã, limitando bilhões de dólares em vendas, embora o país ainda consiga exportar pequenas quantidades de produtos refinados.
+Um projeto de lei no Congresso argentino propõe proibir a importação de veículos chineses por 10 anos, após desembarque de modelos Leapmotor em Santos.
 
-**Por que importa:** A queda nas exportações de petróleo iraniano afeta preços globais e cadeias de abastecimento de energia.
+**Por que importa:** A proibição de carros chineses na Argentina pode influenciar a cadeia de suprimentos e a concorrência no mercado automotivo brasileiro.
 
-Nota 8/10 · NYT Business · 23/12/2026, 14:22 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html)
+Nota 7/10 · G1 Economia · 23/12/2026, 15:17 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml)
