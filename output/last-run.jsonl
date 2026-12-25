@@ -1,3 +1,3 @@
-{"t":"2026-12-25T01:13:49.179Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-25T01:13:49.883Z","evento":"modelo","passo":1,"tokensEntrada":2627,"tokensSaida":433,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-25T01:13:49.886Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"O memorando de Trump pode restringir a transferência de profissionais qualificados para o exterior, afetando a mobilidade de talentos e a competitividade da","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-25T03:00:38.317Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-25T03:00:38.938Z","evento":"modelo","passo":1,"tokensEntrada":2644,"tokensSaida":306,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-25T03:00:38.941Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":10,\"nota\":9,\"porQueImporta\":\"O registro de um herbicida biológico pode reduzir custos e impactos ambientais na agricultura brasileira, afetando preços e produção.\",\"resumo\":\"O Ministér","ok":true,"tamanhoResultado":19}

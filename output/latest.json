@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-25T01:13:49.886Z",
+  "geradoEm": "2026-12-25T03:00:38.941Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
-      "url": "https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-24T21:30:00.000Z",
-      "resumo": "O presidente dos EUA assinou um memorando para impedir a transferência de empregos qualificados para o exterior, buscando limitar a saída de profissionais especializados do país.",
-      "porQueImporta": "O memorando de Trump pode restringir a transferência de profissionais qualificados para o exterior, afetando a mobilidade de talentos e a competitividade das empresas brasileiras que dependem de mão‑de‑obra especializada.",
+      "titulo": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-24T17:20:02.000Z",
+      "resumo": "O Ministério da Agricultura registrou, em 2026, o primeiro herbicida biológico do Brasil, um produto que combate plantas daninhas sem uso de químicos tradicionais.",
+      "porQueImporta": "O registro de um herbicida biológico pode reduzir custos e impactos ambientais na agricultura brasileira, afetando preços e produção.",
       "nota": 9
     },
     {
-      "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-24T18:12:14.000Z",
-      "resumo": "O ‘divórcio do século’ na Coreia do Sul terminou com um acordo de US$ 700 milhões entre o presidente da empresa Chey Tae‑won e sua ex‑esposa, encerrando uma batalha judicial que envolveu a maior empresa do país.",
-      "porQueImporta": "O acordo de US$ 700 milhões na Coreia do Sul demonstra o impacto de disputas familiares de alto nível em grandes conglomerados, influenciando o mercado de capitais e a percepção de risco corporativo na região.",
+      "titulo": "Trump volta a falar em ação militar contra Cuba e diz que decidirá em breve",
+      "url": "https://exame.com/mundo/trump-volta-a-falar-em-acao-militar-contra-cuba-e-diz-que-decidira-em-breve/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-24T17:01:14.000Z",
+      "resumo": "Trump voltou a falar em ação militar contra Cuba e afirmou que decidirá em breve, após o Pentágono confirmar exercícios militares no Caribe e Washington anunciar novas sanções contra Havana.",
+      "porQueImporta": "A declaração de Trump sobre ação militar contra Cuba pode influenciar sanções, relações internacionais e o mercado de commodities afetado pela política externa dos EUA.",
       "nota": 8
     },
     {
-      "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-24T15:52:38.000Z",
-      "resumo": "O Ministério do Desenvolvimento divulgou um novo calendário de pagamentos do Bolsa Família, com datas específicas para a transferência de recursos aos beneficiários, conforme portaria publicada no Diário Oficial.",
-      "porQueImporta": "O novo calendário de pagamentos do Bolsa Família altera as datas de recebimento de benefícios, impactando o fluxo de renda de milhões de famílias e a demanda por serviços financeiros no país.",
+      "titulo": "Giant airship company goes into administration",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-24T13:34:28.000Z",
+      "resumo": "Uma empresa de dirigíveis gigantescos entrou em administração, alegando incapacidade de garantir financiamento necessário para levar a produção ao mercado.",
+      "porQueImporta": "A falência de uma empresa de dirigíveis pode sinalizar dificuldades de financiamento em setores de transporte aéreo, impactando investidores e cadeias de suprimentos.",
       "nota": 7
     }
   ]
