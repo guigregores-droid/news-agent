@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-25T10:12:02.574Z",
+  "geradoEm": "2026-12-25T15:00:26.682Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
-      "url": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/",
+      "titulo": "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+      "url": "https://exame.com/mundo/trump-vai-sancionar-projeto-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-25T11:13:30.000Z",
+      "resumo": "O presidente Trump vai sancionar um projeto que restringe o acesso da China a chips de IA dos EUA, provocando reação de Pequim e possíveis retaliações.",
+      "porQueImporta": "A aprovação de um projeto que restringe o acesso da China a chips de IA dos EUA tem repercussões diretas na cadeia global de tecnologia e na economia americana.",
+      "nota": 10
+    },
+    {
+      "titulo": "Corinthians recebe aporte de R$ 40 mi da XP e quita parte de dívidas; débitos seguem",
+      "url": "https://www.infomoney.com.br/esportes/corinthians-xp-40-milhoes-pagamento-dividas/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-25T10:00:00.000Z",
-      "resumo": "A expectativa de que a Bolsa brasileira dependa mais do capital estrangeiro em 2027, devido a juros elevados, fuga de investidores locais e migração de recursos para o exterior, pode aumentar a volatilidade do Ibovespa.",
-      "porQueImporta": "Aumento da dependência de capital estrangeiro pode elevar a volatilidade do Ibovespa, afetando investidores e a economia brasileira.",
+      "publicadoEm": "2026-12-25T14:03:32.000Z",
+      "resumo": "O Corinthians recebeu um aporte de R$ 40 milhões da XP, proveniente do adiantamento de receitas de direitos de transmissão do Brasileirão, para quitar parte de suas dívidas.",
+      "porQueImporta": "O aporte de R$ 40 milhões ao Corinthians pode influenciar a saúde financeira de um clube de grande porte, afetando o mercado esportivo e investidores.",
       "nota": 9
     },
     {
-      "titulo": "Lula terá um Congresso mais à direita: quais os riscos para 2027?",
-      "url": "https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-25T10:00:00.000Z",
-      "resumo": "O quarto mandato de Lula pode ser marcado por embates com a oposição e dificuldade em aprovar propostas legislativas de interesse do governo, o que pode influenciar a política econômica e o ambiente de negócios.",
-      "porQueImporta": "Um Congresso mais à direita pode alterar a agenda fiscal e regulatória, impactando empresas e o mercado de capitais.",
-      "nota": 8
-    },
-    {
-      "titulo": "Novas restrições ao transporte de GNL russo no Ártico valem em 1º de janeiro",
-      "url": "https://www.infomoney.com.br/mundo/novas-restricoes-ao-transporte-de-gnl-russo-no-artico-valem-em-1o-de-janeiro/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-25T08:00:00.000Z",
-      "resumo": "Novas restrições ao transporte de GNL russo no Ártico, que entram em vigor em 1º de janeiro, proíbem portos europeus de prestar serviços à frota de navios Arc7, especializados no transporte de GNL.",
-      "porQueImporta": "Restrições ao transporte de GNL russo podem afetar preços de energia e cadeias de abastecimento globais, com repercussões na inflação e nos custos das empresas.",
+      "titulo": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-25T10:00:50.000Z",
+      "resumo": "O Qatar, que antes enviava a maior parte de seu gás natural por via marítima pelo Estreito de Hormuz, está agora comprando gás dos EUA, mudando sua estratégia de abastecimento.",
+      "porQueImporta": "A mudança na estratégia de exportação de gás do Qatar pode alterar o equilíbrio energético e os preços globais, impactando mercados e políticas energéticas.",
       "nota": 8
     }
   ]

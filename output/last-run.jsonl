@@ -1,3 +1,3 @@
-{"t":"2026-12-25T10:12:01.804Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-25T10:12:02.572Z","evento":"modelo","passo":1,"tokensEntrada":2700,"tokensSaida":400,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-25T10:12:02.574Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"Aumento da dependência de capital estrangeiro pode elevar a volatilidade do Ibovespa, afetando investidores e a economia brasileira.\",\"resumo\":\"A expectativ","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-25T15:00:26.072Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-25T15:00:26.680Z","evento":"modelo","passo":1,"tokensEntrada":2720,"tokensSaida":321,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-25T15:00:26.682Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"O aporte de R$ 40 milhões ao Corinthians pode influenciar a saúde financeira de um clube de grande porte, afetando o mercado esportivo e investidores.\",\"res","ok":true,"tamanhoResultado":19}
