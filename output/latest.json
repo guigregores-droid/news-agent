@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-25T03:00:38.941Z",
+  "geradoEm": "2026-12-25T09:00:30.132Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-24T17:20:02.000Z",
-      "resumo": "O Ministério da Agricultura registrou, em 2026, o primeiro herbicida biológico do Brasil, um produto que combate plantas daninhas sem uso de químicos tradicionais.",
-      "porQueImporta": "O registro de um herbicida biológico pode reduzir custos e impactos ambientais na agricultura brasileira, afetando preços e produção.",
+      "titulo": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-25T08:00:47.000Z",
+      "resumo": "O Reino Unido tem £27 bilhões em impostos corporativos, VAT e PAYE em atraso, indicando margens apertadas na arrecadação fiscal.",
+      "porQueImporta": "Impacto direto nas finanças públicas do Reino Unido, afetando políticas fiscais e serviços públicos.",
       "nota": 9
     },
     {
-      "titulo": "Trump volta a falar em ação militar contra Cuba e diz que decidirá em breve",
-      "url": "https://exame.com/mundo/trump-volta-a-falar-em-acao-militar-contra-cuba-e-diz-que-decidira-em-breve/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-24T17:01:14.000Z",
-      "resumo": "Trump voltou a falar em ação militar contra Cuba e afirmou que decidirá em breve, após o Pentágono confirmar exercícios militares no Caribe e Washington anunciar novas sanções contra Havana.",
-      "porQueImporta": "A declaração de Trump sobre ação militar contra Cuba pode influenciar sanções, relações internacionais e o mercado de commodities afetado pela política externa dos EUA.",
+      "titulo": "Empresas entram em 2027 com menos demanda, crédito caro e pressão sobre custos",
+      "url": "https://www.infomoney.com.br/business/empresas-entram-em-2027-com-menos-demanda-credito-caro-e-pressao-sobre-custos/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-25T08:00:00.000Z",
+      "resumo": "O Banco Central prevê crescimento de apenas 0,7% em 2027, com menor demanda, crédito caro e pressão sobre custos, afetando margens das empresas.",
+      "porQueImporta": "Previsão de crescimento econômico influencia decisões de investimento e políticas de crédito no Brasil.",
       "nota": 8
     },
     {
-      "titulo": "Giant airship company goes into administration",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Business",
-      "publicadoEm": "2026-12-24T13:34:28.000Z",
-      "resumo": "Uma empresa de dirigíveis gigantescos entrou em administração, alegando incapacidade de garantir financiamento necessário para levar a produção ao mercado.",
-      "porQueImporta": "A falência de uma empresa de dirigíveis pode sinalizar dificuldades de financiamento em setores de transporte aéreo, impactando investidores e cadeias de suprimentos.",
+      "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-25T03:00:00.000Z",
+      "resumo": "O Bolsa Família alterará o calendário de pagamento para 2027, passando a ser em quatro dias úteis, o que pode impactar o fluxo de caixa das famílias beneficiadas.",
+      "porQueImporta": "Mudança no calendário de pagamento afeta famílias de baixa renda e planejamento de despesas mensais.",
       "nota": 7
     }
   ]
