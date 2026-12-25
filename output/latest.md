@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 24/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 24/12/2026, 22:13 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Canadian banks seek to ease cash shortage concerns after cyber-attack warning
+## 1. Trump assina memorando para impedir a transferência de empregos qualificados
 
-Bancos canadenses alertam sobre escassez de caixa após ameaça de ataque cibernético, recomendando que os clientes mantenham dinheiro em espécie.
+O presidente dos EUA assinou um memorando para impedir a transferência de empregos qualificados para o exterior, buscando limitar a saída de profissionais especializados do país.
 
-**Por que importa:** Impacta a confiança dos consumidores e a liquidez do sistema bancário canadense.
+**Por que importa:** O memorando de Trump pode restringir a transferência de profissionais qualificados para o exterior, afetando a mobilidade de talentos e a competitividade das empresas brasileiras que dependem de mão‑de‑obra especializada.
 
-Nota 9/10 · BBC Business · 24/12/2026, 16:16 · [Ler matéria](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · InfoMoney · 24/12/2026, 18:30 · [Ler matéria](https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/)
 
-## 2. Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
+## 2. 'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões
 
-Imperial Brands, proprietária de Davidoff e Blu Vapes, planeja sair da Bolsa de Londres em aquisição de £30 bilhões, deixando o FTSE 100.
+O ‘divórcio do século’ na Coreia do Sul terminou com um acordo de US$ 700 milhões entre o presidente da empresa Chey Tae‑won e sua ex‑esposa, encerrando uma batalha judicial que envolveu a maior empresa do país.
 
-**Por que importa:** Mudança no índice FTSE 100 pode influenciar investidores e a percepção de valor das empresas britânicas.
+**Por que importa:** O acordo de US$ 700 milhões na Coreia do Sul demonstra o impacto de disputas familiares de alto nível em grandes conglomerados, influenciando o mercado de capitais e a percepção de risco corporativo na região.
 
-Nota 8/10 · BBC Business · 24/12/2026, 12:28 · [Ler matéria](https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss)
+Nota 8/10 · G1 Economia · 24/12/2026, 15:12 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml)
 
-## 3. SpaceX Says It Throttled Starlink in Ukraine Over Drone Use
+## 3. Governo divulga novo calendário de pagamento do Bolsa Família; veja datas
 
-SpaceX admitiu ter limitado o uso do Starlink na Ucrânia após descobrir que a rede estava sendo usada para lançar drones militares.
+O Ministério do Desenvolvimento divulgou um novo calendário de pagamentos do Bolsa Família, com datas específicas para a transferência de recursos aos beneficiários, conforme portaria publicada no Diário Oficial.
 
-**Por que importa:** Limita o acesso a internet de alta velocidade na Ucrânia, afetando operações militares e civis.
+**Por que importa:** O novo calendário de pagamentos do Bolsa Família altera as datas de recebimento de benefícios, impactando o fluxo de renda de milhões de famílias e a demanda por serviços financeiros no país.
 
-Nota 8/10 · NYT Business · 24/12/2026, 08:09 · [Ler matéria](https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html)
+Nota 7/10 · G1 Economia · 24/12/2026, 12:52 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml)

@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-25T01:13:49.886Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
+      "url": "https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-24T21:30:00.000Z",
+      "resumo": "O presidente dos EUA assinou um memorando para impedir a transferência de empregos qualificados para o exterior, buscando limitar a saída de profissionais especializados do país.",
+      "porQueImporta": "O memorando de Trump pode restringir a transferência de profissionais qualificados para o exterior, afetando a mobilidade de talentos e a competitividade das empresas brasileiras que dependem de mão‑de‑obra especializada.",
+      "nota": 9
+    },
+    {
+      "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-24T18:12:14.000Z",
+      "resumo": "O ‘divórcio do século’ na Coreia do Sul terminou com um acordo de US$ 700 milhões entre o presidente da empresa Chey Tae‑won e sua ex‑esposa, encerrando uma batalha judicial que envolveu a maior empresa do país.",
+      "porQueImporta": "O acordo de US$ 700 milhões na Coreia do Sul demonstra o impacto de disputas familiares de alto nível em grandes conglomerados, influenciando o mercado de capitais e a percepção de risco corporativo na região.",
+      "nota": 8
+    },
+    {
+      "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-24T15:52:38.000Z",
+      "resumo": "O Ministério do Desenvolvimento divulgou um novo calendário de pagamentos do Bolsa Família, com datas específicas para a transferência de recursos aos beneficiários, conforme portaria publicada no Diário Oficial.",
+      "porQueImporta": "O novo calendário de pagamentos do Bolsa Família altera as datas de recebimento de benefícios, impactando o fluxo de renda de milhões de famílias e a demanda por serviços financeiros no país.",
+      "nota": 7
+    }
+  ]
+}
