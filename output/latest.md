@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 25/12/2026, 17:29 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 25/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA
+## 1. Da energia limpa às emissões: 5 boas notícias para o clima em 2026
 
-O Ministério das Finanças da China anunciou planos de ampliar gastos públicos em 2027 para estimular consumo e investimento, enquanto enfrenta possíveis retaliações dos EUA sobre chips de IA.
+Os países ficaram aquém das expectativas em relação às ações climáticas, mas as emissões de CO₂ devem cair 0,4% em 2026, impulsionadas pela guerra no Irã e pela adoção de tecnologias mais limpas, com investimentos sustentáveis em alta.
 
-**Por que importa:** A expansão fiscal chinesa pode influenciar mercados globais e tensões comerciais com os EUA.
+**Por que importa:** Redução das emissões de carbono e aumento de investimentos em energia limpa afetam mercados de energia e políticas ambientais globais.
 
-Nota 9/10 · InfoMoney · 25/12/2026, 15:55 · [Ler matéria](https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/)
+Nota 9/10 · InfoMoney · 25/12/2026, 17:47 · [Ler matéria](https://www.infomoney.com.br/mundo/cinco-boas-noticias-clima-2026-energia-limpa-emissoes/)
 
-## 2. Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida
+## 2. Rússia reabre ponte da Crimeia para carros durante trégua de Natal
 
-Trump implementou uma tarifa sobre carvão antracitoso que entra em vigor em janeiro de 2027, atingindo Peru e China, e prevê tratamento diferenciado para outros parceiros comerciais.
+A ponte da Crimeia foi reaberta parcialmente para carros durante a trégua de Natal, permitindo a retomada parcial do tráfego, embora restrições ainda comprometam o transporte e a logística da região.
 
-**Por que importa:** A nova tarifa de carvão afeta cadeias de produção de aço, impactando preços e competitividade global.
+**Por que importa:** A reabertura parcial da ponte da Crimeia influencia o transporte e a logística na região, impactando cadeias de suprimentos e relações geopolíticas.
 
-Nota 8/10 · InfoMoney · 25/12/2026, 15:10 · [Ler matéria](https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/)
+Nota 8/10 · InfoMoney · 25/12/2026, 17:07 · [Ler matéria](https://www.infomoney.com.br/mundo/russia-reabre-ponte-crimeia-carros-tregua-natal/)
 
-## 3. Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.
+## 3. Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha
 
-A Rússia intensifica ameaças à Europa após ataques em Alemanha e Bósnia, gerando preocupações sobre energia, defesa e transporte que afetam empresas e investidores.
+A pesquisa da Datafolha mostra que apenas 20% dos brasileiros aprovam a atuação do Congresso, com 32% avaliando os parlamentares como ruim ou péssimo, indicando descontentamento político.
 
-**Por que importa:** Aumento das ameaças russas pode afetar segurança energética e infraestrutura europeia, com repercussões econômicas.
+**Por que importa:** A baixa aprovação do Congresso reflete descontentamento político que pode influenciar decisões legislativas e políticas econômicas no Brasil.
 
-Nota 8/10 · NYT Business · 25/12/2026, 07:00 · [Ler matéria](https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html)
+Nota 7/10 · Exame · 25/12/2026, 11:59 · [Ler matéria](https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/)

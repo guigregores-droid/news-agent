@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-25T21:00:47.781Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Da energia limpa às emissões: 5 boas notícias para o clima em 2026",
+      "url": "https://www.infomoney.com.br/mundo/cinco-boas-noticias-clima-2026-energia-limpa-emissoes/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-25T20:47:00.000Z",
+      "resumo": "Os países ficaram aquém das expectativas em relação às ações climáticas, mas as emissões de CO₂ devem cair 0,4% em 2026, impulsionadas pela guerra no Irã e pela adoção de tecnologias mais limpas, com investimentos sustentáveis em alta.",
+      "porQueImporta": "Redução das emissões de carbono e aumento de investimentos em energia limpa afetam mercados de energia e políticas ambientais globais.",
+      "nota": 9
+    },
+    {
+      "titulo": "Rússia reabre ponte da Crimeia para carros durante trégua de Natal",
+      "url": "https://www.infomoney.com.br/mundo/russia-reabre-ponte-crimeia-carros-tregua-natal/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-25T20:07:00.000Z",
+      "resumo": "A ponte da Crimeia foi reaberta parcialmente para carros durante a trégua de Natal, permitindo a retomada parcial do tráfego, embora restrições ainda comprometam o transporte e a logística da região.",
+      "porQueImporta": "A reabertura parcial da ponte da Crimeia influencia o transporte e a logística na região, impactando cadeias de suprimentos e relações geopolíticas.",
+      "nota": 8
+    },
+    {
+      "titulo": "Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha",
+      "url": "https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-25T14:59:05.000Z",
+      "resumo": "A pesquisa da Datafolha mostra que apenas 20% dos brasileiros aprovam a atuação do Congresso, com 32% avaliando os parlamentares como ruim ou péssimo, indicando descontentamento político.",
+      "porQueImporta": "A baixa aprovação do Congresso reflete descontentamento político que pode influenciar decisões legislativas e políticas econômicas no Brasil.",
+      "nota": 7
+    }
+  ]
+}
