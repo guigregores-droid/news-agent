@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 25/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 25/12/2026, 07:12 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. HMRC was owed £27bn in overdue tax this autumn amid economic squeeze
+## 1. Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos
 
-O Reino Unido tem £27 bilhões em impostos corporativos, VAT e PAYE em atraso, indicando margens apertadas na arrecadação fiscal.
+A expectativa de que a Bolsa brasileira dependa mais do capital estrangeiro em 2027, devido a juros elevados, fuga de investidores locais e migração de recursos para o exterior, pode aumentar a volatilidade do Ibovespa.
 
-**Por que importa:** Impacto direto nas finanças públicas do Reino Unido, afetando políticas fiscais e serviços públicos.
+**Por que importa:** Aumento da dependência de capital estrangeiro pode elevar a volatilidade do Ibovespa, afetando investidores e a economia brasileira.
 
-Nota 9/10 · The Guardian Business · 25/12/2026, 05:00 · [Ler matéria](https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye)
+Nota 9/10 · InfoMoney · 25/12/2026, 07:00 · [Ler matéria](https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/)
 
-## 2. Empresas entram em 2027 com menos demanda, crédito caro e pressão sobre custos
+## 2. Lula terá um Congresso mais à direita: quais os riscos para 2027?
 
-O Banco Central prevê crescimento de apenas 0,7% em 2027, com menor demanda, crédito caro e pressão sobre custos, afetando margens das empresas.
+O quarto mandato de Lula pode ser marcado por embates com a oposição e dificuldade em aprovar propostas legislativas de interesse do governo, o que pode influenciar a política econômica e o ambiente de negócios.
 
-**Por que importa:** Previsão de crescimento econômico influencia decisões de investimento e políticas de crédito no Brasil.
+**Por que importa:** Um Congresso mais à direita pode alterar a agenda fiscal e regulatória, impactando empresas e o mercado de capitais.
 
-Nota 8/10 · InfoMoney · 25/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/empresas-entram-em-2027-com-menos-demanda-credito-caro-e-pressao-sobre-custos/)
+Nota 8/10 · InfoMoney · 25/12/2026, 07:00 · [Ler matéria](https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/)
 
-## 3. Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda
+## 3. Novas restrições ao transporte de GNL russo no Ártico valem em 1º de janeiro
 
-O Bolsa Família alterará o calendário de pagamento para 2027, passando a ser em quatro dias úteis, o que pode impactar o fluxo de caixa das famílias beneficiadas.
+Novas restrições ao transporte de GNL russo no Ártico, que entram em vigor em 1º de janeiro, proíbem portos europeus de prestar serviços à frota de navios Arc7, especializados no transporte de GNL.
 
-**Por que importa:** Mudança no calendário de pagamento afeta famílias de baixa renda e planejamento de despesas mensais.
+**Por que importa:** Restrições ao transporte de GNL russo podem afetar preços de energia e cadeias de abastecimento globais, com repercussões na inflação e nos custos das empresas.
 
-Nota 7/10 · G1 Economia · 25/12/2026, 00:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml)
+Nota 8/10 · InfoMoney · 25/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/mundo/novas-restricoes-ao-transporte-de-gnl-russo-no-artico-valem-em-1o-de-janeiro/)

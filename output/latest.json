@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-25T09:00:30.132Z",
+  "geradoEm": "2026-12-25T10:12:02.574Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-25T08:00:47.000Z",
-      "resumo": "O Reino Unido tem £27 bilhões em impostos corporativos, VAT e PAYE em atraso, indicando margens apertadas na arrecadação fiscal.",
-      "porQueImporta": "Impacto direto nas finanças públicas do Reino Unido, afetando políticas fiscais e serviços públicos.",
+      "titulo": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
+      "url": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-25T10:00:00.000Z",
+      "resumo": "A expectativa de que a Bolsa brasileira dependa mais do capital estrangeiro em 2027, devido a juros elevados, fuga de investidores locais e migração de recursos para o exterior, pode aumentar a volatilidade do Ibovespa.",
+      "porQueImporta": "Aumento da dependência de capital estrangeiro pode elevar a volatilidade do Ibovespa, afetando investidores e a economia brasileira.",
       "nota": 9
     },
     {
-      "titulo": "Empresas entram em 2027 com menos demanda, crédito caro e pressão sobre custos",
-      "url": "https://www.infomoney.com.br/business/empresas-entram-em-2027-com-menos-demanda-credito-caro-e-pressao-sobre-custos/",
+      "titulo": "Lula terá um Congresso mais à direita: quais os riscos para 2027?",
+      "url": "https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-25T08:00:00.000Z",
-      "resumo": "O Banco Central prevê crescimento de apenas 0,7% em 2027, com menor demanda, crédito caro e pressão sobre custos, afetando margens das empresas.",
-      "porQueImporta": "Previsão de crescimento econômico influencia decisões de investimento e políticas de crédito no Brasil.",
+      "publicadoEm": "2026-12-25T10:00:00.000Z",
+      "resumo": "O quarto mandato de Lula pode ser marcado por embates com a oposição e dificuldade em aprovar propostas legislativas de interesse do governo, o que pode influenciar a política econômica e o ambiente de negócios.",
+      "porQueImporta": "Um Congresso mais à direita pode alterar a agenda fiscal e regulatória, impactando empresas e o mercado de capitais.",
       "nota": 8
     },
     {
-      "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-25T03:00:00.000Z",
-      "resumo": "O Bolsa Família alterará o calendário de pagamento para 2027, passando a ser em quatro dias úteis, o que pode impactar o fluxo de caixa das famílias beneficiadas.",
-      "porQueImporta": "Mudança no calendário de pagamento afeta famílias de baixa renda e planejamento de despesas mensais.",
-      "nota": 7
+      "titulo": "Novas restrições ao transporte de GNL russo no Ártico valem em 1º de janeiro",
+      "url": "https://www.infomoney.com.br/mundo/novas-restricoes-ao-transporte-de-gnl-russo-no-artico-valem-em-1o-de-janeiro/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-25T08:00:00.000Z",
+      "resumo": "Novas restrições ao transporte de GNL russo no Ártico, que entram em vigor em 1º de janeiro, proíbem portos europeus de prestar serviços à frota de navios Arc7, especializados no transporte de GNL.",
+      "porQueImporta": "Restrições ao transporte de GNL russo podem afetar preços de energia e cadeias de abastecimento globais, com repercussões na inflação e nos custos das empresas.",
+      "nota": 8
     }
   ]
 }
