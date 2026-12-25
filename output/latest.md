@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 25/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 25/12/2026, 17:29 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA
+## 1. China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA
 
-O presidente Trump vai sancionar um projeto que restringe o acesso da China a chips de IA dos EUA, provocando reação de Pequim e possíveis retaliações.
+O Ministério das Finanças da China anunciou planos de ampliar gastos públicos em 2027 para estimular consumo e investimento, enquanto enfrenta possíveis retaliações dos EUA sobre chips de IA.
 
-**Por que importa:** A aprovação de um projeto que restringe o acesso da China a chips de IA dos EUA tem repercussões diretas na cadeia global de tecnologia e na economia americana.
+**Por que importa:** A expansão fiscal chinesa pode influenciar mercados globais e tensões comerciais com os EUA.
 
-Nota 10/10 · Exame · 25/12/2026, 08:13 · [Ler matéria](https://exame.com/mundo/trump-vai-sancionar-projeto-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/)
+Nota 9/10 · InfoMoney · 25/12/2026, 15:55 · [Ler matéria](https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/)
 
-## 2. Corinthians recebe aporte de R$ 40 mi da XP e quita parte de dívidas; débitos seguem
+## 2. Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida
 
-O Corinthians recebeu um aporte de R$ 40 milhões da XP, proveniente do adiantamento de receitas de direitos de transmissão do Brasileirão, para quitar parte de suas dívidas.
+Trump implementou uma tarifa sobre carvão antracitoso que entra em vigor em janeiro de 2027, atingindo Peru e China, e prevê tratamento diferenciado para outros parceiros comerciais.
 
-**Por que importa:** O aporte de R$ 40 milhões ao Corinthians pode influenciar a saúde financeira de um clube de grande porte, afetando o mercado esportivo e investidores.
+**Por que importa:** A nova tarifa de carvão afeta cadeias de produção de aço, impactando preços e competitividade global.
 
-Nota 9/10 · InfoMoney · 25/12/2026, 11:03 · [Ler matéria](https://www.infomoney.com.br/esportes/corinthians-xp-40-milhoes-pagamento-dividas/)
+Nota 8/10 · InfoMoney · 25/12/2026, 15:10 · [Ler matéria](https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/)
 
-## 3. Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America
+## 3. Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.
 
-O Qatar, que antes enviava a maior parte de seu gás natural por via marítima pelo Estreito de Hormuz, está agora comprando gás dos EUA, mudando sua estratégia de abastecimento.
+A Rússia intensifica ameaças à Europa após ataques em Alemanha e Bósnia, gerando preocupações sobre energia, defesa e transporte que afetam empresas e investidores.
 
-**Por que importa:** A mudança na estratégia de exportação de gás do Qatar pode alterar o equilíbrio energético e os preços globais, impactando mercados e políticas energéticas.
+**Por que importa:** Aumento das ameaças russas pode afetar segurança energética e infraestrutura europeia, com repercussões econômicas.
 
-Nota 8/10 · NYT Business · 25/12/2026, 07:00 · [Ler matéria](https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html)
+Nota 8/10 · NYT Business · 25/12/2026, 07:00 · [Ler matéria](https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html)

@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-25T15:00:26.682Z",
+  "geradoEm": "2026-12-25T20:29:29.040Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
-      "url": "https://exame.com/mundo/trump-vai-sancionar-projeto-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-25T11:13:30.000Z",
-      "resumo": "O presidente Trump vai sancionar um projeto que restringe o acesso da China a chips de IA dos EUA, provocando reação de Pequim e possíveis retaliações.",
-      "porQueImporta": "A aprovação de um projeto que restringe o acesso da China a chips de IA dos EUA tem repercussões diretas na cadeia global de tecnologia e na economia americana.",
-      "nota": 10
-    },
-    {
-      "titulo": "Corinthians recebe aporte de R$ 40 mi da XP e quita parte de dívidas; débitos seguem",
-      "url": "https://www.infomoney.com.br/esportes/corinthians-xp-40-milhoes-pagamento-dividas/",
+      "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
+      "url": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-25T14:03:32.000Z",
-      "resumo": "O Corinthians recebeu um aporte de R$ 40 milhões da XP, proveniente do adiantamento de receitas de direitos de transmissão do Brasileirão, para quitar parte de suas dívidas.",
-      "porQueImporta": "O aporte de R$ 40 milhões ao Corinthians pode influenciar a saúde financeira de um clube de grande porte, afetando o mercado esportivo e investidores.",
+      "publicadoEm": "2026-12-25T18:55:10.000Z",
+      "resumo": "O Ministério das Finanças da China anunciou planos de ampliar gastos públicos em 2027 para estimular consumo e investimento, enquanto enfrenta possíveis retaliações dos EUA sobre chips de IA.",
+      "porQueImporta": "A expansão fiscal chinesa pode influenciar mercados globais e tensões comerciais com os EUA.",
       "nota": 9
     },
     {
-      "titulo": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "titulo": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
+      "url": "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-25T18:10:00.000Z",
+      "resumo": "Trump implementou uma tarifa sobre carvão antracitoso que entra em vigor em janeiro de 2027, atingindo Peru e China, e prevê tratamento diferenciado para outros parceiros comerciais.",
+      "porQueImporta": "A nova tarifa de carvão afeta cadeias de produção de aço, impactando preços e competitividade global.",
+      "nota": 8
+    },
+    {
+      "titulo": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
       "fonte": "NYT Business",
-      "publicadoEm": "2026-12-25T10:00:50.000Z",
-      "resumo": "O Qatar, que antes enviava a maior parte de seu gás natural por via marítima pelo Estreito de Hormuz, está agora comprando gás dos EUA, mudando sua estratégia de abastecimento.",
-      "porQueImporta": "A mudança na estratégia de exportação de gás do Qatar pode alterar o equilíbrio energético e os preços globais, impactando mercados e políticas energéticas.",
+      "publicadoEm": "2026-12-25T10:00:54.000Z",
+      "resumo": "A Rússia intensifica ameaças à Europa após ataques em Alemanha e Bósnia, gerando preocupações sobre energia, defesa e transporte que afetam empresas e investidores.",
+      "porQueImporta": "Aumento das ameaças russas pode afetar segurança energética e infraestrutura europeia, com repercussões econômicas.",
       "nota": 8
     }
   ]
