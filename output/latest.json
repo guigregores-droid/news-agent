@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-26T03:00:40.712Z",
+  "geradoEm": "2026-12-26T09:00:38.502Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
-      "url": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-25T19:15:00.000Z",
-      "resumo": "O presidente do STF, Edson Fachin, analisará o pedido da PGR para afastar o ministro André Mendonça da relatoria do caso Master, que envolve investigações de corrupção contra ministros e políticos.",
-      "porQueImporta": "A decisão sobre a relatoria do caso Master pode afetar a continuidade das investigações de corrupção envolvendo altos funcionários do governo, impactando a confiança nas instituições.",
+      "titulo": "EUA e China conseguirão manter sua frágil trégua em 2027?",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-26T05:00:01.000Z",
+      "resumo": "Em 2026, Trump adotou tom mais moderado em relação à China, evitando guerra comercial e mantendo tarifas e controle de chips.",
+      "porQueImporta": "A mudança na postura dos EUA pode reduzir tensões comerciais e afetar cadeias de produção globais.",
       "nota": 9
     },
     {
-      "titulo": "Ataque cibernético com suspeita de uso de IA pode expor dados de 860 mil viajantes na Coreia do Sul",
-      "url": "https://exame.com/mundo/ataque-cibernetico-com-suspeita-de-uso-de-ia-pode-expor-dados-de-860-mil-viajantes-na-coreia-do-sul/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-25T17:30:51.000Z",
-      "resumo": "Um ataque cibernético com suspeita de uso de IA expôs dados de 860 mil viajantes na Coreia do Sul, incluindo nomes, datas de nascimento e parte dos números de passaporte, após acesso suspeito ao sistema de declaração alfandegária.",
-      "porQueImporta": "Um ataque cibernético que expôs dados de 860 mil viajantes pode comprometer a segurança de informações pessoais e afetar a confiança nas operações alfandegárias e de viagem no país.",
+      "titulo": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
+      "url": "https://www.infomoney.com.br/onde-investir/cdb-de-100-do-cdi-vale-a-pena-em-2027-com-ir-nas-letras-papel-ganha-forca/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T08:00:00.000Z",
+      "resumo": "CDB de 100% do CDI pode render 11% líquido em um ano, com IR; analistas avaliam se vale trocar por banco médio ou aceitar menos que o CDI.",
+      "porQueImporta": "Investidores brasileiros precisam saber se o CDB 100% do CDI ainda oferece bom retorno frente ao IR e ao mercado bancário.",
       "nota": 8
     },
     {
-      "titulo": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-25T08:00:47.000Z",
-      "resumo": "O governo italiano planeja um imposto de saída para pessoas ricas, buscando reduzir a posição do país como paraíso fiscal, o que pode ter repercussões na atração de capitais estrangeiros e na política fiscal europeia.",
-      "porQueImporta": "A proposta de imposto de saída para os super‑ricos pode alterar a competitividade do Brasil como paraíso fiscal e influenciar decisões de investimento de capitais estrangeiros.",
-      "nota": 8
+      "titulo": "Fim da escala 6×1 e pejotização devem marcar agenda trabalhista de 2027",
+      "url": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T08:00:00.000Z",
+      "resumo": "Fim da escala 6×1 e aumento da pejotização devem marcar agenda trabalhista de 2027, pressionando custos e ampliando disputas na Justiça do Trabalho.",
+      "porQueImporta": "Mudanças na jornada e na pejotização impactam custos e disputas trabalhistas, afetando empresas e trabalhadores.",
+      "nota": 7
     }
   ]
 }
