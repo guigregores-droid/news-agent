@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-26T19:22:22.249Z",
+  "geradoEm": "2026-12-26T21:00:27.979Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
-      "url": "https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/",
+      "titulo": "Lula retorna a Davos após 20 anos para defender multilateralismo",
+      "url": "https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-26T19:06:17.000Z",
-      "resumo": "Kassab, presidente do PSD, foi anunciado como novo ministro das Cidades, assumindo responsabilidade por políticas de habitação, saneamento e mobilidade urbana.",
-      "porQueImporta": "A nomeação de Kassab ao Ministério das Cidades pode influenciar políticas públicas de infraestrutura urbana, afetando investimentos e empregos.",
+      "publicadoEm": "2026-12-26T20:04:44.000Z",
+      "resumo": "O presidente Lula retornará a Davos após 20 anos para defender multilateralismo, discutir efeitos da guerra e planejar crescimento econômico, visando elevar investimento a 21% do PIB.",
+      "porQueImporta": "A participação de Lula em Davos sinaliza foco na política econômica e multilateralismo, afetando decisões globais e o cenário brasileiro.",
       "nota": 9
     },
     {
-      "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro. Veja quem tem direito",
-      "url": "https://exame.com/invest/minhas-financas/salario-paternidade-2027-quem-tem-direito/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-26T14:39:26.000Z",
-      "resumo": "A partir de 1º de janeiro, MEIs, autônomos e desempregados com cobertura do INSS poderão solicitar o salário-paternidade, que cobrirá dez dias de afastamento.",
-      "porQueImporta": "O novo salário-paternidade amplia benefícios sociais, impactando a renda de famílias e a dinâmica de mercado de trabalho.",
+      "titulo": "Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores",
+      "url": "https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T19:33:46.000Z",
+      "resumo": "O Rio Paraguai atingiu nível histórico de 9,09 metros, provocando enchente e desalojo de moradores em Assunção, com o país declarando estado de desastre climático.",
+      "porQueImporta": "A enchente causada pelo Rio Paraguai pode impactar a economia regional e a segurança de milhares de moradores, exigindo respostas governamentais e de infraestrutura.",
       "nota": 8
     },
     {
-      "titulo": "Mega da Virada: prêmio de R$ 1 bilhão pode colocar vencedor entre os mais ricos do Brasil",
-      "url": "https://exame.com/invest/minhas-financas/mega-da-virada-2026-premio-bilionarios-forbes/",
+      "titulo": "A Amazon tem satélites de sobra e foguetes de menos para enfrentar a Starlink",
+      "url": "https://exame.com/tecnologia/amazon-leo-starlink-satelites-bezos-musk/",
       "fonte": "Exame",
-      "publicadoEm": "2026-12-26T14:53:55.000Z",
-      "resumo": "O Mega da Virada oferece um prêmio de R$ 1 bilhão, podendo colocar o vencedor entre os mais ricos do Brasil, com 14 nomes na última posição da lista Forbes.",
-      "porQueImporta": "O prêmio de R$ 1 bilhão pode alterar a composição da lista Forbes, refletindo oportunidades de investimento e mobilidade social no Brasil.",
+      "publicadoEm": "2026-12-26T15:44:46.000Z",
+      "resumo": "A Amazon já fabricou mais de 1.000 satélites, com 452 em órbita, mas tem menos foguetes, pois um em cada cinco chegou ao espaço a bordo de foguete da SpaceX.",
+      "porQueImporta": "A capacidade de lançamento de satélites da Amazon reflete avanços tecnológicos e competitividade no setor aeroespacial, influenciando mercados de telecomunicações e defesa.",
       "nota": 7
     }
   ]

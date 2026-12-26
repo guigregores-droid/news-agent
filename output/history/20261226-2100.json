@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-26T21:00:27.979Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Lula retorna a Davos após 20 anos para defender multilateralismo",
+      "url": "https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T20:04:44.000Z",
+      "resumo": "O presidente Lula retornará a Davos após 20 anos para defender multilateralismo, discutir efeitos da guerra e planejar crescimento econômico, visando elevar investimento a 21% do PIB.",
+      "porQueImporta": "A participação de Lula em Davos sinaliza foco na política econômica e multilateralismo, afetando decisões globais e o cenário brasileiro.",
+      "nota": 9
+    },
+    {
+      "titulo": "Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores",
+      "url": "https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T19:33:46.000Z",
+      "resumo": "O Rio Paraguai atingiu nível histórico de 9,09 metros, provocando enchente e desalojo de moradores em Assunção, com o país declarando estado de desastre climático.",
+      "porQueImporta": "A enchente causada pelo Rio Paraguai pode impactar a economia regional e a segurança de milhares de moradores, exigindo respostas governamentais e de infraestrutura.",
+      "nota": 8
+    },
+    {
+      "titulo": "A Amazon tem satélites de sobra e foguetes de menos para enfrentar a Starlink",
+      "url": "https://exame.com/tecnologia/amazon-leo-starlink-satelites-bezos-musk/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-26T15:44:46.000Z",
+      "resumo": "A Amazon já fabricou mais de 1.000 satélites, com 452 em órbita, mas tem menos foguetes, pois um em cada cinco chegou ao espaço a bordo de foguete da SpaceX.",
+      "porQueImporta": "A capacidade de lançamento de satélites da Amazon reflete avanços tecnológicos e competitividade no setor aeroespacial, influenciando mercados de telecomunicações e defesa.",
+      "nota": 7
+    }
+  ]
+}
