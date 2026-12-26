@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 25/12/2026, 22:02 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 26/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. China warns of global economic chaos over US chip law
+## 1. Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria
 
-China alerta que a nova lei americana de controle de exportação de chips causará “massive disruption and chaos” nas cadeias de suprimentos internacionais, e o presidente Trump reconheceu que a lei pode “provavelmente causar uma guerra comercial em grande escala.”
+O presidente do STF, Edson Fachin, analisará o pedido da PGR para afastar o ministro André Mendonça da relatoria do caso Master, que envolve investigações de corrupção contra ministros e políticos.
 
-**Por que importa:** A legislação de chips dos EUA pode desencadear guerra comercial e afetar cadeias globais, impactando preços e disponibilidade de tecnologia no Brasil.
+**Por que importa:** A decisão sobre a relatoria do caso Master pode afetar a continuidade das investigações de corrupção envolvendo altos funcionários do governo, impactando a confiança nas instituições.
 
-Nota 9/10 · BBC Business · 25/12/2026, 11:01 · [Ler matéria](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · InfoMoney · 25/12/2026, 16:15 · [Ler matéria](https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/)
 
-## 2. Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes
+## 2. Ataque cibernético com suspeita de uso de IA pode expor dados de 860 mil viajantes na Coreia do Sul
 
-A Coreia do Sul investiga o uso de IA em um ataque que expôs dados pessoais de 860 mil viajantes no sistema de declarações alfandegárias, incluindo nomes, datas de nascimento e partes de passaportes.
+Um ataque cibernético com suspeita de uso de IA expôs dados de 860 mil viajantes na Coreia do Sul, incluindo nomes, datas de nascimento e parte dos números de passaporte, após acesso suspeito ao sistema de declaração alfandegária.
 
-**Por que importa:** Vazamento de dados de 860 mil viajantes pode comprometer a segurança e confiança nas operações de fronteira sul-coreanas, com repercussões econômicas e de imagem.
+**Por que importa:** Um ataque cibernético que expôs dados de 860 mil viajantes pode comprometer a segurança de informações pessoais e afetar a confiança nas operações alfandegárias e de viagem no país.
 
-Nota 8/10 · InfoMoney · 25/12/2026, 16:47 · [Ler matéria](https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/)
+Nota 8/10 · Exame · 25/12/2026, 14:30 · [Ler matéria](https://exame.com/mundo/ataque-cibernetico-com-suspeita-de-uso-de-ia-pode-expor-dados-de-860-mil-viajantes-na-coreia-do-sul/)
 
-## 3. Após recorde de calor em SP, Sabesp faz apelo por economia de água
+## 3. Could an exit tax end Italy’s position as a haven for the super-rich?
 
-Após o recorde de 36,9°C em São Paulo, a Sabesp pediu economia de água, pois o calor intenso eleva a demanda e pode sobrecarregar o sistema de abastecimento.
+O governo italiano planeja um imposto de saída para pessoas ricas, buscando reduzir a posição do país como paraíso fiscal, o que pode ter repercussões na atração de capitais estrangeiros e na política fiscal europeia.
 
-**Por que importa:** O recorde de calor em São Paulo aumenta a demanda por água, pressionando a Sabesp e afetando custos e serviços para consumidores e empresas.
+**Por que importa:** A proposta de imposto de saída para os super‑ricos pode alterar a competitividade do Brasil como paraíso fiscal e influenciar decisões de investimento de capitais estrangeiros.
 
-Nota 7/10 · Exame · 25/12/2026, 11:26 · [Ler matéria](https://exame.com/brasil/apos-recorde-de-calor-em-sp-sabesp-faz-apelo-por-economia-de-agua/)
+Nota 8/10 · The Guardian Business · 25/12/2026, 05:00 · [Ler matéria](https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni)
