@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 26/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 26/12/2026, 06:42 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. EUA e China conseguirão manter sua frágil trégua em 2027?
+## 1. R$ 114 bilhões em concessões: os maiores leilões de infraestrutura de 2026
 
-Em 2026, Trump adotou tom mais moderado em relação à China, evitando guerra comercial e mantendo tarifas e controle de chips.
+R$114 bilhões em concessões foram leiloados em 2026, com projetos somando mais de R$90 bilhões em investimentos e custos operacionais previstos; concessões rodoviárias ocupam seis das dez posições do ranking.
 
-**Por que importa:** A mudança na postura dos EUA pode reduzir tensões comerciais e afetar cadeias de produção globais.
+**Por que importa:** Os leilões de infraestrutura de 2026 representam um grande volume de investimento público, afetando setores como transporte e energia.
 
-Nota 9/10 · G1 Economia · 26/12/2026, 02:00 · [Ler matéria](https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml)
+Nota 9/10 · Exame · 26/12/2026, 03:00 · [Ler matéria](https://exame.com/brasil/infraestrutura/r-114-bilhoes-em-concessoes-os-maiores-leiloes-de-infraestrutura-de-2026/)
 
-## 2. CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força
+## 2. Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos
 
-CDB de 100% do CDI pode render 11% líquido em um ano, com IR; analistas avaliam se vale trocar por banco médio ou aceitar menos que o CDI.
+Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos. Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro.
 
-**Por que importa:** Investidores brasileiros precisam saber se o CDB 100% do CDI ainda oferece bom retorno frente ao IR e ao mercado bancário.
+**Por que importa:** O cenário de juros altos e estoque recorde de imóveis influencia decisões de compra e financiamento no Brasil.
 
-Nota 8/10 · InfoMoney · 26/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/cdb-de-100-do-cdi-vale-a-pena-em-2027-com-ir-nas-letras-papel-ganha-forca/)
+Nota 8/10 · InfoMoney · 26/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/)
 
-## 3. Fim da escala 6×1 e pejotização devem marcar agenda trabalhista de 2027
+## 3. Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027
 
-Fim da escala 6×1 e aumento da pejotização devem marcar agenda trabalhista de 2027, pressionando custos e ampliando disputas na Justiça do Trabalho.
+Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027: Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion.
 
-**Por que importa:** Mudanças na jornada e na pejotização impactam custos e disputas trabalhistas, afetando empresas e trabalhadores.
+**Por que importa:** A divisão do mercado imobiliário britânico pode indicar tendências de valorização e risco para investidores globais.
 
-Nota 7/10 · InfoMoney · 26/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/)
+Nota 8/10 · The Guardian Business · 25/12/2026, 10:00 · [Ler matéria](https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027)
