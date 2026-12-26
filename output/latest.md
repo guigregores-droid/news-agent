@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 26/12/2026, 06:42 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 26/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. R$ 114 bilhões em concessões: os maiores leilões de infraestrutura de 2026
+## 1. Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master
 
-R$114 bilhões em concessões foram leiloados em 2026, com projetos somando mais de R$90 bilhões em investimentos e custos operacionais previstos; concessões rodoviárias ocupam seis das dez posições do ranking.
+O ministro Edson Fachin deu prazo para que o ministro Mendonça se manifeste sobre o pedido da PGR para tirá-lo do caso Master, envolvendo questões de responsabilidade e transparência no poder judiciário.
 
-**Por que importa:** Os leilões de infraestrutura de 2026 representam um grande volume de investimento público, afetando setores como transporte e energia.
+**Por que importa:** Decisões judiciais de ministros do STF podem influenciar a estabilidade política e a confiança dos investidores no Brasil.
 
-Nota 9/10 · Exame · 26/12/2026, 03:00 · [Ler matéria](https://exame.com/brasil/infraestrutura/r-114-bilhoes-em-concessoes-os-maiores-leiloes-de-infraestrutura-de-2026/)
+Nota 9/10 · G1 Economia · 26/12/2026, 11:06 · [Ler matéria](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml)
 
-## 2. Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos
+## 2. 'Vou anunciar novos ministros só no final do ano', diz Lula em live
 
-Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos. Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro.
+O presidente Lula afirmou que anunciará novos ministros apenas no final do ano, indicando que os demais nomes serão divulgados em 31 de dezembro ou 1º de janeiro.
 
-**Por que importa:** O cenário de juros altos e estoque recorde de imóveis influencia decisões de compra e financiamento no Brasil.
+**Por que importa:** Anúncio de novos ministros afeta a composição do governo e pode alterar políticas públicas e decisões econômicas.
 
-Nota 8/10 · InfoMoney · 26/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/)
+Nota 8/10 · Exame · 26/12/2026, 08:53 · [Ler matéria](https://exame.com/brasil/vou-anunciar-novos-ministros-so-no-final-do-ano-diz-lula-em-live/)
 
-## 3. Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027
+## 3. Como o calor extremo afeta a saúde dos trabalhadores e a economia
 
-Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027: Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion.
+Conforme dados de 2024, o calor extremo já ultrapassou 40°C em várias cidades brasileiras, afetando a saúde dos trabalhadores e gerando impactos econômicos significativos.
 
-**Por que importa:** A divisão do mercado imobiliário britânico pode indicar tendências de valorização e risco para investidores globais.
+**Por que importa:** O calor extremo impacta a produtividade, a saúde dos trabalhadores e pode gerar custos adicionais para empresas e o Estado.
 
-Nota 8/10 · The Guardian Business · 25/12/2026, 10:00 · [Ler matéria](https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027)
+Nota 7/10 · G1 Economia · 26/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml)
