@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-26T15:00:29.942Z",
+  "geradoEm": "2026-12-26T19:22:22.249Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-26T14:06:27.000Z",
-      "resumo": "O ministro Edson Fachin deu prazo para que o ministro Mendonça se manifeste sobre o pedido da PGR para tirá-lo do caso Master, envolvendo questões de responsabilidade e transparência no poder judiciário.",
-      "porQueImporta": "Decisões judiciais de ministros do STF podem influenciar a estabilidade política e a confiança dos investidores no Brasil.",
+      "titulo": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
+      "url": "https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T19:06:17.000Z",
+      "resumo": "Kassab, presidente do PSD, foi anunciado como novo ministro das Cidades, assumindo responsabilidade por políticas de habitação, saneamento e mobilidade urbana.",
+      "porQueImporta": "A nomeação de Kassab ao Ministério das Cidades pode influenciar políticas públicas de infraestrutura urbana, afetando investimentos e empregos.",
       "nota": 9
     },
     {
-      "titulo": "'Vou anunciar novos ministros só no final do ano', diz Lula em live",
-      "url": "https://exame.com/brasil/vou-anunciar-novos-ministros-so-no-final-do-ano-diz-lula-em-live/",
+      "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro. Veja quem tem direito",
+      "url": "https://exame.com/invest/minhas-financas/salario-paternidade-2027-quem-tem-direito/",
       "fonte": "Exame",
-      "publicadoEm": "2026-12-26T11:53:59.000Z",
-      "resumo": "O presidente Lula afirmou que anunciará novos ministros apenas no final do ano, indicando que os demais nomes serão divulgados em 31 de dezembro ou 1º de janeiro.",
-      "porQueImporta": "Anúncio de novos ministros afeta a composição do governo e pode alterar políticas públicas e decisões econômicas.",
+      "publicadoEm": "2026-12-26T14:39:26.000Z",
+      "resumo": "A partir de 1º de janeiro, MEIs, autônomos e desempregados com cobertura do INSS poderão solicitar o salário-paternidade, que cobrirá dez dias de afastamento.",
+      "porQueImporta": "O novo salário-paternidade amplia benefícios sociais, impactando a renda de famílias e a dinâmica de mercado de trabalho.",
       "nota": 8
     },
     {
-      "titulo": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-26T07:00:01.000Z",
-      "resumo": "Conforme dados de 2024, o calor extremo já ultrapassou 40°C em várias cidades brasileiras, afetando a saúde dos trabalhadores e gerando impactos econômicos significativos.",
-      "porQueImporta": "O calor extremo impacta a produtividade, a saúde dos trabalhadores e pode gerar custos adicionais para empresas e o Estado.",
+      "titulo": "Mega da Virada: prêmio de R$ 1 bilhão pode colocar vencedor entre os mais ricos do Brasil",
+      "url": "https://exame.com/invest/minhas-financas/mega-da-virada-2026-premio-bilionarios-forbes/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-26T14:53:55.000Z",
+      "resumo": "O Mega da Virada oferece um prêmio de R$ 1 bilhão, podendo colocar o vencedor entre os mais ricos do Brasil, com 14 nomes na última posição da lista Forbes.",
+      "porQueImporta": "O prêmio de R$ 1 bilhão pode alterar a composição da lista Forbes, refletindo oportunidades de investimento e mobilidade social no Brasil.",
       "nota": 7
     }
   ]

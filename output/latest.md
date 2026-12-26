@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 26/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 26/12/2026, 16:22 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master
+## 1. Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades
 
-O ministro Edson Fachin deu prazo para que o ministro Mendonça se manifeste sobre o pedido da PGR para tirá-lo do caso Master, envolvendo questões de responsabilidade e transparência no poder judiciário.
+Kassab, presidente do PSD, foi anunciado como novo ministro das Cidades, assumindo responsabilidade por políticas de habitação, saneamento e mobilidade urbana.
 
-**Por que importa:** Decisões judiciais de ministros do STF podem influenciar a estabilidade política e a confiança dos investidores no Brasil.
+**Por que importa:** A nomeação de Kassab ao Ministério das Cidades pode influenciar políticas públicas de infraestrutura urbana, afetando investimentos e empregos.
 
-Nota 9/10 · G1 Economia · 26/12/2026, 11:06 · [Ler matéria](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml)
+Nota 9/10 · InfoMoney · 26/12/2026, 16:06 · [Ler matéria](https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/)
 
-## 2. 'Vou anunciar novos ministros só no final do ano', diz Lula em live
+## 2. Salário-paternidade pode ser pedido a partir de 1º de janeiro. Veja quem tem direito
 
-O presidente Lula afirmou que anunciará novos ministros apenas no final do ano, indicando que os demais nomes serão divulgados em 31 de dezembro ou 1º de janeiro.
+A partir de 1º de janeiro, MEIs, autônomos e desempregados com cobertura do INSS poderão solicitar o salário-paternidade, que cobrirá dez dias de afastamento.
 
-**Por que importa:** Anúncio de novos ministros afeta a composição do governo e pode alterar políticas públicas e decisões econômicas.
+**Por que importa:** O novo salário-paternidade amplia benefícios sociais, impactando a renda de famílias e a dinâmica de mercado de trabalho.
 
-Nota 8/10 · Exame · 26/12/2026, 08:53 · [Ler matéria](https://exame.com/brasil/vou-anunciar-novos-ministros-so-no-final-do-ano-diz-lula-em-live/)
+Nota 8/10 · Exame · 26/12/2026, 11:39 · [Ler matéria](https://exame.com/invest/minhas-financas/salario-paternidade-2027-quem-tem-direito/)
 
-## 3. Como o calor extremo afeta a saúde dos trabalhadores e a economia
+## 3. Mega da Virada: prêmio de R$ 1 bilhão pode colocar vencedor entre os mais ricos do Brasil
 
-Conforme dados de 2024, o calor extremo já ultrapassou 40°C em várias cidades brasileiras, afetando a saúde dos trabalhadores e gerando impactos econômicos significativos.
+O Mega da Virada oferece um prêmio de R$ 1 bilhão, podendo colocar o vencedor entre os mais ricos do Brasil, com 14 nomes na última posição da lista Forbes.
 
-**Por que importa:** O calor extremo impacta a produtividade, a saúde dos trabalhadores e pode gerar custos adicionais para empresas e o Estado.
+**Por que importa:** O prêmio de R$ 1 bilhão pode alterar a composição da lista Forbes, refletindo oportunidades de investimento e mobilidade social no Brasil.
 
-Nota 7/10 · G1 Economia · 26/12/2026, 04:00 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml)
+Nota 7/10 · Exame · 26/12/2026, 11:53 · [Ler matéria](https://exame.com/invest/minhas-financas/mega-da-virada-2026-premio-bilionarios-forbes/)

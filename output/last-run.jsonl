@@ -1,3 +1,3 @@
-{"t":"2026-12-26T15:00:29.046Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-26T15:00:29.939Z","evento":"modelo","passo":1,"tokensEntrada":2802,"tokensSaida":359,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-26T15:00:29.942Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"Decisões judiciais de ministros do STF podem influenciar a estabilidade política e a confiança dos investidores no Brasil.\",\"resumo\":\"O ministro Edson Fachi","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-26T19:22:21.537Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-26T19:22:22.247Z","evento":"modelo","passo":1,"tokensEntrada":2762,"tokensSaida":307,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-26T19:22:22.249Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"A nomeação de Kassab ao Ministério das Cidades pode influenciar políticas públicas de infraestrutura urbana, afetando investimentos e empregos.\",\"resumo\":\"K","ok":true,"tamanhoResultado":19}

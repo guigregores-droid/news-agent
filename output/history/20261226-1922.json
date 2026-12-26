@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-26T19:22:22.249Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
+      "url": "https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T19:06:17.000Z",
+      "resumo": "Kassab, presidente do PSD, foi anunciado como novo ministro das Cidades, assumindo responsabilidade por políticas de habitação, saneamento e mobilidade urbana.",
+      "porQueImporta": "A nomeação de Kassab ao Ministério das Cidades pode influenciar políticas públicas de infraestrutura urbana, afetando investimentos e empregos.",
+      "nota": 9
+    },
+    {
+      "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro. Veja quem tem direito",
+      "url": "https://exame.com/invest/minhas-financas/salario-paternidade-2027-quem-tem-direito/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-26T14:39:26.000Z",
+      "resumo": "A partir de 1º de janeiro, MEIs, autônomos e desempregados com cobertura do INSS poderão solicitar o salário-paternidade, que cobrirá dez dias de afastamento.",
+      "porQueImporta": "O novo salário-paternidade amplia benefícios sociais, impactando a renda de famílias e a dinâmica de mercado de trabalho.",
+      "nota": 8
+    },
+    {
+      "titulo": "Mega da Virada: prêmio de R$ 1 bilhão pode colocar vencedor entre os mais ricos do Brasil",
+      "url": "https://exame.com/invest/minhas-financas/mega-da-virada-2026-premio-bilionarios-forbes/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-26T14:53:55.000Z",
+      "resumo": "O Mega da Virada oferece um prêmio de R$ 1 bilhão, podendo colocar o vencedor entre os mais ricos do Brasil, com 14 nomes na última posição da lista Forbes.",
+      "porQueImporta": "O prêmio de R$ 1 bilhão pode alterar a composição da lista Forbes, refletindo oportunidades de investimento e mobilidade social no Brasil.",
+      "nota": 7
+    }
+  ]
+}
