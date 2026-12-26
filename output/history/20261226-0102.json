@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-26T01:02:27.570Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-25T14:01:20.000Z",
+      "resumo": "China alerta que a nova lei americana de controle de exportação de chips causará “massive disruption and chaos” nas cadeias de suprimentos internacionais, e o presidente Trump reconheceu que a lei pode “provavelmente causar uma guerra comercial em grande escala.”",
+      "porQueImporta": "A legislação de chips dos EUA pode desencadear guerra comercial e afetar cadeias globais, impactando preços e disponibilidade de tecnologia no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
+      "url": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-25T19:47:23.000Z",
+      "resumo": "A Coreia do Sul investiga o uso de IA em um ataque que expôs dados pessoais de 860 mil viajantes no sistema de declarações alfandegárias, incluindo nomes, datas de nascimento e partes de passaportes.",
+      "porQueImporta": "Vazamento de dados de 860 mil viajantes pode comprometer a segurança e confiança nas operações de fronteira sul-coreanas, com repercussões econômicas e de imagem.",
+      "nota": 8
+    },
+    {
+      "titulo": "Após recorde de calor em SP, Sabesp faz apelo por economia de água",
+      "url": "https://exame.com/brasil/apos-recorde-de-calor-em-sp-sabesp-faz-apelo-por-economia-de-agua/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-25T14:26:48.000Z",
+      "resumo": "Após o recorde de 36,9°C em São Paulo, a Sabesp pediu economia de água, pois o calor intenso eleva a demanda e pode sobrecarregar o sistema de abastecimento.",
+      "porQueImporta": "O recorde de calor em São Paulo aumenta a demanda por água, pressionando a Sabesp e afetando custos e serviços para consumidores e empresas.",
+      "nota": 7
+    }
+  ]
+}
