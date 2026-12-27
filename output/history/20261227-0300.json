@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-27T03:00:35.448Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+      "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-26T16:00:26.000Z",
+      "resumo": "O artigo destaca que os gastos com drogas representam um drain significativo na economia britânica, afetando setores como saúde, habitação e mercado de trabalho, e ressalta a necessidade de políticas públicas eficazes para mitigar esses custos.",
+      "porQueImporta": "O impacto dos custos com drogas na economia britânica afeta o orçamento público e a produtividade, influenciando decisões de política fiscal e saúde.",
+      "nota": 9
+    },
+    {
+      "titulo": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+      "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-26T13:00:23.000Z",
+      "resumo": "A fábrica da Ford em Colônia será fechada após 100 anos de produção, sinalizando a fragilidade da indústria automotiva alemã diante da concorrência chinesa e gerando impactos econômicos locais e nacionais.",
+      "porQueImporta": "O fechamento da fábrica da Ford em Colônia representa a perda de empregos e a diminuição da produção automotiva na Alemanha, refletindo a competição chinesa e a crise do setor.",
+      "nota": 8
+    },
+    {
+      "titulo": "Do We Really Need All Those Pickleball Courts?",
+      "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-26T10:01:08.000Z",
+      "resumo": "Um grande franqueado de pistas de pickleball entrou com pedido de falência, levando ao fechamento de clubes e à consolidação do setor, evidenciando o risco de expansão rápida sem sustentabilidade financeira.",
+      "porQueImporta": "A falência de um grande franqueado de pistas de pickleball demonstra a fragilidade de nichos de mercado em expansão e pode afetar empregos e investimentos em esportes de lazer.",
+      "nota": 7
+    }
+  ]
+}
