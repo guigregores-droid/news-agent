@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 27/12/2026, 07:01 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 27/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Por que o quarto mandato de Lula será diferente dos três anteriores?
+## 1. Onda de calor coloca 98,2 milhões de brasileiros sob alerta máximo até terça-feira, 29
 
-O quarto mandato de Lula será diferente dos três anteriores, pois terá um Congresso mais poderoso, restrições fiscais e popularidade distante dos índices de 2010, exigindo governar enquanto prepara sua sucessão.
+O Inmet mantém alerta vermelho de grande perigo para 98,2 milhões de brasileiros, com temperaturas 5°C acima da média por mais de cinco dias, afetando dez estados e o DF.
 
-**Por que importa:** O novo mandato de Lula pode alterar a política fiscal e a relação com o Congresso, impactando mercados e investimentos.
+**Por que importa:** O calor extremo pode afetar a produtividade, saúde e demanda por energia, impactando a economia brasileira.
 
-Nota 9/10 · InfoMoney · 27/12/2026, 07:00 · [Ler matéria](https://www.infomoney.com.br/mercados/por-que-o-quarto-mandato-de-lula-sera-diferente-dos-tres-anteriores/)
+Nota 9/10 · Exame · 27/12/2026, 07:18 · [Ler matéria](https://exame.com/brasil/onda-de-calor-coloca-982-milhoes-de-brasileiros-sob-alerta-maximo-ate-terca-feira-29/)
 
-## 2. O milho perdeu a alta, a soja bateu US$ 13: o que moveu o mercado de grãos em 2026
+## 2. Campo de Marte retoma voos comerciais em São Paulo após quase nove décadas
 
-O milho perdeu a alta e a soja bateu US$ 13, refletindo colheita americana e real mais fraco, enquanto o El Niño coloca as lavouras do Brasil e da Argentina em foco para 2027.
+O Campo de Marte em São Paulo retoma voos comerciais, iniciando operações sazonais para Angra dos Reis com aeronaves de até nove pessoas, após quase nove décadas de inatividade.
 
-**Por que importa:** As variações nos preços de grãos afetam a inflação, a balança comercial e os custos de produção no Brasil e no mundo.
+**Por que importa:** A retomada de voos comerciais no Campo de Marte pode impulsionar o turismo e a conectividade regional, beneficiando a economia local e nacional.
 
-Nota 8/10 · Exame · 27/12/2026, 03:00 · [Ler matéria](https://exame.com/agro/o-milho-perdeu-a-alta-a-soja-bateu-us-13-o-que-moveu-o-mercado-de-graos-em-2026/)
+Nota 8/10 · Exame · 27/12/2026, 08:13 · [Ler matéria](https://exame.com/brasil/campo-de-marte-retoma-voos-comerciais-em-sao-paulo-apos-quase-nove-decadas/)
 
-## 3. Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército
+## 3. Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv
 
-Israel atingiu alvo do Hezbollah em ataque inédito próximo a Beirute, segundo o exército, marcando um confronto direto entre as duas partes.
+O ministro Burnham promete acelerar a entrega de £223 bilhões em ativos russos congelados à Ucrânia, buscando apoio ao esforço de guerra do país.
 
-**Por que importa:** Um ataque de Israel a um alvo do Hezbollah pode escalar o conflito regional, influenciando preços de energia e estabilidade geopolítica.
+**Por que importa:** A liberação de ativos russos pode fortalecer o esforço de guerra da Ucrânia, influenciando a estabilidade geopolítica e os mercados financeiros globais.
 
-Nota 7/10 · InfoMoney · 26/12/2026, 19:28 · [Ler matéria](https://www.infomoney.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/)
+Nota 8/10 · The Guardian Business · 27/12/2026, 09:44 · [Ler matéria](https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv)

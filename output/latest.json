@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-27T10:01:42.715Z",
+  "geradoEm": "2026-12-27T15:00:26.939Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Por que o quarto mandato de Lula será diferente dos três anteriores?",
-      "url": "https://www.infomoney.com.br/mercados/por-que-o-quarto-mandato-de-lula-sera-diferente-dos-tres-anteriores/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-27T10:00:00.000Z",
-      "resumo": "O quarto mandato de Lula será diferente dos três anteriores, pois terá um Congresso mais poderoso, restrições fiscais e popularidade distante dos índices de 2010, exigindo governar enquanto prepara sua sucessão.",
-      "porQueImporta": "O novo mandato de Lula pode alterar a política fiscal e a relação com o Congresso, impactando mercados e investimentos.",
+      "titulo": "Onda de calor coloca 98,2 milhões de brasileiros sob alerta máximo até terça-feira, 29",
+      "url": "https://exame.com/brasil/onda-de-calor-coloca-982-milhoes-de-brasileiros-sob-alerta-maximo-ate-terca-feira-29/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-27T10:18:29.000Z",
+      "resumo": "O Inmet mantém alerta vermelho de grande perigo para 98,2 milhões de brasileiros, com temperaturas 5°C acima da média por mais de cinco dias, afetando dez estados e o DF.",
+      "porQueImporta": "O calor extremo pode afetar a produtividade, saúde e demanda por energia, impactando a economia brasileira.",
       "nota": 9
     },
     {
-      "titulo": "O milho perdeu a alta, a soja bateu US$ 13: o que moveu o mercado de grãos em 2026",
-      "url": "https://exame.com/agro/o-milho-perdeu-a-alta-a-soja-bateu-us-13-o-que-moveu-o-mercado-de-graos-em-2026/",
+      "titulo": "Campo de Marte retoma voos comerciais em São Paulo após quase nove décadas",
+      "url": "https://exame.com/brasil/campo-de-marte-retoma-voos-comerciais-em-sao-paulo-apos-quase-nove-decadas/",
       "fonte": "Exame",
-      "publicadoEm": "2026-12-27T06:00:12.000Z",
-      "resumo": "O milho perdeu a alta e a soja bateu US$ 13, refletindo colheita americana e real mais fraco, enquanto o El Niño coloca as lavouras do Brasil e da Argentina em foco para 2027.",
-      "porQueImporta": "As variações nos preços de grãos afetam a inflação, a balança comercial e os custos de produção no Brasil e no mundo.",
+      "publicadoEm": "2026-12-27T11:13:35.000Z",
+      "resumo": "O Campo de Marte em São Paulo retoma voos comerciais, iniciando operações sazonais para Angra dos Reis com aeronaves de até nove pessoas, após quase nove décadas de inatividade.",
+      "porQueImporta": "A retomada de voos comerciais no Campo de Marte pode impulsionar o turismo e a conectividade regional, beneficiando a economia local e nacional.",
       "nota": 8
     },
     {
-      "titulo": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército",
-      "url": "https://www.infomoney.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-26T22:28:56.000Z",
-      "resumo": "Israel atingiu alvo do Hezbollah em ataque inédito próximo a Beirute, segundo o exército, marcando um confronto direto entre as duas partes.",
-      "porQueImporta": "Um ataque de Israel a um alvo do Hezbollah pode escalar o conflito regional, influenciando preços de energia e estabilidade geopolítica.",
-      "nota": 7
+      "titulo": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-27T12:44:01.000Z",
+      "resumo": "O ministro Burnham promete acelerar a entrega de £223 bilhões em ativos russos congelados à Ucrânia, buscando apoio ao esforço de guerra do país.",
+      "porQueImporta": "A liberação de ativos russos pode fortalecer o esforço de guerra da Ucrânia, influenciando a estabilidade geopolítica e os mercados financeiros globais.",
+      "nota": 8
     }
   ]
 }
