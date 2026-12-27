@@ -1,3 +1,5 @@
-{"t":"2026-12-27T19:36:30.555Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-27T19:36:31.353Z","evento":"modelo","passo":1,"tokensEntrada":2755,"tokensSaida":334,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-27T19:36:31.355Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":11,\"nota\":9,\"porQueImporta\":\"A saída do presidente do Banco Central de Israel pode sinalizar mudanças na política monetária que afetam investidores e mercados globais.\",\"resumo\":\"O pre","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-27T21:00:30.970Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-27T21:00:31.487Z","evento":"modelo","passo":1,"tokensEntrada":2763,"tokensSaida":61,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-27T21:00:31.596Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":3}","ok":true,"tamanhoResultado":2526}
+{"t":"2026-12-27T21:00:32.173Z","evento":"modelo","passo":2,"tokensEntrada":3403,"tokensSaida":330,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-27T21:00:32.174Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"Os indicadores de inflação, desemprego e contas públicas do Brasil e dos EUA afetam decisões de investimento e política monetária.\",\"resumo\":\"A semana de 28","ok":true,"tamanhoResultado":19}

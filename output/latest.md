@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 27/12/2026, 16:36 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 27/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Presidente do Banco Central de Israel renuncia após oito anos no cargo
+## 1. Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026
 
-O presidente do Banco Central de Israel, Amir Yaron, anunciou sua renúncia após oito anos no cargo, deixando o país sem um líder de política monetária em um momento de volatilidade econômica.
+A semana de 28 de dezembro a 1º de janeiro traz a ata do FOMC, dados de desemprego, IGP-M, geração de empregos e déficit primário no Brasil, além de índices industriais e de serviços da China.
 
-**Por que importa:** A saída do presidente do Banco Central de Israel pode sinalizar mudanças na política monetária que afetam investidores e mercados globais.
+**Por que importa:** Os indicadores de inflação, desemprego e contas públicas do Brasil e dos EUA afetam decisões de investimento e política monetária.
 
-Nota 9/10 · G1 Economia · 27/12/2026, 13:55 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml)
+Nota 9/10 · InfoMoney · 27/12/2026, 17:00 · [Ler matéria](https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/)
 
-## 2. Países do Caribe oferecem mediação entre EUA e Cuba diante de tensão militar
+## 2. Onda global de ataques cibernéticos com IA coloca bancos em alerta
 
-Países do Caribe propuseram mediação entre EUA e Cuba após aumento da presença militar americana e novas sanções econômicas contra Havana, buscando desescalada na região.
+Invasões atingem instituições financeiras globais, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos.
 
-**Por que importa:** A mediação dos países caribenhos pode reduzir tensões militares e sanções, impactando o comércio e a estabilidade regional.
+**Por que importa:** Ataques cibernéticos com IA aumentam custos de segurança e ameaçam a estabilidade dos sistemas de pagamento, impactando bancos e consumidores.
 
-Nota 8/10 · InfoMoney · 27/12/2026, 15:58 · [Ler matéria](https://www.infomoney.com.br/mundo/paises-do-caribe-oferecem-mediacao-entre-eua-e-cuba-diante-de-tensao-militar/)
+Nota 8/10 · InfoMoney · 27/12/2026, 17:13 · [Ler matéria](https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/)
 
-## 3. O próximo salto da Ad'oro: a empresa familiar de frangos que mira receita de R$ 3,5 bilhões em 2027
+## 3. Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid
 
-A Ad'oro, empresa familiar de frangos, planeja atingir receita de R$ 3,5 bilhões em 2027, após crescimento de 79% em quatro anos, apostando em inovação e gestão de pessoas.
+A administração Trump e o Congresso restringiram regras de elegibilidade para Medicare e Medicaid, deixando muitos beneficiários sem acesso a cuidados de saúde.
 
-**Por que importa:** O crescimento da Ad'oro e sua meta de receita pode influenciar o setor de avicultura e investimentos no Brasil.
+**Por que importa:** Mudanças nas regras de elegibilidade de Medicare e Medicaid afetam milhões de beneficiários e têm implicações fiscais e de saúde pública.
 
-Nota 7/10 · Exame · 27/12/2026, 12:17 · [Ler matéria](https://exame.com/negocios/o-proximo-salto-da-adoro-a-empresa-familiar-de-frangos-que-mira-receita-de-r-35-bilhoes-em-2027/)
+Nota 7/10 · NYT Business · 27/12/2026, 15:52 · [Ler matéria](https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html)

@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-27T21:00:32.174Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-27T20:00:00.000Z",
+      "resumo": "A semana de 28 de dezembro a 1º de janeiro traz a ata do FOMC, dados de desemprego, IGP-M, geração de empregos e déficit primário no Brasil, além de índices industriais e de serviços da China.",
+      "porQueImporta": "Os indicadores de inflação, desemprego e contas públicas do Brasil e dos EUA afetam decisões de investimento e política monetária.",
+      "nota": 9
+    },
+    {
+      "titulo": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+      "url": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-27T20:13:00.000Z",
+      "resumo": "Invasões atingem instituições financeiras globais, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos.",
+      "porQueImporta": "Ataques cibernéticos com IA aumentam custos de segurança e ameaçam a estabilidade dos sistemas de pagamento, impactando bancos e consumidores.",
+      "nota": 8
+    },
+    {
+      "titulo": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-27T18:52:02.000Z",
+      "resumo": "A administração Trump e o Congresso restringiram regras de elegibilidade para Medicare e Medicaid, deixando muitos beneficiários sem acesso a cuidados de saúde.",
+      "porQueImporta": "Mudanças nas regras de elegibilidade de Medicare e Medicaid afetam milhões de beneficiários e têm implicações fiscais e de saúde pública.",
+      "nota": 7
+    }
+  ]
+}

@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-27T19:36:31.356Z",
+  "geradoEm": "2026-12-27T21:00:32.174Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-27T16:55:59.000Z",
-      "resumo": "O presidente do Banco Central de Israel, Amir Yaron, anunciou sua renúncia após oito anos no cargo, deixando o país sem um líder de política monetária em um momento de volatilidade econômica.",
-      "porQueImporta": "A saída do presidente do Banco Central de Israel pode sinalizar mudanças na política monetária que afetam investidores e mercados globais.",
+      "titulo": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-27T20:00:00.000Z",
+      "resumo": "A semana de 28 de dezembro a 1º de janeiro traz a ata do FOMC, dados de desemprego, IGP-M, geração de empregos e déficit primário no Brasil, além de índices industriais e de serviços da China.",
+      "porQueImporta": "Os indicadores de inflação, desemprego e contas públicas do Brasil e dos EUA afetam decisões de investimento e política monetária.",
       "nota": 9
     },
     {
-      "titulo": "Países do Caribe oferecem mediação entre EUA e Cuba diante de tensão militar",
-      "url": "https://www.infomoney.com.br/mundo/paises-do-caribe-oferecem-mediacao-entre-eua-e-cuba-diante-de-tensao-militar/",
+      "titulo": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+      "url": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-27T18:58:00.000Z",
-      "resumo": "Países do Caribe propuseram mediação entre EUA e Cuba após aumento da presença militar americana e novas sanções econômicas contra Havana, buscando desescalada na região.",
-      "porQueImporta": "A mediação dos países caribenhos pode reduzir tensões militares e sanções, impactando o comércio e a estabilidade regional.",
+      "publicadoEm": "2026-12-27T20:13:00.000Z",
+      "resumo": "Invasões atingem instituições financeiras globais, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos.",
+      "porQueImporta": "Ataques cibernéticos com IA aumentam custos de segurança e ameaçam a estabilidade dos sistemas de pagamento, impactando bancos e consumidores.",
       "nota": 8
     },
     {
-      "titulo": "O próximo salto da Ad'oro: a empresa familiar de frangos que mira receita de R$ 3,5 bilhões em 2027",
-      "url": "https://exame.com/negocios/o-proximo-salto-da-adoro-a-empresa-familiar-de-frangos-que-mira-receita-de-r-35-bilhoes-em-2027/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-27T15:17:52.000Z",
-      "resumo": "A Ad'oro, empresa familiar de frangos, planeja atingir receita de R$ 3,5 bilhões em 2027, após crescimento de 79% em quatro anos, apostando em inovação e gestão de pessoas.",
-      "porQueImporta": "O crescimento da Ad'oro e sua meta de receita pode influenciar o setor de avicultura e investimentos no Brasil.",
+      "titulo": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-27T18:52:02.000Z",
+      "resumo": "A administração Trump e o Congresso restringiram regras de elegibilidade para Medicare e Medicaid, deixando muitos beneficiários sem acesso a cuidados de saúde.",
+      "porQueImporta": "Mudanças nas regras de elegibilidade de Medicare e Medicaid afetam milhões de beneficiários e têm implicações fiscais e de saúde pública.",
       "nota": 7
     }
   ]
