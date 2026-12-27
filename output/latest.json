@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-26T21:00:27.979Z",
+  "geradoEm": "2026-12-27T00:32:56.126Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Lula retorna a Davos após 20 anos para defender multilateralismo",
-      "url": "https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-26T20:04:44.000Z",
-      "resumo": "O presidente Lula retornará a Davos após 20 anos para defender multilateralismo, discutir efeitos da guerra e planejar crescimento econômico, visando elevar investimento a 21% do PIB.",
-      "porQueImporta": "A participação de Lula em Davos sinaliza foco na política econômica e multilateralismo, afetando decisões globais e o cenário brasileiro.",
+      "titulo": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-26T18:08:04.000Z",
+      "resumo": "As vendas de Boxing Day nos destinos de varejo do Reino Unido caíram 11% em relação ao ano anterior, segundo dados da MRI Software.",
+      "porQueImporta": "A queda de 11% nas vendas de Boxing Day indica retração no consumo varejista britânico, afetando lucros e cadeias de suprimentos.",
       "nota": 9
     },
     {
-      "titulo": "Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores",
-      "url": "https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-26T19:33:46.000Z",
-      "resumo": "O Rio Paraguai atingiu nível histórico de 9,09 metros, provocando enchente e desalojo de moradores em Assunção, com o país declarando estado de desastre climático.",
-      "porQueImporta": "A enchente causada pelo Rio Paraguai pode impactar a economia regional e a segurança de milhares de moradores, exigindo respostas governamentais e de infraestrutura.",
+      "titulo": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-26T15:15:50.000Z",
+      "resumo": "A pesquisa da Home Builders Federation revelou que atrasos nas atualizações de água estão atrasando a construção de 67.000 novas casas no Reino Unido.",
+      "porQueImporta": "Atrasos em infraestrutura de água estão impedindo a construção de 67.000 novas casas, impactando mercado imobiliário e habitação no Reino Unido.",
       "nota": 8
     },
     {
-      "titulo": "A Amazon tem satélites de sobra e foguetes de menos para enfrentar a Starlink",
-      "url": "https://exame.com/tecnologia/amazon-leo-starlink-satelites-bezos-musk/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-26T15:44:46.000Z",
-      "resumo": "A Amazon já fabricou mais de 1.000 satélites, com 452 em órbita, mas tem menos foguetes, pois um em cada cinco chegou ao espaço a bordo de foguete da SpaceX.",
-      "porQueImporta": "A capacidade de lançamento de satélites da Amazon reflete avanços tecnológicos e competitividade no setor aeroespacial, influenciando mercados de telecomunicações e defesa.",
+      "titulo": "Paquistão fecha as operações da Al Jazeera por cobertura de ataque à mina da Barrick",
+      "url": "https://www.infomoney.com.br/mundo/paquistao-fecha-as-operacoes-da-al-jazeera-por-cobertura-de-ataque-a-mina-da-barrick/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T19:09:35.000Z",
+      "resumo": "O governo paquistanês encerrou as operações da Al Jazeera após a cobertura de um ataque à mina da Barrick, citando a forma como os terroristas foram retratados.",
+      "porQueImporta": "O fechamento das operações da Al Jazeera em Paquistão pode afetar a cobertura de notícias e relações diplomáticas na região.",
       "nota": 7
     }
   ]

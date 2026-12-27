@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 26/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 26/12/2026, 21:32 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Lula retorna a Davos após 20 anos para defender multilateralismo
+## 1. Boxing Day sales footfall down 11% year on year
 
-O presidente Lula retornará a Davos após 20 anos para defender multilateralismo, discutir efeitos da guerra e planejar crescimento econômico, visando elevar investimento a 21% do PIB.
+As vendas de Boxing Day nos destinos de varejo do Reino Unido caíram 11% em relação ao ano anterior, segundo dados da MRI Software.
 
-**Por que importa:** A participação de Lula em Davos sinaliza foco na política econômica e multilateralismo, afetando decisões globais e o cenário brasileiro.
+**Por que importa:** A queda de 11% nas vendas de Boxing Day indica retração no consumo varejista britânico, afetando lucros e cadeias de suprimentos.
 
-Nota 9/10 · InfoMoney · 26/12/2026, 17:04 · [Ler matéria](https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/)
+Nota 9/10 · BBC Business · 26/12/2026, 15:08 · [Ler matéria](https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss)
 
-## 2. Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores
+## 2. Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds
 
-O Rio Paraguai atingiu nível histórico de 9,09 metros, provocando enchente e desalojo de moradores em Assunção, com o país declarando estado de desastre climático.
+A pesquisa da Home Builders Federation revelou que atrasos nas atualizações de água estão atrasando a construção de 67.000 novas casas no Reino Unido.
 
-**Por que importa:** A enchente causada pelo Rio Paraguai pode impactar a economia regional e a segurança de milhares de moradores, exigindo respostas governamentais e de infraestrutura.
+**Por que importa:** Atrasos em infraestrutura de água estão impedindo a construção de 67.000 novas casas, impactando mercado imobiliário e habitação no Reino Unido.
 
-Nota 8/10 · InfoMoney · 26/12/2026, 16:33 · [Ler matéria](https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/)
+Nota 8/10 · The Guardian Business · 26/12/2026, 12:15 · [Ler matéria](https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds)
 
-## 3. A Amazon tem satélites de sobra e foguetes de menos para enfrentar a Starlink
+## 3. Paquistão fecha as operações da Al Jazeera por cobertura de ataque à mina da Barrick
 
-A Amazon já fabricou mais de 1.000 satélites, com 452 em órbita, mas tem menos foguetes, pois um em cada cinco chegou ao espaço a bordo de foguete da SpaceX.
+O governo paquistanês encerrou as operações da Al Jazeera após a cobertura de um ataque à mina da Barrick, citando a forma como os terroristas foram retratados.
 
-**Por que importa:** A capacidade de lançamento de satélites da Amazon reflete avanços tecnológicos e competitividade no setor aeroespacial, influenciando mercados de telecomunicações e defesa.
+**Por que importa:** O fechamento das operações da Al Jazeera em Paquistão pode afetar a cobertura de notícias e relações diplomáticas na região.
 
-Nota 7/10 · Exame · 26/12/2026, 12:44 · [Ler matéria](https://exame.com/tecnologia/amazon-leo-starlink-satelites-bezos-musk/)
+Nota 7/10 · InfoMoney · 26/12/2026, 16:09 · [Ler matéria](https://www.infomoney.com.br/mundo/paquistao-fecha-as-operacoes-da-al-jazeera-por-cobertura-de-ataque-a-mina-da-barrick/)
