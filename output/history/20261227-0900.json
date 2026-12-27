@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-27T09:00:30.012Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O que pode mudar em 2027?",
+      "url": "https://exame.com/invest/mercados/fundos-imobiliarios-giram-r-114-bilhoes-mas-caem-em-2026-o-que-pode-mudar-em-2027/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-27T05:00:58.000Z",
+      "resumo": "Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O gestor vê espaço para valorização, mas alerta que desconto pode esconder risco.",
+      "porQueImporta": "Impacto direto no mercado imobiliário brasileiro e na rentabilidade dos investidores.",
+      "nota": 9
+    },
+    {
+      "titulo": "Eletricidade é o novo ouro da IA: como investir na corrida por energia em 2027",
+      "url": "https://www.infomoney.com.br/onde-investir/eletricidade-e-o-novo-ouro-da-ia-como-investir-na-corrida-por-energia-em-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-27T08:00:00.000Z",
+      "resumo": "Falta de energia virou o principal freio dos data centers, e o problema abre oportunidades em equipamentos, elétricas e cobre, que caiu 20% desde agosto.",
+      "porQueImporta": "A escassez de energia afeta a expansão de data centers e gera oportunidades de investimento em infraestrutura elétrica.",
+      "nota": 8
+    },
+    {
+      "titulo": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-26T12:00:22.000Z",
+      "resumo": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration.",
+      "porQueImporta": "A crise econômica na Nigéria pode influenciar mercados emergentes e fluxos de investimento internacional.",
+      "nota": 7
+    }
+  ]
+}
