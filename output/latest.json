@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-27T09:00:30.012Z",
+  "geradoEm": "2026-12-27T10:01:42.715Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O que pode mudar em 2027?",
-      "url": "https://exame.com/invest/mercados/fundos-imobiliarios-giram-r-114-bilhoes-mas-caem-em-2026-o-que-pode-mudar-em-2027/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-27T05:00:58.000Z",
-      "resumo": "Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O gestor vê espaço para valorização, mas alerta que desconto pode esconder risco.",
-      "porQueImporta": "Impacto direto no mercado imobiliário brasileiro e na rentabilidade dos investidores.",
+      "titulo": "Por que o quarto mandato de Lula será diferente dos três anteriores?",
+      "url": "https://www.infomoney.com.br/mercados/por-que-o-quarto-mandato-de-lula-sera-diferente-dos-tres-anteriores/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-27T10:00:00.000Z",
+      "resumo": "O quarto mandato de Lula será diferente dos três anteriores, pois terá um Congresso mais poderoso, restrições fiscais e popularidade distante dos índices de 2010, exigindo governar enquanto prepara sua sucessão.",
+      "porQueImporta": "O novo mandato de Lula pode alterar a política fiscal e a relação com o Congresso, impactando mercados e investimentos.",
       "nota": 9
     },
     {
-      "titulo": "Eletricidade é o novo ouro da IA: como investir na corrida por energia em 2027",
-      "url": "https://www.infomoney.com.br/onde-investir/eletricidade-e-o-novo-ouro-da-ia-como-investir-na-corrida-por-energia-em-2027/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-27T08:00:00.000Z",
-      "resumo": "Falta de energia virou o principal freio dos data centers, e o problema abre oportunidades em equipamentos, elétricas e cobre, que caiu 20% desde agosto.",
-      "porQueImporta": "A escassez de energia afeta a expansão de data centers e gera oportunidades de investimento em infraestrutura elétrica.",
+      "titulo": "O milho perdeu a alta, a soja bateu US$ 13: o que moveu o mercado de grãos em 2026",
+      "url": "https://exame.com/agro/o-milho-perdeu-a-alta-a-soja-bateu-us-13-o-que-moveu-o-mercado-de-graos-em-2026/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-27T06:00:12.000Z",
+      "resumo": "O milho perdeu a alta e a soja bateu US$ 13, refletindo colheita americana e real mais fraco, enquanto o El Niño coloca as lavouras do Brasil e da Argentina em foco para 2027.",
+      "porQueImporta": "As variações nos preços de grãos afetam a inflação, a balança comercial e os custos de produção no Brasil e no mundo.",
       "nota": 8
     },
     {
-      "titulo": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-26T12:00:22.000Z",
-      "resumo": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration.",
-      "porQueImporta": "A crise econômica na Nigéria pode influenciar mercados emergentes e fluxos de investimento internacional.",
+      "titulo": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército",
+      "url": "https://www.infomoney.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-26T22:28:56.000Z",
+      "resumo": "Israel atingiu alvo do Hezbollah em ataque inédito próximo a Beirute, segundo o exército, marcando um confronto direto entre as duas partes.",
+      "porQueImporta": "Um ataque de Israel a um alvo do Hezbollah pode escalar o conflito regional, influenciando preços de energia e estabilidade geopolítica.",
       "nota": 7
     }
   ]

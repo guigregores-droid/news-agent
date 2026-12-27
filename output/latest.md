@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 27/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 27/12/2026, 07:01 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O que pode mudar em 2027?
+## 1. Por que o quarto mandato de Lula será diferente dos três anteriores?
 
-Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026. O gestor vê espaço para valorização, mas alerta que desconto pode esconder risco.
+O quarto mandato de Lula será diferente dos três anteriores, pois terá um Congresso mais poderoso, restrições fiscais e popularidade distante dos índices de 2010, exigindo governar enquanto prepara sua sucessão.
 
-**Por que importa:** Impacto direto no mercado imobiliário brasileiro e na rentabilidade dos investidores.
+**Por que importa:** O novo mandato de Lula pode alterar a política fiscal e a relação com o Congresso, impactando mercados e investimentos.
 
-Nota 9/10 · Exame · 27/12/2026, 02:00 · [Ler matéria](https://exame.com/invest/mercados/fundos-imobiliarios-giram-r-114-bilhoes-mas-caem-em-2026-o-que-pode-mudar-em-2027/)
+Nota 9/10 · InfoMoney · 27/12/2026, 07:00 · [Ler matéria](https://www.infomoney.com.br/mercados/por-que-o-quarto-mandato-de-lula-sera-diferente-dos-tres-anteriores/)
 
-## 2. Eletricidade é o novo ouro da IA: como investir na corrida por energia em 2027
+## 2. O milho perdeu a alta, a soja bateu US$ 13: o que moveu o mercado de grãos em 2026
 
-Falta de energia virou o principal freio dos data centers, e o problema abre oportunidades em equipamentos, elétricas e cobre, que caiu 20% desde agosto.
+O milho perdeu a alta e a soja bateu US$ 13, refletindo colheita americana e real mais fraco, enquanto o El Niño coloca as lavouras do Brasil e da Argentina em foco para 2027.
 
-**Por que importa:** A escassez de energia afeta a expansão de data centers e gera oportunidades de investimento em infraestrutura elétrica.
+**Por que importa:** As variações nos preços de grãos afetam a inflação, a balança comercial e os custos de produção no Brasil e no mundo.
 
-Nota 8/10 · InfoMoney · 27/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/eletricidade-e-o-novo-ouro-da-ia-como-investir-na-corrida-por-energia-em-2027/)
+Nota 8/10 · Exame · 27/12/2026, 03:00 · [Ler matéria](https://exame.com/agro/o-milho-perdeu-a-alta-a-soja-bateu-us-13-o-que-moveu-o-mercado-de-graos-em-2026/)
 
-## 3. Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
+## 3. Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército
 
-Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration.
+Israel atingiu alvo do Hezbollah em ataque inédito próximo a Beirute, segundo o exército, marcando um confronto direto entre as duas partes.
 
-**Por que importa:** A crise econômica na Nigéria pode influenciar mercados emergentes e fluxos de investimento internacional.
+**Por que importa:** Um ataque de Israel a um alvo do Hezbollah pode escalar o conflito regional, influenciando preços de energia e estabilidade geopolítica.
 
-Nota 7/10 · The Guardian Business · 26/12/2026, 09:00 · [Ler matéria](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
+Nota 7/10 · InfoMoney · 26/12/2026, 19:28 · [Ler matéria](https://www.infomoney.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/)

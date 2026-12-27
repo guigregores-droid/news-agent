@@ -1,3 +1,3 @@
-{"t":"2026-12-27T09:00:29.099Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-27T09:00:30.008Z","evento":"modelo","passo":1,"tokensEntrada":2696,"tokensSaida":275,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-27T09:00:30.012Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":10,\"nota\":9,\"porQueImporta\":\"Impacto direto no mercado imobiliário brasileiro e na rentabilidade dos investidores.\",\"resumo\":\"Fundos imobiliários giram R$ 114 bilhões, mas caem em 2026","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-27T10:01:41.789Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-27T10:01:42.712Z","evento":"modelo","passo":1,"tokensEntrada":2769,"tokensSaida":321,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-27T10:01:42.715Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O novo mandato de Lula pode alterar a política fiscal e a relação com o Congresso, impactando mercados e investimentos.\",\"resumo\":\"O quarto mandato de Lula ","ok":true,"tamanhoResultado":19}
