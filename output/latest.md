@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 27/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 27/12/2026, 16:36 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Onda de calor coloca 98,2 milhões de brasileiros sob alerta máximo até terça-feira, 29
+## 1. Presidente do Banco Central de Israel renuncia após oito anos no cargo
 
-O Inmet mantém alerta vermelho de grande perigo para 98,2 milhões de brasileiros, com temperaturas 5°C acima da média por mais de cinco dias, afetando dez estados e o DF.
+O presidente do Banco Central de Israel, Amir Yaron, anunciou sua renúncia após oito anos no cargo, deixando o país sem um líder de política monetária em um momento de volatilidade econômica.
 
-**Por que importa:** O calor extremo pode afetar a produtividade, saúde e demanda por energia, impactando a economia brasileira.
+**Por que importa:** A saída do presidente do Banco Central de Israel pode sinalizar mudanças na política monetária que afetam investidores e mercados globais.
 
-Nota 9/10 · Exame · 27/12/2026, 07:18 · [Ler matéria](https://exame.com/brasil/onda-de-calor-coloca-982-milhoes-de-brasileiros-sob-alerta-maximo-ate-terca-feira-29/)
+Nota 9/10 · G1 Economia · 27/12/2026, 13:55 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml)
 
-## 2. Campo de Marte retoma voos comerciais em São Paulo após quase nove décadas
+## 2. Países do Caribe oferecem mediação entre EUA e Cuba diante de tensão militar
 
-O Campo de Marte em São Paulo retoma voos comerciais, iniciando operações sazonais para Angra dos Reis com aeronaves de até nove pessoas, após quase nove décadas de inatividade.
+Países do Caribe propuseram mediação entre EUA e Cuba após aumento da presença militar americana e novas sanções econômicas contra Havana, buscando desescalada na região.
 
-**Por que importa:** A retomada de voos comerciais no Campo de Marte pode impulsionar o turismo e a conectividade regional, beneficiando a economia local e nacional.
+**Por que importa:** A mediação dos países caribenhos pode reduzir tensões militares e sanções, impactando o comércio e a estabilidade regional.
 
-Nota 8/10 · Exame · 27/12/2026, 08:13 · [Ler matéria](https://exame.com/brasil/campo-de-marte-retoma-voos-comerciais-em-sao-paulo-apos-quase-nove-decadas/)
+Nota 8/10 · InfoMoney · 27/12/2026, 15:58 · [Ler matéria](https://www.infomoney.com.br/mundo/paises-do-caribe-oferecem-mediacao-entre-eua-e-cuba-diante-de-tensao-militar/)
 
-## 3. Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv
+## 3. O próximo salto da Ad'oro: a empresa familiar de frangos que mira receita de R$ 3,5 bilhões em 2027
 
-O ministro Burnham promete acelerar a entrega de £223 bilhões em ativos russos congelados à Ucrânia, buscando apoio ao esforço de guerra do país.
+A Ad'oro, empresa familiar de frangos, planeja atingir receita de R$ 3,5 bilhões em 2027, após crescimento de 79% em quatro anos, apostando em inovação e gestão de pessoas.
 
-**Por que importa:** A liberação de ativos russos pode fortalecer o esforço de guerra da Ucrânia, influenciando a estabilidade geopolítica e os mercados financeiros globais.
+**Por que importa:** O crescimento da Ad'oro e sua meta de receita pode influenciar o setor de avicultura e investimentos no Brasil.
 
-Nota 8/10 · The Guardian Business · 27/12/2026, 09:44 · [Ler matéria](https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv)
+Nota 7/10 · Exame · 27/12/2026, 12:17 · [Ler matéria](https://exame.com/negocios/o-proximo-salto-da-adoro-a-empresa-familiar-de-frangos-que-mira-receita-de-r-35-bilhoes-em-2027/)
