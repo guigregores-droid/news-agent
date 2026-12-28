@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-28T09:00:33.606Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-28T08:00:00.000Z",
+      "resumo": "O governo federal sancionou a Lei nº 15.588/2026, que institui o Imposto Seletivo, com início de cobrança em fevereiro de 2026, aplicando taxas a produtos específicos.",
+      "porQueImporta": "O novo imposto afeta diretamente o consumo e a inflação, impactando a vida de todos os brasileiros.",
+      "nota": 9
+    },
+    {
+      "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-28T08:00:00.000Z",
+      "resumo": "O economista Samuel Pessôa foi nomeado membro da nova equipe de Luiz Carlos Trabuco, após reunião com Lula, sinalizando possíveis ajustes fiscais ou de gastos públicos.",
+      "porQueImporta": "A composição da equipe de Trabuco pode definir a direção da política fiscal e monetária do país, influenciando juros e crescimento.",
+      "nota": 8
+    },
+    {
+      "titulo": "Da euforia ao circuit breaker: os momentos que marcaram o Ibovespa em 2026",
+      "url": "https://www.infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-28T09:00:00.000Z",
+      "resumo": "O Ibovespa viveu em 2026 momentos de extremos, com recordes históricos, maior alta diária desde 2020, queda após as eleições e recuperação impulsionada por mudanças na equipe econômica.",
+      "porQueImporta": "Os movimentos extremos do Ibovespa refletem a volatilidade do mercado brasileiro, afetando investidores e a percepção de risco do país.",
+      "nota": 7
+    }
+  ]
+}
