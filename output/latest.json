@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-28T11:09:56.986Z",
+  "geradoEm": "2026-12-28T15:00:31.546Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Como o ataque dos EUA a Cuba pode mexer com os mercados nos últimos pregões do ano",
-      "url": "https://exame.com/invest/mercados/ataque-cuba-dolar-bolsas-b3/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-28T08:04:08.000Z",
-      "resumo": "O ataque militar dos EUA a Cuba provocou queda nos futuros do S&P 500 e Nasdaq 100, fortalecimento do dólar e aumento de volatilidade nos mercados globais, com impacto indireto na B3 e no mercado de commodities.",
-      "porQueImporta": "O ataque dos EUA a Cuba gerou volatilidade nos mercados globais, afetando investidores e a economia brasileira.",
+      "titulo": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-28T11:55:20.000Z",
+      "resumo": "A taxa de inadimplência nas operações de crédito bateu recorde, assim como o indicador de endividamento das famílias. O uso do cartão de crédito rotativo atingiu R$ 425 bilhões até novembro, superando o ano anterior.",
+      "porQueImporta": "A alta inadimplência e endividamento afetam o crédito e a confiança dos consumidores, impactando o consumo e a economia.",
       "nota": 9
     },
     {
-      "titulo": "Vale (VALE3) pode surpreender em 2027? O que dizem os gráficos e os fundamentos",
-      "url": "https://www.infomoney.com.br/mercados/vale-vale3-2027-analise-tecnica-fundamentos/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-28T11:00:00.000Z",
-      "resumo": "A ação da Vale (VALE3) caiu mais de 38% desde o pico histórico, mas gráficos e fundamentos indicam possível recuperação, apesar de resultados modestos e dividendos menores.",
-      "porQueImporta": "Vale é referência no setor de mineração; sua recuperação pode influenciar o mercado de ações e a economia brasileira.",
+      "titulo": "Dólar oscila e Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-28T12:00:24.000Z",
+      "resumo": "O dólar oscila e o Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba, refletindo impactos no mercado brasileiro e na economia.",
+      "porQueImporta": "A volatilidade do dólar e do Ibovespa influencia investimentos e custos de importação, afetando o poder de compra e a inflação.",
       "nota": 8
     },
     {
-      "titulo": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-      "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-28T10:11:58.000Z",
-      "resumo": "Singapore processa Megaspeed por suposto desvio de chips Nvidia, destacando a pressão de Washington para impedir que tecnologia avançada seja transferida para a China, com implicações para o setor de tecnologia.",
-      "porQueImporta": "A acusação de Singapore demonstra a tensão entre tecnologia avançada e controle de exportação, afetando empresas globais e a economia brasileira de TI.",
-      "nota": 7
+      "titulo": "From AI bets to oil shocks: turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-28T13:29:58.000Z",
+      "resumo": "O ano de 2026 foi turbulento, com apostas em IA, choques no petróleo e reversão na política monetária, resultando em um rally recorde nas ações e volatilidade nos mercados.",
+      "porQueImporta": "Os choques de AI e petróleo moldam o cenário de investimentos e risco, afetando os mercados globais e a política monetária.",
+      "nota": 8
     }
   ]
 }

@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 28/12/2026, 08:09 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 28/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Como o ataque dos EUA a Cuba pode mexer com os mercados nos últimos pregões do ano
+## 1. Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano
 
-O ataque militar dos EUA a Cuba provocou queda nos futuros do S&P 500 e Nasdaq 100, fortalecimento do dólar e aumento de volatilidade nos mercados globais, com impacto indireto na B3 e no mercado de commodities.
+A taxa de inadimplência nas operações de crédito bateu recorde, assim como o indicador de endividamento das famílias. O uso do cartão de crédito rotativo atingiu R$ 425 bilhões até novembro, superando o ano anterior.
 
-**Por que importa:** O ataque dos EUA a Cuba gerou volatilidade nos mercados globais, afetando investidores e a economia brasileira.
+**Por que importa:** A alta inadimplência e endividamento afetam o crédito e a confiança dos consumidores, impactando o consumo e a economia.
 
-Nota 9/10 · Exame · 28/12/2026, 05:04 · [Ler matéria](https://exame.com/invest/mercados/ataque-cuba-dolar-bolsas-b3/)
+Nota 9/10 · G1 Economia · 28/12/2026, 08:55 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml)
 
-## 2. Vale (VALE3) pode surpreender em 2027? O que dizem os gráficos e os fundamentos
+## 2. Dólar oscila e Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba
 
-A ação da Vale (VALE3) caiu mais de 38% desde o pico histórico, mas gráficos e fundamentos indicam possível recuperação, apesar de resultados modestos e dividendos menores.
+O dólar oscila e o Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba, refletindo impactos no mercado brasileiro e na economia.
 
-**Por que importa:** Vale é referência no setor de mineração; sua recuperação pode influenciar o mercado de ações e a economia brasileira.
+**Por que importa:** A volatilidade do dólar e do Ibovespa influencia investimentos e custos de importação, afetando o poder de compra e a inflação.
 
-Nota 8/10 · InfoMoney · 28/12/2026, 08:00 · [Ler matéria](https://www.infomoney.com.br/mercados/vale-vale3-2027-analise-tecnica-fundamentos/)
+Nota 8/10 · G1 Economia · 28/12/2026, 09:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml)
 
-## 3. Singapore Charges Megaspeed in Nvidia Chip Diversion Case
+## 3. From AI bets to oil shocks: turbulent 2026 in six charts
 
-Singapore processa Megaspeed por suposto desvio de chips Nvidia, destacando a pressão de Washington para impedir que tecnologia avançada seja transferida para a China, com implicações para o setor de tecnologia.
+O ano de 2026 foi turbulento, com apostas em IA, choques no petróleo e reversão na política monetária, resultando em um rally recorde nas ações e volatilidade nos mercados.
 
-**Por que importa:** A acusação de Singapore demonstra a tensão entre tecnologia avançada e controle de exportação, afetando empresas globais e a economia brasileira de TI.
+**Por que importa:** Os choques de AI e petróleo moldam o cenário de investimentos e risco, afetando os mercados globais e a política monetária.
 
-Nota 7/10 · NYT Business · 28/12/2026, 07:11 · [Ler matéria](https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html)
+Nota 8/10 · CNBC Finance · 28/12/2026, 10:29 · [Ler matéria](https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html)
