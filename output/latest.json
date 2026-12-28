@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-28T15:00:31.546Z",
+  "geradoEm": "2026-12-28T21:00:37.465Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-28T11:55:20.000Z",
-      "resumo": "A taxa de inadimplência nas operações de crédito bateu recorde, assim como o indicador de endividamento das famílias. O uso do cartão de crédito rotativo atingiu R$ 425 bilhões até novembro, superando o ano anterior.",
-      "porQueImporta": "A alta inadimplência e endividamento afetam o crédito e a confiança dos consumidores, impactando o consumo e a economia.",
+      "titulo": "Juros mais altos acrescentam 4 pontos à dívida pública projetada para 2036, diz Tesouro",
+      "url": "https://exame.com/economia/juros-mais-altos-acrescentam-4-pontos-a-divida-publica-projetada-para-2036-diz-tesouro/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-28T17:32:39.000Z",
+      "resumo": "O Tesouro Nacional projeta que juros mais altos acrescentarão cerca de 4 pontos percentuais à dívida pública até 2036, elevando a dívida bruta do governo geral de 83,8% do PIB em 2026 para 92,1% em 2031, antes de recuar para 88% em 2036.",
+      "porQueImporta": "A projeção de juros mais altos aumenta a dívida pública, afetando finanças públicas e custos de empréstimos.",
       "nota": 9
     },
     {
-      "titulo": "Dólar oscila e Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-28T12:00:24.000Z",
-      "resumo": "O dólar oscila e o Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba, refletindo impactos no mercado brasileiro e na economia.",
-      "porQueImporta": "A volatilidade do dólar e do Ibovespa influencia investimentos e custos de importação, afetando o poder de compra e a inflação.",
+      "titulo": "Fundação Grupo Boticário gerou quase R$ 1 bi para o país a partir da conservação da natureza",
+      "url": "https://exame.com/esg/fundacao-grupo-boticario-gerou-quase-r-1-bi-para-o-pais-a-partir-da-conservacao-da-natureza/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-28T17:50:05.000Z",
+      "resumo": "A Fundação Grupo Boticário gerou quase R$ 1 bi para o país a partir da conservação da natureza, segundo estudo da Unicamp, evidenciando que 35 anos de investimentos na biodiversidade impulsionaram empregos e a economia.",
+      "porQueImporta": "Investimentos em conservação geram quase R$ 1 bi, mostrando impacto econômico positivo da preservação ambiental.",
       "nota": 8
     },
     {
-      "titulo": "From AI bets to oil shocks: turbulent 2026 in six charts",
-      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-28T13:29:58.000Z",
-      "resumo": "O ano de 2026 foi turbulento, com apostas em IA, choques no petróleo e reversão na política monetária, resultando em um rally recorde nas ações e volatilidade nos mercados.",
-      "porQueImporta": "Os choques de AI e petróleo moldam o cenário de investimentos e risco, afetando os mercados globais e a política monetária.",
-      "nota": 8
+      "titulo": "Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-28T20:32:56.000Z",
+      "resumo": "O dólar fechou em alta, cotado a R$ 5,68, após os EUA atacarem Cuba, o que pode pressionar a inflação e aumentar custos de importação no Brasil.",
+      "porQueImporta": "A alta do dólar afeta o câmbio, inflação e custo de importações, impactando consumidores e empresas.",
+      "nota": 7
     }
   ]
 }

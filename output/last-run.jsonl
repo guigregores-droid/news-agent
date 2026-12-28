@@ -1,5 +1,5 @@
-{"t":"2026-12-28T15:00:28.858Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-28T15:00:29.467Z","evento":"modelo","passo":1,"tokensEntrada":2820,"tokensSaida":59,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-28T15:00:30.614Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":14}","ok":true,"tamanhoResultado":546}
-{"t":"2026-12-28T15:00:31.545Z","evento":"modelo","passo":2,"tokensEntrada":2978,"tokensSaida":330,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-28T15:00:31.546Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":14,\"nota\":9,\"porQueImporta\":\"A alta inadimplência e endividamento afetam o crédito e a confiança dos consumidores, impactando o consumo e a economia.\",\"resumo\":\"A taxa de inadimplência","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-28T21:00:35.756Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-28T21:00:36.347Z","evento":"modelo","passo":1,"tokensEntrada":2856,"tokensSaida":60,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-28T21:00:36.614Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":14}","ok":true,"tamanhoResultado":2527}
+{"t":"2026-12-28T21:00:37.463Z","evento":"modelo","passo":2,"tokensEntrada":3577,"tokensSaida":345,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-28T21:00:37.465Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":14,\"nota\":9,\"porQueImporta\":\"A projeção de juros mais altos aumenta a dívida pública, afetando finanças públicas e custos de empréstimos.\",\"resumo\":\"O Tesouro Nacional projeta que juro","ok":true,"tamanhoResultado":19}
