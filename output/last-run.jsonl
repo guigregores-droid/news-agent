@@ -1,3 +1,3 @@
-{"t":"2026-12-28T00:53:10.357Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-28T00:53:11.136Z","evento":"modelo","passo":1,"tokensEntrada":2764,"tokensSaida":404,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-28T00:53:11.139Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"O posicionamento do presidente dos EUA sobre o Fed influencia expectativas de política monetária global, afetando juros, inflação e mercados financeiros.\",\"","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-28T03:00:30.582Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-28T03:00:31.461Z","evento":"modelo","passo":1,"tokensEntrada":2758,"tokensSaida":279,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-28T03:00:31.465Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":2,\"nota\":9,\"porQueImporta\":\"As decisões do Fed afetam juros, inflação e mercados globais, impactando o custo de crédito no Brasil.\",\"resumo\":\"O presidente Trump afirmou que o Federal R","ok":true,"tamanhoResultado":19}

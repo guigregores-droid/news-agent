@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 27/12/2026, 21:53 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 28/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Trump diz que Fed é o "maior" inimigo dos EUA, à frente de China e Rússia
+## 1. The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
 
-Donald Trump afirmou que o Federal Reserve é o maior inimigo dos EUA, superando China e Rússia, em entrevista coletiva na cúpula do G20.
+O presidente Trump afirmou que o Federal Reserve é o maior inimigo dos EUA, chamando por redução das taxas de juros.
 
-**Por que importa:** O posicionamento do presidente dos EUA sobre o Fed influencia expectativas de política monetária global, afetando juros, inflação e mercados financeiros.
+**Por que importa:** As decisões do Fed afetam juros, inflação e mercados globais, impactando o custo de crédito no Brasil.
 
-Nota 9/10 · G1 Economia · 27/12/2026, 21:17 · [Ler matéria](https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml)
+Nota 9/10 · CNBC Finance · 27/12/2026, 23:29 · [Ler matéria](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html)
 
-## 2. Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda
+## 2. Trump recua e diz que não assinará lei que restringe chips à China
 
-Os modelos Onix, Polo e Kwid podem perder o benefício de IPI zero em janeiro, pois o incentivo fiscal termina em 31 de dezembro e a entrada em vigor do Imposto Seletivo foi adiada para março.
+Trump recua e diz que não assinará lei que restringe chips à China, após visita à APEC em Shenzhen.
 
-**Por que importa:** A perda do IPI zero em janeiro impacta diretamente o preço de veículos populares, alterando a competitividade e a demanda no mercado automotivo brasileiro.
+**Por que importa:** A legislação de controle de chips influencia relações comerciais e tecnologia, afetando empresas brasileiras que dependem de componentes chineses.
 
-Nota 8/10 · InfoMoney · 27/12/2026, 19:03 · [Ler matéria](https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/)
+Nota 8/10 · G1 Economia · 27/12/2026, 18:56 · [Ler matéria](https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml)
 
-## 3. Trump says he will not sign bill that puts tight limits on AI chip exports
+## 3. Sem as bets, 16 dos 20 clubes da Série A estão sem patrocínio master para 2027
 
-Donald Trump declarou que não assinará o projeto de lei que impõe limites rígidos às exportações de chips de IA, alegando que prejudicaria a relação com a China.
+Sem as bets, 16 dos 20 clubes da Série A estão sem patrocínio master para 2027, pois a proibição das casas de apostas suspendeu contratos milionários.
 
-**Por que importa:** A decisão de não assinar a lei de controle de chips pode afetar as relações comerciais com a China e a competitividade da indústria de semicondutores dos EUA.
+**Por que importa:** A suspensão de patrocínios de apostas altera a receita de clubes, podendo impactar salários e investimentos no futebol brasileiro.
 
-Nota 7/10 · BBC Business · 27/12/2026, 19:57 · [Ler matéria](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)
+Nota 7/10 · InfoMoney · 27/12/2026, 18:37 · [Ler matéria](https://www.infomoney.com.br/esportes/sem-as-bets-16-dos-20-clubes-da-serie-a-estao-sem-patrocinio-master-para-2027/)
