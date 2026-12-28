@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 28/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 28/12/2026, 08:09 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. 'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados
+## 1. Como o ataque dos EUA a Cuba pode mexer com os mercados nos últimos pregões do ano
 
-O governo federal sancionou a Lei nº 15.588/2026, que institui o Imposto Seletivo, com início de cobrança em fevereiro de 2026, aplicando taxas a produtos específicos.
+O ataque militar dos EUA a Cuba provocou queda nos futuros do S&P 500 e Nasdaq 100, fortalecimento do dólar e aumento de volatilidade nos mercados globais, com impacto indireto na B3 e no mercado de commodities.
 
-**Por que importa:** O novo imposto afeta diretamente o consumo e a inflação, impactando a vida de todos os brasileiros.
+**Por que importa:** O ataque dos EUA a Cuba gerou volatilidade nos mercados globais, afetando investidores e a economia brasileira.
 
-Nota 9/10 · G1 Economia · 28/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml)
+Nota 9/10 · Exame · 28/12/2026, 05:04 · [Ler matéria](https://exame.com/invest/mercados/ataque-cuba-dolar-bolsas-b3/)
 
-## 2. Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco
+## 2. Vale (VALE3) pode surpreender em 2027? O que dizem os gráficos e os fundamentos
 
-O economista Samuel Pessôa foi nomeado membro da nova equipe de Luiz Carlos Trabuco, após reunião com Lula, sinalizando possíveis ajustes fiscais ou de gastos públicos.
+A ação da Vale (VALE3) caiu mais de 38% desde o pico histórico, mas gráficos e fundamentos indicam possível recuperação, apesar de resultados modestos e dividendos menores.
 
-**Por que importa:** A composição da equipe de Trabuco pode definir a direção da política fiscal e monetária do país, influenciando juros e crescimento.
+**Por que importa:** Vale é referência no setor de mineração; sua recuperação pode influenciar o mercado de ações e a economia brasileira.
 
-Nota 8/10 · G1 Economia · 28/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml)
+Nota 8/10 · InfoMoney · 28/12/2026, 08:00 · [Ler matéria](https://www.infomoney.com.br/mercados/vale-vale3-2027-analise-tecnica-fundamentos/)
 
-## 3. Da euforia ao circuit breaker: os momentos que marcaram o Ibovespa em 2026
+## 3. Singapore Charges Megaspeed in Nvidia Chip Diversion Case
 
-O Ibovespa viveu em 2026 momentos de extremos, com recordes históricos, maior alta diária desde 2020, queda após as eleições e recuperação impulsionada por mudanças na equipe econômica.
+Singapore processa Megaspeed por suposto desvio de chips Nvidia, destacando a pressão de Washington para impedir que tecnologia avançada seja transferida para a China, com implicações para o setor de tecnologia.
 
-**Por que importa:** Os movimentos extremos do Ibovespa refletem a volatilidade do mercado brasileiro, afetando investidores e a percepção de risco do país.
+**Por que importa:** A acusação de Singapore demonstra a tensão entre tecnologia avançada e controle de exportação, afetando empresas globais e a economia brasileira de TI.
 
-Nota 7/10 · InfoMoney · 28/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026/)
+Nota 7/10 · NYT Business · 28/12/2026, 07:11 · [Ler matéria](https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html)
