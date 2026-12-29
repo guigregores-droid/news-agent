@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 29/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 29/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”
+## 1. Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20
 
-Casas Bahia registrou prejuízo de R$ 661 milhões em outubro, com queda de 63,6% no lucro em relação a setembro, enquanto a receita recuou 12% e o patrimônio líquido ficou negativo em R$ 13,3 bilhões.
+A lei que amplia a licença-paternidade no Brasil, sancionada pelo presidente Lula, começa a valer nesta sexta, alterando direitos e benefícios para os trabalhadores.
 
-**Por que importa:** Impacto direto nas finanças dos consumidores e no mercado varejista.
+**Por que importa:** A ampliação da licença-paternidade pode influenciar a produtividade e o equilíbrio familiar, afetando o mercado de trabalho e a economia doméstica.
 
-Nota 9/10 · InfoMoney · 28/12/2026, 23:11 · [Ler matéria](https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/)
+Nota 9/10 · G1 Economia · 29/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml)
 
-## 2. Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE
+## 2. Recuperações judiciais e extrajudiciais crescem em 2026; relembre grandes casos
 
-A CCEE projeta que a conta de luz não terá cobrança extra em 2027, mantendo a bandeira verde até início de 2028, mas prevê possível acionamento da bandeira amarela em outubro e novembro.
+Recuperações judiciais e extrajudiciais cresceram em 2026, com Raízen, Casas Bahia e Grupo Pão de Açúcar renegociando dívidas, refletindo desafios financeiros corporativos.
 
-**Por que importa:** Alterará o custo de energia para milhões de brasileiros em 2027.
+**Por que importa:** O aumento das recuperações judiciais e extrajudiciais indica pressão sobre o endividamento de grandes empresas, impactando o crédito e o mercado financeiro.
 
-Nota 8/10 · InfoMoney · 28/12/2026, 22:54 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee/)
+Nota 8/10 · InfoMoney · 29/12/2026, 05:00 · [Ler matéria](https://www.infomoney.com.br/business/recuperacoes-judiciais-e-extrajudiciais-crescem-em-2026-relembre-grandes-casos/)
 
-## 3. Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística
+## 3. Big Deals Dominated 2026. Can 2027 Repeat That Success?
 
-O Mercado Livre amplia aposta na descarbonização de sua logística, reorganizando rotas para usar biometano, projeto desenvolvido com a Transmaroni que venceu o prêmio da Abralog 2026.
+Em 2026, grandes fusões e IPOs, principalmente ligados à IA, dominaram as transações, e a pergunta é se 2027 repetirá esse sucesso.
 
-**Por que importa:** Relevante para investidores e para a estratégia de sustentabilidade das empresas.
+**Por que importa:** As grandes fusões e aquisições impulsionam a dinâmica de mercado e a competitividade, influenciando setores e investidores globais.
 
-Nota 7/10 · Exame · 28/12/2026, 15:30 · [Ler matéria](https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/)
+Nota 8/10 · NYT Business · 28/12/2026, 09:13 · [Ler matéria](https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html)

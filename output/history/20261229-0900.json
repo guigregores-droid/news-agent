@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-29T09:00:35.531Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-29T08:00:00.000Z",
+      "resumo": "A lei que amplia a licença-paternidade no Brasil, sancionada pelo presidente Lula, começa a valer nesta sexta, alterando direitos e benefícios para os trabalhadores.",
+      "porQueImporta": "A ampliação da licença-paternidade pode influenciar a produtividade e o equilíbrio familiar, afetando o mercado de trabalho e a economia doméstica.",
+      "nota": 9
+    },
+    {
+      "titulo": "Recuperações judiciais e extrajudiciais crescem em 2026; relembre grandes casos",
+      "url": "https://www.infomoney.com.br/business/recuperacoes-judiciais-e-extrajudiciais-crescem-em-2026-relembre-grandes-casos/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-29T08:00:00.000Z",
+      "resumo": "Recuperações judiciais e extrajudiciais cresceram em 2026, com Raízen, Casas Bahia e Grupo Pão de Açúcar renegociando dívidas, refletindo desafios financeiros corporativos.",
+      "porQueImporta": "O aumento das recuperações judiciais e extrajudiciais indica pressão sobre o endividamento de grandes empresas, impactando o crédito e o mercado financeiro.",
+      "nota": 8
+    },
+    {
+      "titulo": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+      "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-28T12:13:51.000Z",
+      "resumo": "Em 2026, grandes fusões e IPOs, principalmente ligados à IA, dominaram as transações, e a pergunta é se 2027 repetirá esse sucesso.",
+      "porQueImporta": "As grandes fusões e aquisições impulsionam a dinâmica de mercado e a competitividade, influenciando setores e investidores globais.",
+      "nota": 8
+    }
+  ]
+}
