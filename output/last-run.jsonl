@@ -1,5 +1,5 @@
-{"t":"2026-12-28T21:00:35.756Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-28T21:00:36.347Z","evento":"modelo","passo":1,"tokensEntrada":2856,"tokensSaida":60,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-28T21:00:36.614Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":14}","ok":true,"tamanhoResultado":2527}
-{"t":"2026-12-28T21:00:37.463Z","evento":"modelo","passo":2,"tokensEntrada":3577,"tokensSaida":345,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-28T21:00:37.465Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":14,\"nota\":9,\"porQueImporta\":\"A projeção de juros mais altos aumenta a dívida pública, afetando finanças públicas e custos de empréstimos.\",\"resumo\":\"O Tesouro Nacional projeta que juro","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-29T00:08:45.380Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-29T00:08:45.832Z","evento":"modelo","passo":1,"tokensEntrada":2818,"tokensSaida":72,"ferramentas":["ler_artigo"]}
+{"t":"2026-12-29T00:08:45.904Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":4}","ok":true,"tamanhoResultado":2526}
+{"t":"2026-12-29T00:08:46.492Z","evento":"modelo","passo":2,"tokensEntrada":3422,"tokensSaida":364,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-29T00:08:46.494Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"A variação nos preços do petróleo afeta diretamente a inflação e os custos de energia no Brasil, impactando consumidores e empresas.\",\"resumo\":\"Os contratos","ok":true,"tamanhoResultado":19}
