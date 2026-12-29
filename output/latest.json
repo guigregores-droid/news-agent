@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-29T21:00:52.861Z",
+  "geradoEm": "2026-12-29T21:47:14.511Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso",
-      "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/",
+      "titulo": "Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel",
+      "url": "https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-29T20:58:02.000Z",
-      "resumo": "A ação da Magalu (MGLU3) caiu mais de 19% após a empresa negar tratativas com a JD, enquanto o JPMorgan espera que o ganho da véspera seja desfeito, mas mantém o aumento de capital no radar.",
-      "porQueImporta": "A queda de 19% na ação da Magalu reflete preocupações sobre sua estrutura de capital e pode afetar investidores e o mercado de varejo.",
+      "publicadoEm": "2026-12-29T21:20:27.000Z",
+      "resumo": "O governo brasileiro iniciou processo de reciprocidade contra a UE por embargo a carnes e mel, alegando falta de transparência e tratamento discriminatório nas restrições europeias às exportações brasileiras.",
+      "porQueImporta": "Impacto direto nas exportações brasileiras e nas relações comerciais com a UE.",
       "nota": 9
     },
     {
-      "titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-29T17:36:17.000Z",
-      "resumo": "As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, melhor saldo para o mês em dois anos, segundo o Ministério da Fazenda.",
-      "porQueImporta": "O déficit primário de R$ 9,06 bilhões em novembro indica a pressão sobre as contas públicas e pode influenciar decisões de política fiscal e de juros.",
+      "titulo": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-29T21:35:56.000Z",
+      "resumo": "O Ibovespa fechou em alta de 0,82%, impulsionado pelo apoio da Petrobras, embora o volume de negociação tenha sido reduzido.",
+      "porQueImporta": "Reflete a performance do mercado acionário brasileiro e a influência de grandes empresas.",
       "nota": 8
     },
     {
-      "titulo": "ANP: Preço do etanol sobe em 17 Estados e no DF, cai em seis e fica estável em dois",
-      "url": "https://www.infomoney.com.br/economia/anp-preco-do-etanol-sobe-em-17-estados-e-no-df-cai-em-seis-e-fica-estavel-em-dois/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-29T20:55:46.000Z",
-      "resumo": "O preço médio nacional do etanol permaneceu em R$ 4,38 por litro na semana de 20 a 26 de dezembro; em São Paulo subiu 0,95%, para R$ 4,27, enquanto em 17 estados subiu e em seis caiu.",
-      "porQueImporta": "A variação nos preços do etanol afeta custos de produção e consumo, impactando a economia rural e o setor de combustíveis.",
+      "titulo": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-29T17:31:00.000Z",
+      "resumo": "A crescente tensão nas vias marítimas ao redor de Cuba pode elevar os custos de seguro e frete para rotas de energia dos EUA, segundo analistas.",
+      "porQueImporta": "Aumenta os custos de frete e seguro para rotas de energia dos EUA, afetando preços e logística internacional.",
       "nota": 7
     }
   ]

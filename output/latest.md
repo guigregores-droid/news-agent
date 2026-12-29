@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 29/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 29/12/2026, 18:47 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso
+## 1. Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel
 
-A ação da Magalu (MGLU3) caiu mais de 19% após a empresa negar tratativas com a JD, enquanto o JPMorgan espera que o ganho da véspera seja desfeito, mas mantém o aumento de capital no radar.
+O governo brasileiro iniciou processo de reciprocidade contra a UE por embargo a carnes e mel, alegando falta de transparência e tratamento discriminatório nas restrições europeias às exportações brasileiras.
 
-**Por que importa:** A queda de 19% na ação da Magalu reflete preocupações sobre sua estrutura de capital e pode afetar investidores e o mercado de varejo.
+**Por que importa:** Impacto direto nas exportações brasileiras e nas relações comerciais com a UE.
 
-Nota 9/10 · InfoMoney · 29/12/2026, 17:58 · [Ler matéria](https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/)
+Nota 9/10 · InfoMoney · 29/12/2026, 18:20 · [Ler matéria](https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/)
 
-## 2. Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos
+## 2. Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido
 
-As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, melhor saldo para o mês em dois anos, segundo o Ministério da Fazenda.
+O Ibovespa fechou em alta de 0,82%, impulsionado pelo apoio da Petrobras, embora o volume de negociação tenha sido reduzido.
 
-**Por que importa:** O déficit primário de R$ 9,06 bilhões em novembro indica a pressão sobre as contas públicas e pode influenciar decisões de política fiscal e de juros.
+**Por que importa:** Reflete a performance do mercado acionário brasileiro e a influência de grandes empresas.
 
-Nota 8/10 · G1 Economia · 29/12/2026, 14:36 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml)
+Nota 8/10 · InfoMoney · 29/12/2026, 18:35 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/)
 
-## 3. ANP: Preço do etanol sobe em 17 Estados e no DF, cai em seis e fica estável em dois
+## 3. Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
 
-O preço médio nacional do etanol permaneceu em R$ 4,38 por litro na semana de 20 a 26 de dezembro; em São Paulo subiu 0,95%, para R$ 4,27, enquanto em 17 estados subiu e em seis caiu.
+A crescente tensão nas vias marítimas ao redor de Cuba pode elevar os custos de seguro e frete para rotas de energia dos EUA, segundo analistas.
 
-**Por que importa:** A variação nos preços do etanol afeta custos de produção e consumo, impactando a economia rural e o setor de combustíveis.
+**Por que importa:** Aumenta os custos de frete e seguro para rotas de energia dos EUA, afetando preços e logística internacional.
 
-Nota 7/10 · InfoMoney · 29/12/2026, 17:55 · [Ler matéria](https://www.infomoney.com.br/economia/anp-preco-do-etanol-sobe-em-17-estados-e-no-df-cai-em-seis-e-fica-estavel-em-dois/)
+Nota 7/10 · NYT Business · 29/12/2026, 14:31 · [Ler matéria](https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html)
