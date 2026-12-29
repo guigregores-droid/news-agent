@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-29T15:00:44.710Z",
+  "geradoEm": "2026-12-29T21:00:52.861Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-29T14:55:53.000Z",
-      "resumo": "O Banco Central exigirá autorização prévia para que instituições ofereçam empréstimos no momento de fazer um PIX, alterando a dinâmica de crédito instantâneo.",
-      "porQueImporta": "Regulação do Banco Central afeta empréstimos instantâneos via PIX, impactando consumidores e instituições financeiras.",
+      "titulo": "Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso",
+      "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-29T20:58:02.000Z",
+      "resumo": "A ação da Magalu (MGLU3) caiu mais de 19% após a empresa negar tratativas com a JD, enquanto o JPMorgan espera que o ganho da véspera seja desfeito, mas mantém o aumento de capital no radar.",
+      "porQueImporta": "A queda de 19% na ação da Magalu reflete preocupações sobre sua estrutura de capital e pode afetar investidores e o mercado de varejo.",
       "nota": 9
     },
     {
-      "titulo": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+      "titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
       "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-29T12:00:23.000Z",
-      "resumo": "O desemprego ficou em 5% no trimestre encerrado em novembro, a menor taxa da série histórica, com 5,5 milhões de brasileiros sem emprego.",
-      "porQueImporta": "Taxa de desemprego em nível mais baixo da série histórica influencia consumo e políticas públicas.",
+      "publicadoEm": "2026-12-29T17:36:17.000Z",
+      "resumo": "As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, melhor saldo para o mês em dois anos, segundo o Ministério da Fazenda.",
+      "porQueImporta": "O déficit primário de R$ 9,06 bilhões em novembro indica a pressão sobre as contas públicas e pode influenciar decisões de política fiscal e de juros.",
       "nota": 8
     },
     {
-      "titulo": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-29T11:08:04.000Z",
-      "resumo": "O IGP-M fechou 2026 em alta de 6,73%, indicando aumento da inflação do aluguel e pressão sobre custos de habitação.",
-      "porQueImporta": "A alta do IGP-M afeta preços de aluguel e inflação geral, impactando famílias e investimentos imobiliários.",
+      "titulo": "ANP: Preço do etanol sobe em 17 Estados e no DF, cai em seis e fica estável em dois",
+      "url": "https://www.infomoney.com.br/economia/anp-preco-do-etanol-sobe-em-17-estados-e-no-df-cai-em-seis-e-fica-estavel-em-dois/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-29T20:55:46.000Z",
+      "resumo": "O preço médio nacional do etanol permaneceu em R$ 4,38 por litro na semana de 20 a 26 de dezembro; em São Paulo subiu 0,95%, para R$ 4,27, enquanto em 17 estados subiu e em seis caiu.",
+      "porQueImporta": "A variação nos preços do etanol afeta custos de produção e consumo, impactando a economia rural e o setor de combustíveis.",
       "nota": 7
     }
   ]

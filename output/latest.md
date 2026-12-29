@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 29/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 29/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX
+## 1. Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso
 
-O Banco Central exigirá autorização prévia para que instituições ofereçam empréstimos no momento de fazer um PIX, alterando a dinâmica de crédito instantâneo.
+A ação da Magalu (MGLU3) caiu mais de 19% após a empresa negar tratativas com a JD, enquanto o JPMorgan espera que o ganho da véspera seja desfeito, mas mantém o aumento de capital no radar.
 
-**Por que importa:** Regulação do Banco Central afeta empréstimos instantâneos via PIX, impactando consumidores e instituições financeiras.
+**Por que importa:** A queda de 19% na ação da Magalu reflete preocupações sobre sua estrutura de capital e pode afetar investidores e o mercado de varejo.
 
-Nota 9/10 · G1 Economia · 29/12/2026, 11:55 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml)
+Nota 9/10 · InfoMoney · 29/12/2026, 17:58 · [Ler matéria](https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/)
 
-## 2. Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde
+## 2. Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos
 
-O desemprego ficou em 5% no trimestre encerrado em novembro, a menor taxa da série histórica, com 5,5 milhões de brasileiros sem emprego.
+As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, melhor saldo para o mês em dois anos, segundo o Ministério da Fazenda.
 
-**Por que importa:** Taxa de desemprego em nível mais baixo da série histórica influencia consumo e políticas públicas.
+**Por que importa:** O déficit primário de R$ 9,06 bilhões em novembro indica a pressão sobre as contas públicas e pode influenciar decisões de política fiscal e de juros.
 
-Nota 8/10 · G1 Economia · 29/12/2026, 09:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml)
+Nota 8/10 · G1 Economia · 29/12/2026, 14:36 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml)
 
-## 3. IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?
+## 3. ANP: Preço do etanol sobe em 17 Estados e no DF, cai em seis e fica estável em dois
 
-O IGP-M fechou 2026 em alta de 6,73%, indicando aumento da inflação do aluguel e pressão sobre custos de habitação.
+O preço médio nacional do etanol permaneceu em R$ 4,38 por litro na semana de 20 a 26 de dezembro; em São Paulo subiu 0,95%, para R$ 4,27, enquanto em 17 estados subiu e em seis caiu.
 
-**Por que importa:** A alta do IGP-M afeta preços de aluguel e inflação geral, impactando famílias e investimentos imobiliários.
+**Por que importa:** A variação nos preços do etanol afeta custos de produção e consumo, impactando a economia rural e o setor de combustíveis.
 
-Nota 7/10 · G1 Economia · 29/12/2026, 08:08 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml)
+Nota 7/10 · InfoMoney · 29/12/2026, 17:55 · [Ler matéria](https://www.infomoney.com.br/economia/anp-preco-do-etanol-sobe-em-17-estados-e-no-df-cai-em-seis-e-fica-estavel-em-dois/)
