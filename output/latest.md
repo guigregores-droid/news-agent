@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 28/12/2026, 21:08 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 29/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba
+## 1. Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”
 
-Os contratos futuros do Brent caíram 0,7% para US$90,15 por barril e o WTI despencou 1,3% para US$79,89, após o ataque militar dos EUA a Cuba, mostrando a sensibilidade dos mercados petrolíferos a eventos geopolíticos.
+Casas Bahia registrou prejuízo de R$ 661 milhões em outubro, com queda de 63,6% no lucro em relação a setembro, enquanto a receita recuou 12% e o patrimônio líquido ficou negativo em R$ 13,3 bilhões.
 
-**Por que importa:** A variação nos preços do petróleo afeta diretamente a inflação e os custos de energia no Brasil, impactando consumidores e empresas.
+**Por que importa:** Impacto direto nas finanças dos consumidores e no mercado varejista.
 
-Nota 9/10 · InfoMoney · 28/12/2026, 19:13 · [Ler matéria](https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba/)
+Nota 9/10 · InfoMoney · 28/12/2026, 23:11 · [Ler matéria](https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/)
 
-## 2. Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas
+## 2. Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE
 
-As Filipinas prorrogam a proibição de importação de carne suína por mais 30 dias, permitindo apenas isenções limitadas, o que pode restringir o mercado de exportação brasileira para o país.
+A CCEE projeta que a conta de luz não terá cobrança extra em 2027, mantendo a bandeira verde até início de 2028, mas prevê possível acionamento da bandeira amarela em outubro e novembro.
 
-**Por que importa:** A extensão da proibição de carne suína nas Filipinas pode reduzir as importações brasileiras, afetando a indústria agropecuária e os preços internos.
+**Por que importa:** Alterará o custo de energia para milhões de brasileiros em 2027.
 
-Nota 8/10 · G1 Economia · 28/12/2026, 16:50 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml)
+Nota 8/10 · InfoMoney · 28/12/2026, 22:54 · [Ler matéria](https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee/)
 
-## 3. China inaugura trem-bala que liga Pequim a Xangai em pouco mais de quatro horas
+## 3. Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística
 
-A China inaugurou um trem-bala que liga Pequim a Xangai em pouco mais de quatro horas, percorrendo 1.318 quilômetros sem paradas intermediárias, com trens atingindo velocidade de até 350 km/h.
+O Mercado Livre amplia aposta na descarbonização de sua logística, reorganizando rotas para usar biometano, projeto desenvolvido com a Transmaroni que venceu o prêmio da Abralog 2026.
 
-**Por que importa:** O novo trem-bala entre Pequim e Xangai demonstra avanços em infraestrutura que podem inspirar projetos semelhantes no Brasil, influenciando logística e competitividade.
+**Por que importa:** Relevante para investidores e para a estratégia de sustentabilidade das empresas.
 
-Nota 7/10 · Exame · 28/12/2026, 15:41 · [Ler matéria](https://exame.com/mundo/china-inaugura-trem-bala-que-liga-pequim-a-xangai-em-pouco-mais-de-quatro-horas/)
+Nota 7/10 · Exame · 28/12/2026, 15:30 · [Ler matéria](https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/)

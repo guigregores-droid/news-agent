@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-29T00:08:46.494Z",
+  "geradoEm": "2026-12-29T03:00:30.649Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
-      "url": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba/",
+      "titulo": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
+      "url": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-28T22:13:01.000Z",
-      "resumo": "Os contratos futuros do Brent caíram 0,7% para US$90,15 por barril e o WTI despencou 1,3% para US$79,89, após o ataque militar dos EUA a Cuba, mostrando a sensibilidade dos mercados petrolíferos a eventos geopolíticos.",
-      "porQueImporta": "A variação nos preços do petróleo afeta diretamente a inflação e os custos de energia no Brasil, impactando consumidores e empresas.",
+      "publicadoEm": "2026-12-29T02:11:46.000Z",
+      "resumo": "Casas Bahia registrou prejuízo de R$ 661 milhões em outubro, com queda de 63,6% no lucro em relação a setembro, enquanto a receita recuou 12% e o patrimônio líquido ficou negativo em R$ 13,3 bilhões.",
+      "porQueImporta": "Impacto direto nas finanças dos consumidores e no mercado varejista.",
       "nota": 9
     },
     {
-      "titulo": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-28T19:50:18.000Z",
-      "resumo": "As Filipinas prorrogam a proibição de importação de carne suína por mais 30 dias, permitindo apenas isenções limitadas, o que pode restringir o mercado de exportação brasileira para o país.",
-      "porQueImporta": "A extensão da proibição de carne suína nas Filipinas pode reduzir as importações brasileiras, afetando a indústria agropecuária e os preços internos.",
+      "titulo": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
+      "url": "https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-29T01:54:14.000Z",
+      "resumo": "A CCEE projeta que a conta de luz não terá cobrança extra em 2027, mantendo a bandeira verde até início de 2028, mas prevê possível acionamento da bandeira amarela em outubro e novembro.",
+      "porQueImporta": "Alterará o custo de energia para milhões de brasileiros em 2027.",
       "nota": 8
     },
     {
-      "titulo": "China inaugura trem-bala que liga Pequim a Xangai em pouco mais de quatro horas",
-      "url": "https://exame.com/mundo/china-inaugura-trem-bala-que-liga-pequim-a-xangai-em-pouco-mais-de-quatro-horas/",
+      "titulo": "Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística",
+      "url": "https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/",
       "fonte": "Exame",
-      "publicadoEm": "2026-12-28T18:41:39.000Z",
-      "resumo": "A China inaugurou um trem-bala que liga Pequim a Xangai em pouco mais de quatro horas, percorrendo 1.318 quilômetros sem paradas intermediárias, com trens atingindo velocidade de até 350 km/h.",
-      "porQueImporta": "O novo trem-bala entre Pequim e Xangai demonstra avanços em infraestrutura que podem inspirar projetos semelhantes no Brasil, influenciando logística e competitividade.",
+      "publicadoEm": "2026-12-28T18:30:59.000Z",
+      "resumo": "O Mercado Livre amplia aposta na descarbonização de sua logística, reorganizando rotas para usar biometano, projeto desenvolvido com a Transmaroni que venceu o prêmio da Abralog 2026.",
+      "porQueImporta": "Relevante para investidores e para a estratégia de sustentabilidade das empresas.",
       "nota": 7
     }
   ]
