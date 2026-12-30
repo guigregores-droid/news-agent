@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-30T15:00:34.384Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-30T12:11:14.000Z",
+      "resumo": "As estatais federais acumularam déficit de R$ 11,8 bilhões de janeiro a novembro, mais que o dobro do ano anterior, segundo o Banco Central.",
+      "porQueImporta": "O déficit recorde das estatais aumenta a pressão sobre a dívida pública e os juros.",
+      "nota": 10
+    },
+    {
+      "titulo": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-30T13:37:23.000Z",
+      "resumo": "O Brasil registrou 12,75 mil empregos formais em novembro, o pior resultado desde 2020, segundo o Ministério do Trabalho e Emprego.",
+      "porQueImporta": "O número de empregos formais afeta o consumo e a confiança do mercado.",
+      "nota": 9
+    },
+    {
+      "titulo": "Dólar opera em queda de olho em ata do Fed; Ibovespa avança",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-30T12:00:11.000Z",
+      "resumo": "O dólar operou em queda enquanto o mercado aguarda a ata do Fed; o Ibovespa avançou, refletindo expectativas sobre a política monetária.",
+      "porQueImporta": "A variação do dólar influencia o custo de importação e a inflação doméstica.",
+      "nota": 8
+    }
+  ]
+}

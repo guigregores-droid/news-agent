@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 30/12/2026, 07:31 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 30/12/2026, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Ata do Fed, dados de mercado de trabalho e mais destaques desta quarta-feira
+## 1. Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado
 
-A ata do Fed, dados de mercado de trabalho e outras informações relevantes foram divulgados, destacando os principais pontos que podem movimentar os mercados nesta quarta-feira (30).
+As estatais federais acumularam déficit de R$ 11,8 bilhões de janeiro a novembro, mais que o dobro do ano anterior, segundo o Banco Central.
 
-**Por que importa:** Os dados do Fed e do mercado de trabalho influenciam diretamente as taxas de juros, inflação e o custo de crédito no Brasil.
+**Por que importa:** O déficit recorde das estatais aumenta a pressão sobre a dívida pública e os juros.
 
-Nota 9/10 · InfoMoney · 30/12/2026, 06:20 · [Ler matéria](https://www.infomoney.com.br/mercados/ata-do-fed-dados-de-mercado-de-trabalho-e-mais-destaques-desta-quarta-feira/)
+Nota 10/10 · G1 Economia · 30/12/2026, 09:11 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml)
 
-## 2. 32 ativos mais que dobram volume de negociação na B3 em 2026; veja quais
+## 2. Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho
 
-32 ativos tiveram volume de negociação dobrado na B3 em 2026, com o giro diário do grupo saltando de R$ 1,19 bilhão para R$ 3,03 bilhões; Banco Pine lidera o ranking.
+O Brasil registrou 12,75 mil empregos formais em novembro, o pior resultado desde 2020, segundo o Ministério do Trabalho e Emprego.
 
-**Por que importa:** O aumento de volume de negociação na B3 reflete maior liquidez e pode impactar os preços das ações brasileiras.
+**Por que importa:** O número de empregos formais afeta o consumo e a confiança do mercado.
 
-Nota 8/10 · InfoMoney · 30/12/2026, 07:00 · [Ler matéria](https://www.infomoney.com.br/mercados/32-ativos-cresceram-mais-de-100-volume-de-negociacao-em-2026/)
+Nota 9/10 · G1 Economia · 30/12/2026, 10:37 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml)
 
-## 3. Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027
+## 3. Dólar opera em queda de olho em ata do Fed; Ibovespa avança
 
-Em 2027, o MEI terá mudanças como a declaração Anual do Simples Nacional (DASN-SIMEI) e novas regras de faturamento e perdão de dívidas, impactando os microempreendedores individuais.
+O dólar operou em queda enquanto o mercado aguarda a ata do Fed; o Ibovespa avançou, refletindo expectativas sobre a política monetária.
 
-**Por que importa:** As mudanças para o MEI em 2027 alteram obrigações fiscais e podem afetar a viabilidade de microempreendedores no país.
+**Por que importa:** A variação do dólar influencia o custo de importação e a inflação doméstica.
 
-Nota 8/10 · G1 Economia · 30/12/2026, 03:00 · [Ler matéria](https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml)
+Nota 8/10 · G1 Economia · 30/12/2026, 09:00 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml)

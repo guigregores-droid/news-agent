@@ -1,3 +1,3 @@
-{"t":"2026-12-30T10:31:04.688Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-30T10:31:05.543Z","evento":"modelo","passo":1,"tokensEntrada":2756,"tokensSaida":366,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-30T10:31:05.546Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":11,\"nota\":9,\"porQueImporta\":\"Os dados do Fed e do mercado de trabalho influenciam diretamente as taxas de juros, inflação e o custo de crédito no Brasil.\",\"resumo\":\"A ata do Fed, dados","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-30T15:00:33.587Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-30T15:00:34.381Z","evento":"modelo","passo":1,"tokensEntrada":2826,"tokensSaida":258,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-30T15:00:34.384Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":8,\"nota\":9,\"porQueImporta\":\"O número de empregos formais afeta o consumo e a confiança do mercado.\",\"resumo\":\"O Brasil registrou 12,75 mil empregos formais em novembro, o pior resultad","ok":true,"tamanhoResultado":19}
