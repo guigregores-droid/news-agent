@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-30T03:00:25.479Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas",
+      "url": "https://www.infomoney.com.br/business/jf-dos-irmaos-batista-compra-mais-30-da-distribuidora-de-energia-do-amazonas/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-30T00:31:41.000Z",
+      "resumo": "J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas, passando a ter 94,09% da Âmbar Energia Amazonas, antiga Amazonas Energia; operação ainda depende do aval da Aneel.",
+      "porQueImporta": "A aquisição aumenta o controle da J&F sobre a distribuição de energia no Amazonas, influenciando preços e infraestrutura regional.",
+      "nota": 9
+    },
+    {
+      "titulo": "Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia",
+      "url": "https://exame.com/brasil/lei-da-reciprocidade-entenda-como-o-brasil-pode-retaliar-a-uniao-europeia/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-29T21:11:12.000Z",
+      "resumo": "Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia. Legislação permite a adoção de tarifas adicionais, restrições às importações e suspensão de concessões comerciais em resposta a barreiras impostas por outros países ou blocos.",
+      "porQueImporta": "A Lei da Reciprocidade pode levar ao aumento de tarifas e restrições de importação, afetando custos de produção e preços ao consumidor.",
+      "nota": 8
+    },
+    {
+      "titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-29T19:12:20.000Z",
+      "resumo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco. Rossano Maranhão Pinto Sergio Zacchi/Valor Econômico O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação do presidente Luiz Inácio Lula da Silva (PT).",
+      "porQueImporta": "A indicação de um novo presidente pode alterar a estratégia do Banco do Brasil, impactando crédito, juros e políticas monetárias.",
+      "nota": 8
+    }
+  ]
+}

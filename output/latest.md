@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 29/12/2026, 18:47 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 30/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel
+## 1. J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas
 
-O governo brasileiro iniciou processo de reciprocidade contra a UE por embargo a carnes e mel, alegando falta de transparência e tratamento discriminatório nas restrições europeias às exportações brasileiras.
+J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas, passando a ter 94,09% da Âmbar Energia Amazonas, antiga Amazonas Energia; operação ainda depende do aval da Aneel.
 
-**Por que importa:** Impacto direto nas exportações brasileiras e nas relações comerciais com a UE.
+**Por que importa:** A aquisição aumenta o controle da J&F sobre a distribuição de energia no Amazonas, influenciando preços e infraestrutura regional.
 
-Nota 9/10 · InfoMoney · 29/12/2026, 18:20 · [Ler matéria](https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/)
+Nota 9/10 · InfoMoney · 29/12/2026, 21:31 · [Ler matéria](https://www.infomoney.com.br/business/jf-dos-irmaos-batista-compra-mais-30-da-distribuidora-de-energia-do-amazonas/)
 
-## 2. Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido
+## 2. Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia
 
-O Ibovespa fechou em alta de 0,82%, impulsionado pelo apoio da Petrobras, embora o volume de negociação tenha sido reduzido.
+Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia. Legislação permite a adoção de tarifas adicionais, restrições às importações e suspensão de concessões comerciais em resposta a barreiras impostas por outros países ou blocos.
 
-**Por que importa:** Reflete a performance do mercado acionário brasileiro e a influência de grandes empresas.
+**Por que importa:** A Lei da Reciprocidade pode levar ao aumento de tarifas e restrições de importação, afetando custos de produção e preços ao consumidor.
 
-Nota 8/10 · InfoMoney · 29/12/2026, 18:35 · [Ler matéria](https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/)
+Nota 8/10 · Exame · 29/12/2026, 18:11 · [Ler matéria](https://exame.com/brasil/lei-da-reciprocidade-entenda-como-o-brasil-pode-retaliar-a-uniao-europeia/)
 
-## 3. Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
+## 3. Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco
 
-A crescente tensão nas vias marítimas ao redor de Cuba pode elevar os custos de seguro e frete para rotas de energia dos EUA, segundo analistas.
+Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco. Rossano Maranhão Pinto Sergio Zacchi/Valor Econômico O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação do presidente Luiz Inácio Lula da Silva (PT).
 
-**Por que importa:** Aumenta os custos de frete e seguro para rotas de energia dos EUA, afetando preços e logística internacional.
+**Por que importa:** A indicação de um novo presidente pode alterar a estratégia do Banco do Brasil, impactando crédito, juros e políticas monetárias.
 
-Nota 7/10 · NYT Business · 29/12/2026, 14:31 · [Ler matéria](https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html)
+Nota 8/10 · G1 Economia · 29/12/2026, 16:12 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml)
