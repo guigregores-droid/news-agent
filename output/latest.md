@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 30/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 30/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas
+## 1. Venda de títulos de inflação longos cai 58% em 2026, e Tesouro encurta prazos
 
-J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas, passando a ter 94,09% da Âmbar Energia Amazonas, antiga Amazonas Energia; operação ainda depende do aval da Aneel.
+O Tesouro Nacional vendeu quase o mesmo volume de títulos de inflação de 2025, mas com prazos mais curtos, reduzindo a exposição a juros altos e antecipando a necessidade de refinanciamento da dívida.
 
-**Por que importa:** A aquisição aumenta o controle da J&F sobre a distribuição de energia no Amazonas, influenciando preços e infraestrutura regional.
+**Por que importa:** Impacto direto na dívida pública e nos juros que afetam toda a economia brasileira.
 
-Nota 9/10 · InfoMoney · 29/12/2026, 21:31 · [Ler matéria](https://www.infomoney.com.br/business/jf-dos-irmaos-batista-compra-mais-30-da-distribuidora-de-energia-do-amazonas/)
+Nota 9/10 · InfoMoney · 30/12/2026, 06:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/venda-de-titulos-de-inflacao-longos-cai-58-em-2026-e-tesouro-encurta-prazos/)
 
-## 2. Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia
+## 2. Ibovespa hoje acompanha contas públicas, Caged e ata do Fed no último pregão de 2026
 
-Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia. Legislação permite a adoção de tarifas adicionais, restrições às importações e suspensão de concessões comerciais em resposta a barreiras impostas por outros países ou blocos.
+O Ibovespa acompanhou as contas públicas, o Caged e a ata do Fed no último pregão de 2026, indicando que investidores monitoram a política monetária e a saúde fiscal do país.
 
-**Por que importa:** A Lei da Reciprocidade pode levar ao aumento de tarifas e restrições de importação, afetando custos de produção e preços ao consumidor.
+**Por que importa:** Reflete como o mercado brasileiro reage às decisões do Fed e à situação fiscal, influenciando investimentos e inflação.
 
-Nota 8/10 · Exame · 29/12/2026, 18:11 · [Ler matéria](https://exame.com/brasil/lei-da-reciprocidade-entenda-como-o-brasil-pode-retaliar-a-uniao-europeia/)
+Nota 8/10 · Exame · 30/12/2026, 02:03 · [Ler matéria](https://exame.com/invest/mercados/ibovespa-hoje-acompanha-contas-publicas-caged-e-ata-do-fed-no-ultimo-pregao-de-2026/)
 
-## 3. Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco
+## 3. Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro
 
-Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco. Rossano Maranhão Pinto Sergio Zacchi/Valor Econômico O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação do presidente Luiz Inácio Lula da Silva (PT).
+A lei antidesmatamento da União Europeia entra em vigor, afetando a soja, principal produto de exportação do Brasil, e exigindo mudanças no agronegócio brasileiro.
 
-**Por que importa:** A indicação de um novo presidente pode alterar a estratégia do Banco do Brasil, impactando crédito, juros e políticas monetárias.
+**Por que importa:** Nova legislação da UE pode alterar exportações agrícolas brasileiras, afetando preços e empregos no setor agro.
 
-Nota 8/10 · G1 Economia · 29/12/2026, 16:12 · [Ler matéria](https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml)
+Nota 7/10 · G1 Economia · 30/12/2026, 00:00 · [Ler matéria](https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml)
