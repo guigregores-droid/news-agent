@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 30/12/2026, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 30/12/2026, 18:12 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos
+## 1. Fed Officials Said Progress on Taming Inflation Had ‘Stalled’
 
-As contas públicas apresentaram déficit primário de R$ 12,4 bilhões em novembro, elevando a dívida a 83,6% do PIB, o maior nível em quase seis anos.
+Os minutos da reunião de dezembro do Federal Reserve mostraram que alguns membros apoiam um aumento de 50 pontos base para conter a inflação, enquanto outros preferem manter a taxa estável.
 
-**Por que importa:** O déficit público influencia políticas fiscais e a confiança dos investidores.
+**Por que importa:** Os minutos do Fed revelam a postura dos formuladores de política monetária, influenciando expectativas de mercado e decisões de investimento.
 
-Nota 10/10 · G1 Economia · 30/12/2026, 08:37 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml)
+Nota 9/10 · NYT Business · 30/12/2026, 16:49 · [Ler matéria](https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html)
 
-## 2. Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal
+## 2. ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel
 
-O dólar encerrou 2026 a R$ 5,72, subindo 4,34% em um ano marcado por guerra, eleição e temor fiscal.
+A ANP autorizou a Petrobras a vender combustível de navio com até 30% de biodiesel, aumentando o limite de 6 pontos percentuais e tornando a mistura voluntária até nova regulamentação.
 
-**Por que importa:** A variação do dólar afeta importações, exportações e inflação no Brasil.
+**Por que importa:** A autorização da ANP para maior biodiesel em bunker pode reduzir custos operacionais de navios e impactar preços de energia marítima globalmente.
 
-Nota 9/10 · InfoMoney · 30/12/2026, 17:21 · [Ler matéria](https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/)
+Nota 8/10 · InfoMoney · 30/12/2026, 17:44 · [Ler matéria](https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/)
 
-## 3. Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA
+## 3. Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4%
 
-O WTI caiu 3,26% para US$ 76,36 e o Brent 3,28% para US$ 84,32, em meio a excesso de oferta e estoques nos EUA.
+O dólar deve oscilar entre R$ 4,89 e R$ 5,97 em 2026, encerrando o ano com alta de 4,4%, refletindo desvalorização do real de 8,74% no último trimestre.
 
-**Por que importa:** A queda do petróleo impacta custos de energia e preços ao consumidor.
+**Por que importa:** A projeção de valorização do dólar afeta importações, inflação e decisões de investimento no Brasil.
 
-Nota 8/10 · InfoMoney · 30/12/2026, 17:15 · [Ler matéria](https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/)
+Nota 8/10 · Exame · 30/12/2026, 14:06 · [Ler matéria](https://exame.com/invest/mercados/dolar-vai-de-r-489-a-r-597-em-2026-e-fecha-ano-com-alta-de-44/)

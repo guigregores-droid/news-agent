@@ -1,3 +1,3 @@
-{"t":"2026-12-30T21:00:35.929Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-30T21:00:36.930Z","evento":"modelo","passo":1,"tokensEntrada":2802,"tokensSaida":263,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-30T21:00:36.933Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":3,\"nota\":9,\"porQueImporta\":\"A variação do dólar afeta importações, exportações e inflação no Brasil.\",\"resumo\":\"O dólar encerrou 2026 a R$ 5,72, subindo 4,34% em um ano marcado por gue","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-30T21:12:18.127Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-30T21:12:18.884Z","evento":"modelo","passo":1,"tokensEntrada":2775,"tokensSaida":324,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-30T21:12:18.887Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"Os minutos do Fed revelam a postura dos formuladores de política monetária, influenciando expectativas de mercado e decisões de investimento.\",\"resumo\":\"Os ","ok":true,"tamanhoResultado":19}
