@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-30T10:31:05.546Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Ata do Fed, dados de mercado de trabalho e mais destaques desta quarta-feira",
+      "url": "https://www.infomoney.com.br/mercados/ata-do-fed-dados-de-mercado-de-trabalho-e-mais-destaques-desta-quarta-feira/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-30T09:20:42.000Z",
+      "resumo": "A ata do Fed, dados de mercado de trabalho e outras informações relevantes foram divulgados, destacando os principais pontos que podem movimentar os mercados nesta quarta-feira (30).",
+      "porQueImporta": "Os dados do Fed e do mercado de trabalho influenciam diretamente as taxas de juros, inflação e o custo de crédito no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "32 ativos mais que dobram volume de negociação na B3 em 2026; veja quais",
+      "url": "https://www.infomoney.com.br/mercados/32-ativos-cresceram-mais-de-100-volume-de-negociacao-em-2026/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-30T10:00:00.000Z",
+      "resumo": "32 ativos tiveram volume de negociação dobrado na B3 em 2026, com o giro diário do grupo saltando de R$ 1,19 bilhão para R$ 3,03 bilhões; Banco Pine lidera o ranking.",
+      "porQueImporta": "O aumento de volume de negociação na B3 reflete maior liquidez e pode impactar os preços das ações brasileiras.",
+      "nota": 8
+    },
+    {
+      "titulo": "Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-30T06:00:00.000Z",
+      "resumo": "Em 2027, o MEI terá mudanças como a declaração Anual do Simples Nacional (DASN-SIMEI) e novas regras de faturamento e perdão de dívidas, impactando os microempreendedores individuais.",
+      "porQueImporta": "As mudanças para o MEI em 2027 alteram obrigações fiscais e podem afetar a viabilidade de microempreendedores no país.",
+      "nota": 8
+    }
+  ]
+}
