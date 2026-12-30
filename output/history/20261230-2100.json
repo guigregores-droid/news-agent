@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-30T21:00:36.933Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-30T11:37:56.000Z",
+      "resumo": "As contas públicas apresentaram déficit primário de R$ 12,4 bilhões em novembro, elevando a dívida a 83,6% do PIB, o maior nível em quase seis anos.",
+      "porQueImporta": "O déficit público influencia políticas fiscais e a confiança dos investidores.",
+      "nota": 10
+    },
+    {
+      "titulo": "Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-30T20:21:39.000Z",
+      "resumo": "O dólar encerrou 2026 a R$ 5,72, subindo 4,34% em um ano marcado por guerra, eleição e temor fiscal.",
+      "porQueImporta": "A variação do dólar afeta importações, exportações e inflação no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-30T20:15:39.000Z",
+      "resumo": "O WTI caiu 3,26% para US$ 76,36 e o Brent 3,28% para US$ 84,32, em meio a excesso de oferta e estoques nos EUA.",
+      "porQueImporta": "A queda do petróleo impacta custos de energia e preços ao consumidor.",
+      "nota": 8
+    }
+  ]
+}
