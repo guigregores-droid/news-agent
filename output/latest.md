@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 31/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 31/12/2026, 07:31 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years
+## 1. Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos
 
-O presidente Donald Trump assinou um projeto de lei que proíbe carros chineses de serem vendidos nos Estados Unidos por 15 anos, bloqueando o maior exportador mundial de automóveis.
+O sistema de split payment, que já funciona em países como Itália e Polônia, separa imediatamente os impostos nas operações entre empresas, visando reduzir a sonegação fiscal e acelerar o recolhimento ao governo.
 
-**Por que importa:** A proibição de carros chineses nos EUA cria barreiras comerciais que podem alterar cadeias de suprimentos globais e afetar preços e empregos no setor automotivo mundial.
+**Por que importa:** O split payment pode alterar o fluxo de caixa das empresas brasileiras, impactando investimentos e competitividade.
 
-Nota 9/10 · NYT Business · 31/12/2026, 04:25 · [Ler matéria](https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html)
+Nota 9/10 · G1 Economia · 31/12/2026, 07:19 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml)
 
-## 2. MEI terá contribuição mensal maior em 2027; veja os novos valores
+## 2. Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042
 
-A contribuição mensal do microempreendedor individual (MEI) será reajustada a partir de janeiro de 2027, com aumento do teto e novas regras de pagamento.
+O presidente Donald Trump sancionou lei que proíbe carros chineses de entrar no mercado americano até 2042, sendo uma das maiores ações da indústria automotiva dos EUA em décadas.
 
-**Por que importa:** A mudança na contribuição mensal do MEI afeta diretamente a carga tributária de milhares de microempreendedores, impactando a economia informal e o poder de compra no Brasil.
+**Por que importa:** A proibição de carros chineses nos EUA pode afetar a cadeia de produção e exportação brasileira de veículos, impactando empregos e comércio internacional.
 
-Nota 8/10 · G1 Economia · 31/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml)
+Nota 8/10 · G1 Economia · 31/12/2026, 02:42 · [Ler matéria](https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml)
 
-## 3. China's factory activity contracts for a third straight month
+## 3. Carne brasileira: o negócio de US$ 16 bilhões que ganhou o mundo e enfrenta barreiras
 
-A atividade industrial chinesa contraiu-se pelo terceiro mês consecutivo, com o PMI não-manufacturing em 50, abaixo da linha de 50 que indica expansão.
+Em 2026, as exportações de carne bovina brasileira cresceram 18% até novembro, enquanto grandes compradores adotaram medidas para proteger seus produtores locais.
 
-**Por que importa:** A contração contínua da atividade manufatureira na China sinaliza pressão sobre a economia global, influenciando mercados de commodities e expectativas de crescimento.
+**Por que importa:** O crescimento das exportações de carne brasileira aumenta a receita do país e pode influenciar preços e políticas de comércio internacional.
 
-Nota 7/10 · CNBC Economy · 30/12/2026, 23:42 · [Ler matéria](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)
+Nota 7/10 · Exame · 31/12/2026, 04:00 · [Ler matéria](https://exame.com/agro/carne-brasileira-o-negocio-de-us-16-bilhoes-que-ganhou-o-mundo-e-enfrenta-barreiras/)
