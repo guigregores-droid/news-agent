@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-31T21:00:27.961Z",
+  "geradoEm": "2026-12-31T21:18:39.405Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-      "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-31T19:08:32.000Z",
-      "resumo": "O S&P 500 subiu 7% em 2026, quase revertendo queda de duas semanas, apesar de dúvidas sobre o comércio de IA.",
-      "porQueImporta": "Impacta investidores e a economia global, refletindo confiança nos mercados.",
+      "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
+      "url": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-31T21:08:00.000Z",
+      "resumo": "O governo de São Paulo sancionou o orçamento de 2027, estimando receitas e despesas de R$ 411,2 bilhões.",
+      "porQueImporta": "O orçamento estadual influencia investimentos e serviços públicos no estado, afetando a economia local.",
       "nota": 9
     },
     {
-      "titulo": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-31T18:41:12.000Z",
-      "resumo": "O preço do petróleo subiu 45% em 2026 após rumores de ataques do presidente Trump à Irã, pressionando mercados globais.",
-      "porQueImporta": "Aumento nos preços do petróleo afeta inflação, custos de energia e cadeias de abastecimento.",
+      "titulo": "Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano",
+      "url": "https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-31T18:06:10.000Z",
+      "resumo": "As bolsas dos EUA fecharam o último pregão de 2026 em queda, enquanto o S&P 500 subiu 6,1% no ano, com ganhos acumulados em Dow Jones e Nasdaq.",
+      "porQueImporta": "Os movimentos do mercado de ações norte‑americanos refletem a saúde econômica global e afetam investidores brasileiros.",
       "nota": 8
     },
     {
-      "titulo": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-31T12:00:50.000Z",
-      "resumo": "Companhias aéreas pediram ao presidente Trump que não imponha tarifa de 10% sobre aviões brasileiros, temendo impacto nas operações e tarifas.",
-      "porQueImporta": "Tarifas podem elevar custos de aviação e afetar preços de passagens para brasileiros.",
-      "nota": 7
+      "titulo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-31T17:05:15.000Z",
+      "resumo": "O preço do petróleo saltou após o presidente dos EUA considerar novas sanções à Irã, levando o Brent a subir 45% em relação ao início de 2026.",
+      "porQueImporta": "O aumento do preço do petróleo influencia a inflação e o custo de energia no Brasil e no mundo.",
+      "nota": 8
     }
   ]
 }

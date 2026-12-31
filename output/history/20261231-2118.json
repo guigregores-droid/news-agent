@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-31T21:18:39.405Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
+      "url": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-31T21:08:00.000Z",
+      "resumo": "O governo de São Paulo sancionou o orçamento de 2027, estimando receitas e despesas de R$ 411,2 bilhões.",
+      "porQueImporta": "O orçamento estadual influencia investimentos e serviços públicos no estado, afetando a economia local.",
+      "nota": 9
+    },
+    {
+      "titulo": "Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano",
+      "url": "https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/",
+      "fonte": "Exame",
+      "publicadoEm": "2026-12-31T18:06:10.000Z",
+      "resumo": "As bolsas dos EUA fecharam o último pregão de 2026 em queda, enquanto o S&P 500 subiu 6,1% no ano, com ganhos acumulados em Dow Jones e Nasdaq.",
+      "porQueImporta": "Os movimentos do mercado de ações norte‑americanos refletem a saúde econômica global e afetam investidores brasileiros.",
+      "nota": 8
+    },
+    {
+      "titulo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "fonte": "The Guardian Business",
+      "publicadoEm": "2026-12-31T17:05:15.000Z",
+      "resumo": "O preço do petróleo saltou após o presidente dos EUA considerar novas sanções à Irã, levando o Brent a subir 45% em relação ao início de 2026.",
+      "porQueImporta": "O aumento do preço do petróleo influencia a inflação e o custo de energia no Brasil e no mundo.",
+      "nota": 8
+    }
+  ]
+}

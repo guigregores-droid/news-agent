@@ -1,3 +1,4 @@
-{"t":"2026-12-31T21:00:27.108Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-31T21:00:27.959Z","evento":"modelo","passo":1,"tokensEntrada":2685,"tokensSaida":265,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-31T21:00:27.961Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"Impacta investidores e a economia global, refletindo confiança nos mercados.\",\"resumo\":\"O S\\u0026P 500 subiu 7% em 2026, quase revertendo queda de duas sema","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-31T21:18:30.854Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-31T21:18:31.577Z","evento":"tool_use_failed","passo":1}
+{"t":"2026-12-31T21:18:39.403Z","evento":"modelo","passo":2,"tokensEntrada":2853,"tokensSaida":254,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-31T21:18:39.405Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O orçamento estadual influencia investimentos e serviços públicos no estado, afetando a economia local.\",\"resumo\":\"O governo de São Paulo sancionou o orçame","ok":true,"tamanhoResultado":19}
