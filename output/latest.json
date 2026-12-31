@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2026-12-31T15:00:33.028Z",
+  "geradoEm": "2026-12-31T21:00:27.961Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro",
-      "url": "https://www.infomoney.com.br/mercados/governo-reduz-desoneracao-sobre-a-gasolina-para-r-079-por-litro/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-31T14:22:53.000Z",
-      "resumo": "O governo reduziu a desoneração sobre a gasolina para R$ 0,79 por litro, mantendo a desoneração de PIS/Cofins e Cide até 31 de janeiro.",
-      "porQueImporta": "A redução da desoneração da gasolina afeta diretamente o custo de combustíveis e pode influenciar a inflação e o consumo interno.",
+      "titulo": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+      "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-31T19:08:32.000Z",
+      "resumo": "O S&P 500 subiu 7% em 2026, quase revertendo queda de duas semanas, apesar de dúvidas sobre o comércio de IA.",
+      "porQueImporta": "Impacta investidores e a economia global, refletindo confiança nos mercados.",
       "nota": 9
     },
     {
-      "titulo": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Business",
-      "publicadoEm": "2026-12-31T07:20:23.000Z",
-      "resumo": "Trump assinou legislação que proíbe a venda de veículos chineses nos EUA, uma das maiores ações da indústria automotiva em décadas, motivada por preocupações de segurança nacional e empregos.",
-      "porQueImporta": "A proibição de carros chineses nos EUA pode impactar a indústria automotiva brasileira e as relações comerciais entre os dois países.",
+      "titulo": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-31T18:41:12.000Z",
+      "resumo": "O preço do petróleo subiu 45% em 2026 após rumores de ataques do presidente Trump à Irã, pressionando mercados globais.",
+      "porQueImporta": "Aumento nos preços do petróleo afeta inflação, custos de energia e cadeias de abastecimento.",
       "nota": 8
     },
     {
-      "titulo": "Prediction market traders are split on rate outlook for 2027",
-      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-30T19:47:49.000Z",
-      "resumo": "Mercado de previsão de taxas mostra que traders estão divididos sobre a possibilidade de o banco central aumentar as taxas em 25, 50 ou 75 pontos base em 2027.",
-      "porQueImporta": "As expectativas de mercado sobre a taxa de juros influenciam decisões de investimento e o custo de crédito no Brasil.",
+      "titulo": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-31T12:00:50.000Z",
+      "resumo": "Companhias aéreas pediram ao presidente Trump que não imponha tarifa de 10% sobre aviões brasileiros, temendo impacto nas operações e tarifas.",
+      "porQueImporta": "Tarifas podem elevar custos de aviação e afetar preços de passagens para brasileiros.",
       "nota": 7
     }
   ]
