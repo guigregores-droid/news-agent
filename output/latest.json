@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-31T03:00:29.628Z",
+  "geradoEm": "2026-12-31T09:00:31.183Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "fonte": "CNBC Finance",
-      "publicadoEm": "2026-12-30T19:43:41.000Z",
-      "resumo": "O Federal Reserve divulgou minutos da reunião de 8-9 de dezembro, indicando que mais aumentos de taxa são esperados, com alguns membros abertos a movimentos maiores.",
-      "porQueImporta": "Decisões de taxa de juros do Fed afetam mercados globais, inflação e custo de crédito no Brasil.",
-      "nota": 10
-    },
-    {
-      "titulo": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2026-12-31T00:24:52.000Z",
-      "resumo": "O Grupo Pão de Açúcar fechou acordo com a União, diminuindo sua dívida de R$10,3 bilhões para R$2,47 bilhões, o que alivia pressão financeira e pode melhorar sua capacidade de investimento.",
-      "porQueImporta": "Reduzir a dívida do Grupo Pão de Açúcar impacta o setor varejista e a economia brasileira, influenciando crédito e consumo.",
+      "titulo": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-31T07:25:54.000Z",
+      "resumo": "O presidente Donald Trump assinou um projeto de lei que proíbe carros chineses de serem vendidos nos Estados Unidos por 15 anos, bloqueando o maior exportador mundial de automóveis.",
+      "porQueImporta": "A proibição de carros chineses nos EUA cria barreiras comerciais que podem alterar cadeias de suprimentos globais e afetar preços e empregos no setor automotivo mundial.",
       "nota": 9
     },
     {
-      "titulo": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-      "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2026-12-31T01:42:44.000Z",
-      "resumo": "Hyundai e Kia concordaram em pagar US$80 milhões para resolver reclamações sobre motores propensos a incêndio, após investigação que revelou que a empresa sabia dos defeitos por anos e só então recallou 2,5 milhões de veículos.",
-      "porQueImporta": "Defeitos em veículos e atrasos na recall geram custos enormes para consumidores e impacto na confiança do mercado automotivo.",
+      "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-31T08:00:00.000Z",
+      "resumo": "A contribuição mensal do microempreendedor individual (MEI) será reajustada a partir de janeiro de 2027, com aumento do teto e novas regras de pagamento.",
+      "porQueImporta": "A mudança na contribuição mensal do MEI afeta diretamente a carga tributária de milhares de microempreendedores, impactando a economia informal e o poder de compra no Brasil.",
       "nota": 8
+    },
+    {
+      "titulo": "China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "fonte": "CNBC Economy",
+      "publicadoEm": "2026-12-31T02:42:53.000Z",
+      "resumo": "A atividade industrial chinesa contraiu-se pelo terceiro mês consecutivo, com o PMI não-manufacturing em 50, abaixo da linha de 50 que indica expansão.",
+      "porQueImporta": "A contração contínua da atividade manufatureira na China sinaliza pressão sobre a economia global, influenciando mercados de commodities e expectativas de crescimento.",
+      "nota": 7
     }
   ]
 }

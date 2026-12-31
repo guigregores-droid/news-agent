@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 31/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 31/12/2026, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show
+## 1. Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years
 
-O Federal Reserve divulgou minutos da reunião de 8-9 de dezembro, indicando que mais aumentos de taxa são esperados, com alguns membros abertos a movimentos maiores.
+O presidente Donald Trump assinou um projeto de lei que proíbe carros chineses de serem vendidos nos Estados Unidos por 15 anos, bloqueando o maior exportador mundial de automóveis.
 
-**Por que importa:** Decisões de taxa de juros do Fed afetam mercados globais, inflação e custo de crédito no Brasil.
+**Por que importa:** A proibição de carros chineses nos EUA cria barreiras comerciais que podem alterar cadeias de suprimentos globais e afetar preços e empregos no setor automotivo mundial.
 
-Nota 10/10 · CNBC Finance · 30/12/2026, 16:43 · [Ler matéria](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html)
+Nota 9/10 · NYT Business · 31/12/2026, 04:25 · [Ler matéria](https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html)
 
-## 2. Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões
+## 2. MEI terá contribuição mensal maior em 2027; veja os novos valores
 
-O Grupo Pão de Açúcar fechou acordo com a União, diminuindo sua dívida de R$10,3 bilhões para R$2,47 bilhões, o que alivia pressão financeira e pode melhorar sua capacidade de investimento.
+A contribuição mensal do microempreendedor individual (MEI) será reajustada a partir de janeiro de 2027, com aumento do teto e novas regras de pagamento.
 
-**Por que importa:** Reduzir a dívida do Grupo Pão de Açúcar impacta o setor varejista e a economia brasileira, influenciando crédito e consumo.
+**Por que importa:** A mudança na contribuição mensal do MEI afeta diretamente a carga tributária de milhares de microempreendedores, impactando a economia informal e o poder de compra no Brasil.
 
-Nota 9/10 · G1 Economia · 30/12/2026, 21:24 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml)
+Nota 8/10 · G1 Economia · 31/12/2026, 05:00 · [Ler matéria](https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml)
 
-## 3. Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines
+## 3. China's factory activity contracts for a third straight month
 
-Hyundai e Kia concordaram em pagar US$80 milhões para resolver reclamações sobre motores propensos a incêndio, após investigação que revelou que a empresa sabia dos defeitos por anos e só então recallou 2,5 milhões de veículos.
+A atividade industrial chinesa contraiu-se pelo terceiro mês consecutivo, com o PMI não-manufacturing em 50, abaixo da linha de 50 que indica expansão.
 
-**Por que importa:** Defeitos em veículos e atrasos na recall geram custos enormes para consumidores e impacto na confiança do mercado automotivo.
+**Por que importa:** A contração contínua da atividade manufatureira na China sinaliza pressão sobre a economia global, influenciando mercados de commodities e expectativas de crescimento.
 
-Nota 8/10 · NYT Business · 30/12/2026, 22:42 · [Ler matéria](https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html)
+Nota 7/10 · CNBC Economy · 30/12/2026, 23:42 · [Ler matéria](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)
