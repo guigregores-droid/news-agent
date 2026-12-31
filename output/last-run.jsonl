@@ -1,5 +1,4 @@
-{"t":"2026-12-31T10:31:45.542Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-31T10:31:46.086Z","evento":"modelo","passo":1,"tokensEntrada":2815,"tokensSaida":59,"ferramentas":["ler_artigo"]}
-{"t":"2026-12-31T10:31:47.048Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":true,"tamanhoResultado":1917}
-{"t":"2026-12-31T10:31:47.530Z","evento":"modelo","passo":2,"tokensEntrada":3237,"tokensSaida":298,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-31T10:31:47.532Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O split payment pode alterar o fluxo de caixa das empresas brasileiras, impactando investimentos e competitividade.\",\"resumo\":\"O sistema de split payment, q","ok":true,"tamanhoResultado":19}
+{"t":"2026-12-31T15:00:31.400Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2026-12-31T15:00:32.193Z","evento":"tool_use_failed","passo":1}
+{"t":"2026-12-31T15:00:33.025Z","evento":"modelo","passo":2,"tokensEntrada":2891,"tokensSaida":331,"ferramentas":["entregar_curadoria"]}
+{"t":"2026-12-31T15:00:33.027Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":5,\"nota\":9,\"porQueImporta\":\"A redução da desoneração da gasolina afeta diretamente o custo de combustíveis e pode influenciar a inflação e o consumo interno.\",\"resumo\":\"O governo reduz","ok":true,"tamanhoResultado":19}

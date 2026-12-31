@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2026-12-31T15:00:33.028Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro",
+      "url": "https://www.infomoney.com.br/mercados/governo-reduz-desoneracao-sobre-a-gasolina-para-r-079-por-litro/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2026-12-31T14:22:53.000Z",
+      "resumo": "O governo reduziu a desoneração sobre a gasolina para R$ 0,79 por litro, mantendo a desoneração de PIS/Cofins e Cide até 31 de janeiro.",
+      "porQueImporta": "A redução da desoneração da gasolina afeta diretamente o custo de combustíveis e pode influenciar a inflação e o consumo interno.",
+      "nota": 9
+    },
+    {
+      "titulo": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2026-12-31T07:20:23.000Z",
+      "resumo": "Trump assinou legislação que proíbe a venda de veículos chineses nos EUA, uma das maiores ações da indústria automotiva em décadas, motivada por preocupações de segurança nacional e empregos.",
+      "porQueImporta": "A proibição de carros chineses nos EUA pode impactar a indústria automotiva brasileira e as relações comerciais entre os dois países.",
+      "nota": 8
+    },
+    {
+      "titulo": "Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "fonte": "CNBC Finance",
+      "publicadoEm": "2026-12-30T19:47:49.000Z",
+      "resumo": "Mercado de previsão de taxas mostra que traders estão divididos sobre a possibilidade de o banco central aumentar as taxas em 25, 50 ou 75 pontos base em 2027.",
+      "porQueImporta": "As expectativas de mercado sobre a taxa de juros influenciam decisões de investimento e o custo de crédito no Brasil.",
+      "nota": 7
+    }
+  ]
+}
