@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 30/12/2026, 18:12 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 31/12/2026, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Fed Officials Said Progress on Taming Inflation Had ‘Stalled’
+## 1. Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show
 
-Os minutos da reunião de dezembro do Federal Reserve mostraram que alguns membros apoiam um aumento de 50 pontos base para conter a inflação, enquanto outros preferem manter a taxa estável.
+O Federal Reserve divulgou minutos da reunião de 8-9 de dezembro, indicando que mais aumentos de taxa são esperados, com alguns membros abertos a movimentos maiores.
 
-**Por que importa:** Os minutos do Fed revelam a postura dos formuladores de política monetária, influenciando expectativas de mercado e decisões de investimento.
+**Por que importa:** Decisões de taxa de juros do Fed afetam mercados globais, inflação e custo de crédito no Brasil.
 
-Nota 9/10 · NYT Business · 30/12/2026, 16:49 · [Ler matéria](https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html)
+Nota 10/10 · CNBC Finance · 30/12/2026, 16:43 · [Ler matéria](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html)
 
-## 2. ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel
+## 2. Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões
 
-A ANP autorizou a Petrobras a vender combustível de navio com até 30% de biodiesel, aumentando o limite de 6 pontos percentuais e tornando a mistura voluntária até nova regulamentação.
+O Grupo Pão de Açúcar fechou acordo com a União, diminuindo sua dívida de R$10,3 bilhões para R$2,47 bilhões, o que alivia pressão financeira e pode melhorar sua capacidade de investimento.
 
-**Por que importa:** A autorização da ANP para maior biodiesel em bunker pode reduzir custos operacionais de navios e impactar preços de energia marítima globalmente.
+**Por que importa:** Reduzir a dívida do Grupo Pão de Açúcar impacta o setor varejista e a economia brasileira, influenciando crédito e consumo.
 
-Nota 8/10 · InfoMoney · 30/12/2026, 17:44 · [Ler matéria](https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/)
+Nota 9/10 · G1 Economia · 30/12/2026, 21:24 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml)
 
-## 3. Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4%
+## 3. Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines
 
-O dólar deve oscilar entre R$ 4,89 e R$ 5,97 em 2026, encerrando o ano com alta de 4,4%, refletindo desvalorização do real de 8,74% no último trimestre.
+Hyundai e Kia concordaram em pagar US$80 milhões para resolver reclamações sobre motores propensos a incêndio, após investigação que revelou que a empresa sabia dos defeitos por anos e só então recallou 2,5 milhões de veículos.
 
-**Por que importa:** A projeção de valorização do dólar afeta importações, inflação e decisões de investimento no Brasil.
+**Por que importa:** Defeitos em veículos e atrasos na recall geram custos enormes para consumidores e impacto na confiança do mercado automotivo.
 
-Nota 8/10 · Exame · 30/12/2026, 14:06 · [Ler matéria](https://exame.com/invest/mercados/dolar-vai-de-r-489-a-r-597-em-2026-e-fecha-ano-com-alta-de-44/)
+Nota 8/10 · NYT Business · 30/12/2026, 22:42 · [Ler matéria](https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html)
