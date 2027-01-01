@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 01/01/2027, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 01/01/2027, 18:39 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Lula veta regra da LDO que livrava Congresso e Judiciário de cortes para meta fiscal
+## 1. Milei diz que será reeleito sem abandonar austeridade fiscal e rejeita 'populismo'
 
-Lula vetou regra da LDO que livrava Congresso e Judiciário de cortes para a meta fiscal, permitindo que todos os poderes possam sofrer bloqueios para atingir o centro da meta de 2027.
+O presidente argentino Milei afirma que será reeleito sem abandonar a austeridade fiscal, rejeitando o populismo e focando na queda da inflação para recuperar salários e consumo, apesar da recessão econômica.
 
-**Por que importa:** A decisão pode afetar cortes em vários poderes e a meta fiscal de 2027.
+**Por que importa:** A política de austeridade de Milei pode influenciar a inflação e o consumo na América Latina, afetando investidores e consumidores brasileiros.
 
-Nota 9/10 · Exame · 01/01/2027, 11:42 · [Ler matéria](https://exame.com/brasil/lula-veta-regra-da-ldo-que-livrava-congresso-e-judiciario-de-cortes-para-meta-fiscal/)
+Nota 9/10 · Exame · 01/01/2027, 13:47 · [Ler matéria](https://exame.com/mundo/milei-diz-que-sera-reeleito-sem-abandonar-austeridade-fiscal-e-rejeita-populismo/)
 
-## 2. Trump raises US auto tariffs on Canada in trade war escalation
+## 2. O fim dos incentivos e a migração em massa para o Lucro Real em 2026
 
-Trump aumentou tarifas de automóveis dos EUA sobre o Canadá em escalada da guerra comercial, podendo perturbar o setor automotivo norte-americano, o segundo maior do mundo.
+A revisão de incentivos e o aumento da base de presunção forçam empresas a migrarem em massa para o Lucro Real em 2026, buscando eficiência para evitar custos extras.
 
-**Por que importa:** Tarifas podem alterar cadeias de suprimentos e preços de veículos nos EUA, Canadá e México.
+**Por que importa:** A migração para o Lucro Real pode aumentar custos e exigir maior eficiência das empresas brasileiras, impactando competitividade e tributação.
 
-Nota 8/10 · BBC Business · 01/01/2027, 01:10 · [Ler matéria](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)
+Nota 8/10 · Exame · 01/01/2027, 10:00 · [Ler matéria](https://exame.com/bussola/o-fim-dos-incentivos-e-a-migracao-em-massa-para-o-lucro-real-em-2026/)
 
-## 3. Como municípios mineiros atraíram R$ 56 bilhões em investimentos privados em 2026
+## 3. Simples Nacional muda em 2027: veja as novas regras para empresas
 
-Municípios mineiros atraíram R$ 56 bilhões em investimentos privados em 2026, com mais de 114 mil empresas abertas entre janeiro e novembro, impulsionando a economia local.
+O Simples Nacional mudará em 2027, apresentando novas regras para empresas, incluindo alterações na declaração anual e nas alíquotas, impactando o regime tributário de micro e pequenas empresas.
 
-**Por que importa:** Investimentos privados em Minas Gerais impactam crescimento econômico e geração de empregos no estado.
+**Por que importa:** As novas regras do Simples Nacional alteram a carga tributária e obrigações das micro e pequenas empresas, afetando seu planejamento financeiro.
 
-Nota 7/10 · Exame · 01/01/2027, 10:45 · [Ler matéria](https://exame.com/brasil/como-municipios-mineiros-atrairam-r-56-bilhoes-em-investimentos-privados-em-2026/)
+Nota 8/10 · G1 Economia · 01/01/2027, 00:00 · [Ler matéria](https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml)
