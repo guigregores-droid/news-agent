@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 01/01/2027, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 01/01/2027, 07:53 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027
+## 1. Energy bills rise for millions as price cap jumps by 26%
 
-Isenção de imposto sobre LCI e LCA termina em 2027 para novos papéis, alterando o custo de financiamento e a atratividade desses títulos.
+O teto de preços de energia na Inglaterra subiu 26%, elevando as contas de gás e eletricidade, enquanto 20 milhões de residências receberão um pagamento de £100.
 
-**Por que importa:** Mudanças na tributação de renda fixa afetam investidores e o mercado de crédito no Brasil.
+**Por que importa:** Aumento de 26% no teto de preços de energia afeta milhões de consumidores e pode pressionar a inflação doméstica.
 
-Nota 9/10 · InfoMoney · 01/01/2027, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/)
+Nota 9/10 · BBC Business · 01/01/2027, 07:43 · [Ler matéria](https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss)
 
-## 2. Australia’s Economy Is Faltering and Fears of Recession Are Growing
+## 2. De Milei à França, 6 eleições de 2027 que podem afetar o Brasil e os mercados
 
-A economia australiana enfrenta inflação persistente, altas taxas de juros e queda nos preços imobiliários, pressionando empresas e consumidores.
+O artigo lista seis eleições de 2027 na América Latina, Europa e África que podem mudar acordos comerciais, políticas econômicas e relações diplomáticas.
 
-**Por que importa:** A desaceleração econômica na Austrália pode influenciar mercados globais e cadeias de suprimentos.
+**Por que importa:** Eleições em 2027 em vários países podem alterar acordos comerciais e políticas econômicas que impactam o Brasil e seus mercados.
 
-Nota 8/10 · NYT Business · 01/01/2027, 02:00 · [Ler matéria](https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html)
+Nota 8/10 · InfoMoney · 01/01/2027, 07:00 · [Ler matéria](https://www.infomoney.com.br/mundo/de-milei-a-franca-6-eleicoes-de-2027-que-podem-afetar-o-brasil-e-os-mercados/)
 
-## 3. China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042
+## 3. Reforma tributária faz empresários reavaliarem holdings patrimoniais
 
-China anuncia medidas contra os EUA após proibição de carros chineses no mercado americano, podendo afetar preços, cadeias de produção e relações comerciais.
+A reforma tributária faz empresários reavaliarem holdings patrimoniais, alertando que estruturas empresariais inadequadas podem gerar mais custos.
 
-**Por que importa:** A retaliação da China pode impactar o comércio internacional e a indústria automotiva global.
+**Por que importa:** Reforma tributária pode forçar empresários a reavaliar estruturas de holdings, influenciando custos e competitividade.
 
-Nota 8/10 · G1 Economia · 01/01/2027, 01:37 · [Ler matéria](https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml)
+Nota 8/10 · Exame · 01/01/2027, 04:00 · [Ler matéria](https://exame.com/bussola/reforma-tributaria-faz-empresarios-reavaliarem-holdings-patrimoniais/)
