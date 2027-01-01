@@ -1,4 +1,5 @@
-{"t":"2026-12-31T21:18:30.854Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2026-12-31T21:18:31.577Z","evento":"tool_use_failed","passo":1}
-{"t":"2026-12-31T21:18:39.403Z","evento":"modelo","passo":2,"tokensEntrada":2853,"tokensSaida":254,"ferramentas":["entregar_curadoria"]}
-{"t":"2026-12-31T21:18:39.405Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"O orçamento estadual influencia investimentos e serviços públicos no estado, afetando a economia local.\",\"resumo\":\"O governo de São Paulo sancionou o orçame","ok":true,"tamanhoResultado":19}
+{"t":"2027-01-01T03:00:33.128Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2027-01-01T03:00:33.932Z","evento":"modelo","passo":1,"tokensEntrada":2723,"tokensSaida":86,"ferramentas":["ler_artigo"]}
+{"t":"2027-01-01T03:00:34.077Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":false,"tamanhoResultado":55}
+{"t":"2027-01-01T03:00:34.723Z","evento":"modelo","passo":2,"tokensEntrada":2767,"tokensSaida":253,"ferramentas":["entregar_curadoria"]}
+{"t":"2027-01-01T03:00:34.724Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"Aumento de tarifas pode elevar custos de importação e afetar inflação e comércio brasileiro.\",\"resumo\":\"O presidente Trump anunciou a intenção de aumentar t","ok":true,"tamanhoResultado":19}

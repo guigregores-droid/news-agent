@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 31/12/2026, 18:18 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 01/01/2027, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027
+## 1. Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War
 
-O governo de São Paulo sancionou o orçamento de 2027, estimando receitas e despesas de R$ 411,2 bilhões.
+O presidente Trump anunciou a intenção de aumentar tarifas sobre carros canadenses, reacendendo a guerra comercial entre os EUA e o Canadá.
 
-**Por que importa:** O orçamento estadual influencia investimentos e serviços públicos no estado, afetando a economia local.
+**Por que importa:** Aumento de tarifas pode elevar custos de importação e afetar inflação e comércio brasileiro.
 
-Nota 9/10 · InfoMoney · 31/12/2026, 18:08 · [Ler matéria](https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/)
+Nota 9/10 · NYT Business · 31/12/2026, 23:39 · [Ler matéria](https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html)
 
-## 2. Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano
+## 2. Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro
 
-As bolsas dos EUA fecharam o último pregão de 2026 em queda, enquanto o S&P 500 subiu 6,1% no ano, com ganhos acumulados em Dow Jones e Nasdaq.
+O governo manteve a desoneração do etanol até o fim de janeiro, mas reduziu o benefício da gasolina em R$0,10 por litro.
 
-**Por que importa:** Os movimentos do mercado de ações norte‑americanos refletem a saúde econômica global e afetam investidores brasileiros.
+**Por que importa:** Mudança no benefício da gasolina impacta preços ao consumidor e demanda de combustíveis.
 
-Nota 8/10 · Exame · 31/12/2026, 15:06 · [Ler matéria](https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/)
+Nota 8/10 · G1 Economia · 31/12/2026, 08:27 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml)
 
-## 3. Oil price jumps after Trump said to be weighing up fresh strikes on Iran
+## 3. Rally or Roller Coaster? What Could Make or Break Markets in 2027.
 
-O preço do petróleo saltou após o presidente dos EUA considerar novas sanções à Irã, levando o Brent a subir 45% em relação ao início de 2026.
+Analistas discutem fatores que podem impulsionar ou frear os mercados em 2027, destacando a volatilidade observada em 2026.
 
-**Por que importa:** O aumento do preço do petróleo influencia a inflação e o custo de energia no Brasil e no mundo.
+**Por que importa:** Previsões de mercado influenciam decisões de investimento e planejamento econômico.
 
-Nota 8/10 · The Guardian Business · 31/12/2026, 14:05 · [Ler matéria](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran)
+Nota 7/10 · NYT Business · 31/12/2026, 06:31 · [Ler matéria](https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html)

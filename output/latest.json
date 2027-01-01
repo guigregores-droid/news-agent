@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2026-12-31T21:18:39.405Z",
+  "geradoEm": "2027-01-01T03:00:34.724Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
-      "url": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
-      "fonte": "InfoMoney",
-      "publicadoEm": "2026-12-31T21:08:00.000Z",
-      "resumo": "O governo de São Paulo sancionou o orçamento de 2027, estimando receitas e despesas de R$ 411,2 bilhões.",
-      "porQueImporta": "O orçamento estadual influencia investimentos e serviços públicos no estado, afetando a economia local.",
+      "titulo": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+      "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2027-01-01T02:39:53.000Z",
+      "resumo": "O presidente Trump anunciou a intenção de aumentar tarifas sobre carros canadenses, reacendendo a guerra comercial entre os EUA e o Canadá.",
+      "porQueImporta": "Aumento de tarifas pode elevar custos de importação e afetar inflação e comércio brasileiro.",
       "nota": 9
     },
     {
-      "titulo": "Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano",
-      "url": "https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/",
-      "fonte": "Exame",
-      "publicadoEm": "2026-12-31T18:06:10.000Z",
-      "resumo": "As bolsas dos EUA fecharam o último pregão de 2026 em queda, enquanto o S&P 500 subiu 6,1% no ano, com ganhos acumulados em Dow Jones e Nasdaq.",
-      "porQueImporta": "Os movimentos do mercado de ações norte‑americanos refletem a saúde econômica global e afetam investidores brasileiros.",
+      "titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2026-12-31T11:27:39.000Z",
+      "resumo": "O governo manteve a desoneração do etanol até o fim de janeiro, mas reduziu o benefício da gasolina em R$0,10 por litro.",
+      "porQueImporta": "Mudança no benefício da gasolina impacta preços ao consumidor e demanda de combustíveis.",
       "nota": 8
     },
     {
-      "titulo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "fonte": "The Guardian Business",
-      "publicadoEm": "2026-12-31T17:05:15.000Z",
-      "resumo": "O preço do petróleo saltou após o presidente dos EUA considerar novas sanções à Irã, levando o Brent a subir 45% em relação ao início de 2026.",
-      "porQueImporta": "O aumento do preço do petróleo influencia a inflação e o custo de energia no Brasil e no mundo.",
-      "nota": 8
+      "titulo": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2026-12-31T09:31:43.000Z",
+      "resumo": "Analistas discutem fatores que podem impulsionar ou frear os mercados em 2027, destacando a volatilidade observada em 2026.",
+      "porQueImporta": "Previsões de mercado influenciam decisões de investimento e planejamento econômico.",
+      "nota": 7
     }
   ]
 }
