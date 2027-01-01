@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 01/01/2027, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 01/01/2027, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto
+## 1. Lula veta regra da LDO que livrava Congresso e Judiciário de cortes para meta fiscal
 
-O calendário de IPVA 2027 já está disponível em 21 estados, com datas e descontos divulgados. A maioria dos estados e o Distrito Federal já publicou as regras para pagamento do Imposto sobre a Propriedade de Veículos Automotores.
+Lula vetou regra da LDO que livrava Congresso e Judiciário de cortes para a meta fiscal, permitindo que todos os poderes possam sofrer bloqueios para atingir o centro da meta de 2027.
 
-**Por que importa:** O calendário de IPVA afeta diretamente o fluxo de caixa de proprietários e pode influenciar decisões de compra de veículos.
+**Por que importa:** A decisão pode afetar cortes em vários poderes e a meta fiscal de 2027.
 
-Nota 9/10 · G1 Economia · 01/01/2027, 04:00 · [Ler matéria](https://g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml)
+Nota 9/10 · Exame · 01/01/2027, 11:42 · [Ler matéria](https://exame.com/brasil/lula-veta-regra-da-ldo-que-livrava-congresso-e-judiciario-de-cortes-para-meta-fiscal/)
 
-## 2. Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar
+## 2. Trump raises US auto tariffs on Canada in trade war escalation
 
-A partir de 1º de janeiro, novas regras entram em vigor para microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As alterações afetam obrigações fiscais e benefícios.
+Trump aumentou tarifas de automóveis dos EUA sobre o Canadá em escalada da guerra comercial, podendo perturbar o setor automotivo norte-americano, o segundo maior do mundo.
 
-**Por que importa:** Mudanças nas regras para MEIs e pequenas empresas impactam a tributação e a formalização de negócios no Brasil.
+**Por que importa:** Tarifas podem alterar cadeias de suprimentos e preços de veículos nos EUA, Canadá e México.
 
-Nota 8/10 · G1 Economia · 01/01/2027, 03:00 · [Ler matéria](https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml)
+Nota 8/10 · BBC Business · 01/01/2027, 01:10 · [Ler matéria](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)
 
-## 3. Vale a pena financiar imóvel em 2027? Veja simulações de entrada, parcela e renda
+## 3. Como municípios mineiros atraíram R$ 56 bilhões em investimentos privados em 2026
 
-Um imóvel de R$ 600 mil requer entrada de R$ 172 mil no MCMV e renda de R$ 19 mil fora do programa. A análise mostra condições de financiamento e custos associados.
+Municípios mineiros atraíram R$ 56 bilhões em investimentos privados em 2026, com mais de 114 mil empresas abertas entre janeiro e novembro, impulsionando a economia local.
 
-**Por que importa:** Simulações de financiamento de imóvel em 2027 ajudam consumidores a planejar entrada, parcelas e comparar com programas de apoio.
+**Por que importa:** Investimentos privados em Minas Gerais impactam crescimento econômico e geração de empregos no estado.
 
-Nota 7/10 · Exame · 01/01/2027, 08:00 · [Ler matéria](https://exame.com/mercado-imobiliario/vale-a-pena-financiar-imovel-em-2027-veja-simulacoes-de-entrada-parcela-e-renda/)
+Nota 7/10 · Exame · 01/01/2027, 10:45 · [Ler matéria](https://exame.com/brasil/como-municipios-mineiros-atrairam-r-56-bilhoes-em-investimentos-privados-em-2026/)

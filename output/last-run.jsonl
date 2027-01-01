@@ -1,3 +1,3 @@
-{"t":"2027-01-01T15:00:43.492Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2027-01-01T15:00:44.114Z","evento":"modelo","passo":1,"tokensEntrada":2765,"tokensSaida":333,"ferramentas":["entregar_curadoria"]}
-{"t":"2027-01-01T15:00:44.116Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":24,\"nota\":9,\"porQueImporta\":\"O calendário de IPVA afeta diretamente o fluxo de caixa de proprietários e pode influenciar decisões de compra de veículos.\",\"resumo\":\"O calendário de IPVA","ok":true,"tamanhoResultado":19}
+{"t":"2027-01-01T21:00:28.532Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2027-01-01T21:00:29.168Z","evento":"modelo","passo":1,"tokensEntrada":2814,"tokensSaida":284,"ferramentas":["entregar_curadoria"]}
+{"t":"2027-01-01T21:00:29.170Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":12,\"nota\":9,\"porQueImporta\":\"A decisão pode afetar cortes em vários poderes e a meta fiscal de 2027.\",\"resumo\":\"Lula vetou regra da LDO que livrava Congresso e Judiciário de cortes par","ok":true,"tamanhoResultado":19}
