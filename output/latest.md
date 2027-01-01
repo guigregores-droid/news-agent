@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 01/01/2027, 00:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 01/01/2027, 06:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War
+## 1. Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027
 
-O presidente Trump anunciou a intenção de aumentar tarifas sobre carros canadenses, reacendendo a guerra comercial entre os EUA e o Canadá.
+Isenção de imposto sobre LCI e LCA termina em 2027 para novos papéis, alterando o custo de financiamento e a atratividade desses títulos.
 
-**Por que importa:** Aumento de tarifas pode elevar custos de importação e afetar inflação e comércio brasileiro.
+**Por que importa:** Mudanças na tributação de renda fixa afetam investidores e o mercado de crédito no Brasil.
 
-Nota 9/10 · NYT Business · 31/12/2026, 23:39 · [Ler matéria](https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html)
+Nota 9/10 · InfoMoney · 01/01/2027, 05:00 · [Ler matéria](https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/)
 
-## 2. Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro
+## 2. Australia’s Economy Is Faltering and Fears of Recession Are Growing
 
-O governo manteve a desoneração do etanol até o fim de janeiro, mas reduziu o benefício da gasolina em R$0,10 por litro.
+A economia australiana enfrenta inflação persistente, altas taxas de juros e queda nos preços imobiliários, pressionando empresas e consumidores.
 
-**Por que importa:** Mudança no benefício da gasolina impacta preços ao consumidor e demanda de combustíveis.
+**Por que importa:** A desaceleração econômica na Austrália pode influenciar mercados globais e cadeias de suprimentos.
 
-Nota 8/10 · G1 Economia · 31/12/2026, 08:27 · [Ler matéria](https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml)
+Nota 8/10 · NYT Business · 01/01/2027, 02:00 · [Ler matéria](https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html)
 
-## 3. Rally or Roller Coaster? What Could Make or Break Markets in 2027.
+## 3. China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042
 
-Analistas discutem fatores que podem impulsionar ou frear os mercados em 2027, destacando a volatilidade observada em 2026.
+China anuncia medidas contra os EUA após proibição de carros chineses no mercado americano, podendo afetar preços, cadeias de produção e relações comerciais.
 
-**Por que importa:** Previsões de mercado influenciam decisões de investimento e planejamento econômico.
+**Por que importa:** A retaliação da China pode impactar o comércio internacional e a indústria automotiva global.
 
-Nota 7/10 · NYT Business · 31/12/2026, 06:31 · [Ler matéria](https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html)
+Nota 8/10 · G1 Economia · 01/01/2027, 01:37 · [Ler matéria](https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml)

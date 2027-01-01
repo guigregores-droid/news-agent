@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2027-01-01T09:00:47.288Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027",
+      "url": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2027-01-01T08:00:00.000Z",
+      "resumo": "Isenção de imposto sobre LCI e LCA termina em 2027 para novos papéis, alterando o custo de financiamento e a atratividade desses títulos.",
+      "porQueImporta": "Mudanças na tributação de renda fixa afetam investidores e o mercado de crédito no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+      "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2027-01-01T05:00:25.000Z",
+      "resumo": "A economia australiana enfrenta inflação persistente, altas taxas de juros e queda nos preços imobiliários, pressionando empresas e consumidores.",
+      "porQueImporta": "A desaceleração econômica na Austrália pode influenciar mercados globais e cadeias de suprimentos.",
+      "nota": 8
+    },
+    {
+      "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+      "url": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2027-01-01T04:37:12.000Z",
+      "resumo": "China anuncia medidas contra os EUA após proibição de carros chineses no mercado americano, podendo afetar preços, cadeias de produção e relações comerciais.",
+      "porQueImporta": "A retaliação da China pode impactar o comércio internacional e a indústria automotiva global.",
+      "nota": 8
+    }
+  ]
+}
