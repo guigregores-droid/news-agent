@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2027-01-02T21:00:27.246Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Caixa prepara programa de demissão voluntária para até 4 mil funcionários",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/02/caixa-prepara-programa-de-demissao-voluntaria-para-ate-4-mil-funcionarios.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2027-01-02T19:18:01.000Z",
+      "resumo": "A Caixa Econômica Federal vai lançar um programa de demissão voluntária para até 4 mil funcionários, oferecendo incentivos e condições de desligamento.",
+      "porQueImporta": "A demissão voluntária pode afetar milhares de empregos e a estabilidade financeira dos trabalhadores.",
+      "nota": 9
+    },
+    {
+      "titulo": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/02/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2027-01-02T14:14:59.000Z",
+      "resumo": "O economista Mohamed El‑Erian alerta que o conflito no Oriente Médio pode aproximar o mundo de uma recessão, com alta nos preços da energia, juros e inflação.",
+      "porQueImporta": "Um possível choque na economia global pode impactar inflação, juros e crescimento no Brasil.",
+      "nota": 8
+    },
+    {
+      "titulo": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
+      "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2027-01-02T19:04:38.000Z",
+      "resumo": "Os preços do petróleo devem subir quando o comércio retomar após os últimos ataques do Irã, pois o conflito interrompeu o fluxo de energia no Golfo.",
+      "porQueImporta": "A valorização do petróleo influencia custos de energia e inflação doméstica.",
+      "nota": 8
+    }
+  ]
+}

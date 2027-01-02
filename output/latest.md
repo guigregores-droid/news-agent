@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 02/01/2027, 16:57 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 02/01/2027, 18:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Middle East conflict likely to renew pressure on energy prices
+## 1. Caixa prepara programa de demissão voluntária para até 4 mil funcionários
 
-O conflito entre EUA, Israel e Irã pode aumentar os preços da energia, levando a custos de energia mais altos e a uma elevação quase inevitável das taxas de juros e dos preços de hipotecas.
+A Caixa Econômica Federal vai lançar um programa de demissão voluntária para até 4 mil funcionários, oferecendo incentivos e condições de desligamento.
 
-**Por que importa:** A escalada no Oriente Médio pode elevar os preços da energia, impactando inflação, juros e custos de financiamento imobiliário no Brasil.
+**Por que importa:** A demissão voluntária pode afetar milhares de empregos e a estabilidade financeira dos trabalhadores.
 
-Nota 9/10 · BBC Business · 02/01/2027, 16:49 · [Ler matéria](https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss)
+Nota 9/10 · G1 Economia · 02/01/2027, 16:18 · [Ler matéria](https://g1.globo.com/economia/noticia/2027/01/02/caixa-prepara-programa-de-demissao-voluntaria-para-ate-4-mil-funcionarios.ghtml)
 
-## 2. Turkish Investment Funds Collapse Creates a Headache for Erdogan
+## 2. Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista
 
-Investidores perderam US$ 18 bilhões no colapso de fundos de investimento na Turquia, resultado de um esquema de manipulação de ações envolvendo reguladores e o partido governante.
+O economista Mohamed El‑Erian alerta que o conflito no Oriente Médio pode aproximar o mundo de uma recessão, com alta nos preços da energia, juros e inflação.
 
-**Por que importa:** A perda de US$ 18 bilhões em fundos turcos pode afetar investidores brasileiros que têm exposição a mercados emergentes e sinaliza risco sistêmico.
+**Por que importa:** Um possível choque na economia global pode impactar inflação, juros e crescimento no Brasil.
 
-Nota 8/10 · NYT Business · 02/01/2027, 16:25 · [Ler matéria](https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html)
+Nota 8/10 · G1 Economia · 02/01/2027, 11:14 · [Ler matéria](https://g1.globo.com/economia/noticia/2027/01/02/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista.ghtml)
 
-## 3. Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde
+## 3. Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes
 
-O governo pagou R$ 46,1 bilhões em emendas parlamentares em 2026, atingindo o valor nominal mais alto da história, o que pode impactar o orçamento e a política fiscal.
+Os preços do petróleo devem subir quando o comércio retomar após os últimos ataques do Irã, pois o conflito interrompeu o fluxo de energia no Golfo.
 
-**Por que importa:** O recorde de emendas parlamentares pode aumentar a despesa pública e influenciar a alocação de recursos para projetos de infraestrutura e serviços sociais.
+**Por que importa:** A valorização do petróleo influencia custos de energia e inflação doméstica.
 
-Nota 7/10 · G1 Economia · 02/01/2027, 00:00 · [Ler matéria](https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml)
+Nota 8/10 · NYT Business · 02/01/2027, 16:04 · [Ler matéria](https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html)

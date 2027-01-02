@@ -1,3 +1,3 @@
-{"t":"2027-01-02T19:57:11.811Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2027-01-02T19:57:12.552Z","evento":"modelo","passo":1,"tokensEntrada":2785,"tokensSaida":373,"ferramentas":["entregar_curadoria"]}
-{"t":"2027-01-02T19:57:12.555Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"A escalada no Oriente Médio pode elevar os preços da energia, impactando inflação, juros e custos de financiamento imobiliário no Brasil.\",\"resumo\":\"O confl","ok":true,"tamanhoResultado":19}
+{"t":"2027-01-02T21:00:26.405Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2027-01-02T21:00:27.244Z","evento":"modelo","passo":1,"tokensEntrada":2767,"tokensSaida":262,"ferramentas":["entregar_curadoria"]}
+{"t":"2027-01-02T21:00:27.246Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":9,\"nota\":9,\"porQueImporta\":\"A demissão voluntária pode afetar milhares de empregos e a estabilidade financeira dos trabalhadores.\",\"resumo\":\"A Caixa Econômica Federal vai lançar um pro","ok":true,"tamanhoResultado":19}
