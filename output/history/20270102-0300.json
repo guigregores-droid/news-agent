@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2027-01-02T03:00:27.489Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2027-01-02T00:09:59.000Z",
+      "resumo": "Contratos de petróleo voltam a ser negociados após novo ataque dos EUA ao Irã, com Brent subindo 48% em 2026 e fechando o ano a US$ 90,33.",
+      "porQueImporta": "Impacto direto nos preços de combustíveis e na inflação brasileira.",
+      "nota": 9
+    },
+    {
+      "titulo": "Trump confirma ataque dos EUA ao Irã e ameaça 'obliterar' infraestrutura do país",
+      "url": "https://exame.com/mundo/explosoes-sao-ouvidas-em-teera-e-outras-cidades-do-ira-diz-midia-local/",
+      "fonte": "Exame",
+      "publicadoEm": "2027-01-01T20:11:51.000Z",
+      "resumo": "Trump confirma ataque dos EUA ao Irã, ameaçando 'obliterar' infraestrutura do país, com mísseis, caças e drones atingindo Teerã, Mashhad e outras cidades.",
+      "porQueImporta": "Decisões de política externa dos EUA afetam a estabilidade regional e os mercados globais.",
+      "nota": 8
+    },
+    {
+      "titulo": "Rio inicia 2027 com mais de 46 mil clientes sem luz; Copacabana lidera",
+      "url": "https://exame.com/brasil/rio-inicia-2027-com-mais-de-46-mil-clientes-sem-luz-copacabana-lidera/",
+      "fonte": "Exame",
+      "publicadoEm": "2027-01-01T16:22:30.000Z",
+      "resumo": "Rio inicia 2027 com mais de 46 mil clientes sem luz; Copacabana lidera, com a crise atribuída à onda de calor e desligamentos por segurança, enquanto a Aneel fiscaliza o restabelecimento.",
+      "porQueImporta": "Crise de energia pode elevar custos de consumo e afetar a produtividade das empresas.",
+      "nota": 7
+    }
+  ]
+}

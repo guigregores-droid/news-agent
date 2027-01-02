@@ -1,34 +1,34 @@
 {
-  "geradoEm": "2027-01-01T21:39:35.245Z",
+  "geradoEm": "2027-01-02T03:00:27.489Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Milei diz que será reeleito sem abandonar austeridade fiscal e rejeita 'populismo'",
-      "url": "https://exame.com/mundo/milei-diz-que-sera-reeleito-sem-abandonar-austeridade-fiscal-e-rejeita-populismo/",
-      "fonte": "Exame",
-      "publicadoEm": "2027-01-01T16:47:38.000Z",
-      "resumo": "O presidente argentino Milei afirma que será reeleito sem abandonar a austeridade fiscal, rejeitando o populismo e focando na queda da inflação para recuperar salários e consumo, apesar da recessão econômica.",
-      "porQueImporta": "A política de austeridade de Milei pode influenciar a inflação e o consumo na América Latina, afetando investidores e consumidores brasileiros.",
+      "titulo": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2027-01-02T00:09:59.000Z",
+      "resumo": "Contratos de petróleo voltam a ser negociados após novo ataque dos EUA ao Irã, com Brent subindo 48% em 2026 e fechando o ano a US$ 90,33.",
+      "porQueImporta": "Impacto direto nos preços de combustíveis e na inflação brasileira.",
       "nota": 9
     },
     {
-      "titulo": "O fim dos incentivos e a migração em massa para o Lucro Real em 2026",
-      "url": "https://exame.com/bussola/o-fim-dos-incentivos-e-a-migracao-em-massa-para-o-lucro-real-em-2026/",
+      "titulo": "Trump confirma ataque dos EUA ao Irã e ameaça 'obliterar' infraestrutura do país",
+      "url": "https://exame.com/mundo/explosoes-sao-ouvidas-em-teera-e-outras-cidades-do-ira-diz-midia-local/",
       "fonte": "Exame",
-      "publicadoEm": "2027-01-01T13:00:53.000Z",
-      "resumo": "A revisão de incentivos e o aumento da base de presunção forçam empresas a migrarem em massa para o Lucro Real em 2026, buscando eficiência para evitar custos extras.",
-      "porQueImporta": "A migração para o Lucro Real pode aumentar custos e exigir maior eficiência das empresas brasileiras, impactando competitividade e tributação.",
+      "publicadoEm": "2027-01-01T20:11:51.000Z",
+      "resumo": "Trump confirma ataque dos EUA ao Irã, ameaçando 'obliterar' infraestrutura do país, com mísseis, caças e drones atingindo Teerã, Mashhad e outras cidades.",
+      "porQueImporta": "Decisões de política externa dos EUA afetam a estabilidade regional e os mercados globais.",
       "nota": 8
     },
     {
-      "titulo": "Simples Nacional muda em 2027: veja as novas regras para empresas",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2027-01-01T03:00:00.000Z",
-      "resumo": "O Simples Nacional mudará em 2027, apresentando novas regras para empresas, incluindo alterações na declaração anual e nas alíquotas, impactando o regime tributário de micro e pequenas empresas.",
-      "porQueImporta": "As novas regras do Simples Nacional alteram a carga tributária e obrigações das micro e pequenas empresas, afetando seu planejamento financeiro.",
-      "nota": 8
+      "titulo": "Rio inicia 2027 com mais de 46 mil clientes sem luz; Copacabana lidera",
+      "url": "https://exame.com/brasil/rio-inicia-2027-com-mais-de-46-mil-clientes-sem-luz-copacabana-lidera/",
+      "fonte": "Exame",
+      "publicadoEm": "2027-01-01T16:22:30.000Z",
+      "resumo": "Rio inicia 2027 com mais de 46 mil clientes sem luz; Copacabana lidera, com a crise atribuída à onda de calor e desligamentos por segurança, enquanto a Aneel fiscaliza o restabelecimento.",
+      "porQueImporta": "Crise de energia pode elevar custos de consumo e afetar a produtividade das empresas.",
+      "nota": 7
     }
   ]
 }
