@@ -1,33 +1,33 @@
 {
-  "geradoEm": "2027-01-02T09:00:30.502Z",
+  "geradoEm": "2027-01-02T10:09:09.658Z",
   "modo": "agent",
   "modelo": "openai/gpt-oss-20b",
   "itens": [
     {
-      "titulo": "Um papel do Tesouro chegou a subir 25% em 2026, mas perdeu até da poupança; veja qual",
-      "url": "https://www.infomoney.com.br/onde-investir/um-papel-do-tesouro-chegou-a-subir-25-em-2026-mas-perdeu-ate-da-poupanca-veja-qual/",
+      "titulo": "Fim da escala 6×1: o que muda na jornada de trabalho em 2027",
+      "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/",
       "fonte": "InfoMoney",
-      "publicadoEm": "2027-01-02T08:00:00.000Z",
-      "resumo": "O Tesouro IPCA+ 2050 teve alta de 25% em outubro, mas caiu para 6,71% em dezembro, ficando abaixo da poupança. O IPCA+ 2029 rendeu 15,13%, superando o CDI.",
-      "porQueImporta": "As oscilações dos títulos públicos afetam diretamente os investidores e o custo de financiamento do governo, impactando a economia brasileira.",
+      "publicadoEm": "2027-01-02T10:00:00.000Z",
+      "resumo": "A Emenda Constitucional altera a jornada de trabalho em até 4 horas, com cronograma de mudanças previstas para 2027.",
+      "porQueImporta": "Mudanças na jornada de trabalho afetam todos os trabalhadores e empresas, alterando custos e produtividade.",
       "nota": 9
     },
     {
-      "titulo": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
-      "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
-      "fonte": "NYT Business",
-      "publicadoEm": "2027-01-02T07:55:12.000Z",
-      "resumo": "Após novas greves no Irã, voos no Golfo Pérsico enfrentam interrupções, ameaçando atrasar a recuperação de empresas de aviação e turismo que já estavam se recuperando.",
-      "porQueImporta": "A retomada dos conflitos no Oriente Médio pode alterar rotas de transporte e preços de energia, influenciando mercados globais e a inflação.",
+      "titulo": "Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027",
+      "url": "https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2027-01-02T08:00:00.000Z",
+      "resumo": "Novas regras de isenção e tributação das altas rendas terão impacto nos valores a pagar, nas restituições e no aproveitamento das deduções.",
+      "porQueImporta": "Novas regras de isenção e tributação impactam diretamente o valor a pagar ou receber na declaração de IR 2027.",
       "nota": 8
     },
     {
-      "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
-      "fonte": "G1 Economia",
-      "publicadoEm": "2027-01-02T03:00:00.000Z",
-      "resumo": "O abono salarial PIS/Pasep 2027 terá pagamento na sexta-feira, 25 de maio. Trabalhadores com carteira assinada em 2025 podem ter direito ao benefício.",
-      "porQueImporta": "O calendário e as regras do abono salarial determinam quando trabalhadores receberão recursos adicionais, afetando seu poder de compra e consumo.",
+      "titulo": "Grupo assume estádio de 51 anos e investirá R$ 400 milhões para ampliar complexo esportivo",
+      "url": "https://exame.com/negocios/grupo-assume-estadio-de-51-anos-e-investira-r-400-milhoes-para-ampliar-complexo-esportivo-2/",
+      "fonte": "Exame",
+      "publicadoEm": "2027-01-02T06:00:29.000Z",
+      "resumo": "Grupo assume estádio de 51 anos e investirá R$400 milhões para ampliar complexo esportivo, com entrega prevista para julho de 2028.",
+      "porQueImporta": "Investimento de R$400 milhões em infraestrutura esportiva cria oportunidades de negócio e gera empregos locais.",
       "nota": 7
     }
   ]

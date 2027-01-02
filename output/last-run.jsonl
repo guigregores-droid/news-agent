@@ -1,5 +1,3 @@
-{"t":"2027-01-02T09:00:29.310Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2027-01-02T09:00:29.851Z","evento":"modelo","passo":1,"tokensEntrada":2802,"tokensSaida":73,"ferramentas":["ler_artigo"]}
-{"t":"2027-01-02T09:00:29.959Z","evento":"ferramenta","passo":1,"nome":"ler_artigo","argumentos":"{\"id\":1}","ok":true,"tamanhoResultado":2526}
-{"t":"2027-01-02T09:00:30.500Z","evento":"modelo","passo":2,"tokensEntrada":3484,"tokensSaida":325,"ferramentas":["entregar_curadoria"]}
-{"t":"2027-01-02T09:00:30.502Z","evento":"ferramenta","passo":2,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":1,\"nota\":9,\"porQueImporta\":\"As oscilações dos títulos públicos afetam diretamente os investidores e o custo de financiamento do governo, impactando a economia brasileira.\",\"resumo\":\"O ","ok":true,"tamanhoResultado":19}
+{"t":"2027-01-02T10:09:08.896Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2027-01-02T10:09:09.655Z","evento":"modelo","passo":1,"tokensEntrada":2828,"tokensSaida":270,"ferramentas":["entregar_curadoria"]}
+{"t":"2027-01-02T10:09:09.658Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"Mudanças na jornada de trabalho afetam todos os trabalhadores e empresas, alterando custos e produtividade.\",\"resumo\":\"A Emenda Constitucional altera a jorn","ok":true,"tamanhoResultado":19}
