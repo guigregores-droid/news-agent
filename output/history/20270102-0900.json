@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2027-01-02T09:00:30.502Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Um papel do Tesouro chegou a subir 25% em 2026, mas perdeu até da poupança; veja qual",
+      "url": "https://www.infomoney.com.br/onde-investir/um-papel-do-tesouro-chegou-a-subir-25-em-2026-mas-perdeu-ate-da-poupanca-veja-qual/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2027-01-02T08:00:00.000Z",
+      "resumo": "O Tesouro IPCA+ 2050 teve alta de 25% em outubro, mas caiu para 6,71% em dezembro, ficando abaixo da poupança. O IPCA+ 2029 rendeu 15,13%, superando o CDI.",
+      "porQueImporta": "As oscilações dos títulos públicos afetam diretamente os investidores e o custo de financiamento do governo, impactando a economia brasileira.",
+      "nota": 9
+    },
+    {
+      "titulo": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
+      "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2027-01-02T07:55:12.000Z",
+      "resumo": "Após novas greves no Irã, voos no Golfo Pérsico enfrentam interrupções, ameaçando atrasar a recuperação de empresas de aviação e turismo que já estavam se recuperando.",
+      "porQueImporta": "A retomada dos conflitos no Oriente Médio pode alterar rotas de transporte e preços de energia, influenciando mercados globais e a inflação.",
+      "nota": 8
+    },
+    {
+      "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2027-01-02T03:00:00.000Z",
+      "resumo": "O abono salarial PIS/Pasep 2027 terá pagamento na sexta-feira, 25 de maio. Trabalhadores com carteira assinada em 2025 podem ter direito ao benefício.",
+      "porQueImporta": "O calendário e as regras do abono salarial determinam quando trabalhadores receberão recursos adicionais, afetando seu poder de compra e consumo.",
+      "nota": 7
+    }
+  ]
+}
