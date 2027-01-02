@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2027-01-02T15:00:36.784Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2027-01-02T11:25:23.000Z",
+      "resumo": "A nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100, com possíveis impactos nos preços globais e na economia mundial.",
+      "porQueImporta": "A escalada de ataques pode elevar preços do petróleo, afetando inflação, juros e mercados globais.",
+      "nota": 10
+    },
+    {
+      "titulo": "GPA conclui recuperação extrajudicial (RE) e reduz dívida líquida em R$ 2,1 bi",
+      "url": "https://www.infomoney.com.br/business/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/",
+      "fonte": "InfoMoney",
+      "publicadoEm": "2027-01-02T14:19:37.000Z",
+      "resumo": "A GPA concluiu recuperação extrajudicial, reduzindo a dívida líquida em R$ 2,1 bi e captando R$ 200 milhões em novos recursos via debêntures e linhas de crédito.",
+      "porQueImporta": "Redução de dívida e captação de recursos afetam o mercado de crédito e a saúde financeira da empresa.",
+      "nota": 9
+    },
+    {
+      "titulo": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2027-01-02T12:12:11.000Z",
+      "resumo": "A Petrobras reduziu em 20,9% o preço médio de venda do querosene de aviação para distribuidoras, alterando a estrutura de custos do setor aéreo.",
+      "porQueImporta": "A queda no preço do querosene impacta custos de transporte e inflação para consumidores e empresas.",
+      "nota": 8
+    }
+  ]
+}

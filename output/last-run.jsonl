@@ -1,3 +1,3 @@
-{"t":"2027-01-02T10:09:08.896Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
-{"t":"2027-01-02T10:09:09.655Z","evento":"modelo","passo":1,"tokensEntrada":2828,"tokensSaida":270,"ferramentas":["entregar_curadoria"]}
-{"t":"2027-01-02T10:09:09.658Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":4,\"nota\":9,\"porQueImporta\":\"Mudanças na jornada de trabalho afetam todos os trabalhadores e empresas, alterando custos e produtividade.\",\"resumo\":\"A Emenda Constitucional altera a jorn","ok":true,"tamanhoResultado":19}
+{"t":"2027-01-02T15:00:36.104Z","evento":"feeds","fontes":8,"itens":30,"erros":[]}
+{"t":"2027-01-02T15:00:36.781Z","evento":"modelo","passo":1,"tokensEntrada":2823,"tokensSaida":294,"ferramentas":["entregar_curadoria"]}
+{"t":"2027-01-02T15:00:36.784Z","evento":"ferramenta","passo":1,"nome":"entregar_curadoria","argumentos":"{\"itens\":[{\"id\":6,\"nota\":9,\"porQueImporta\":\"Redução de dívida e captação de recursos afetam o mercado de crédito e a saúde financeira da empresa.\",\"resumo\":\"A GPA concluiu recuperação extrajudicial, r","ok":true,"tamanhoResultado":19}

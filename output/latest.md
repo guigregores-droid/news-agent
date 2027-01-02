@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 02/01/2027, 07:09 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 02/01/2027, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Fim da escala 6×1: o que muda na jornada de trabalho em 2027
+## 1. Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100
 
-A Emenda Constitucional altera a jornada de trabalho em até 4 horas, com cronograma de mudanças previstas para 2027.
+A nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100, com possíveis impactos nos preços globais e na economia mundial.
 
-**Por que importa:** Mudanças na jornada de trabalho afetam todos os trabalhadores e empresas, alterando custos e produtividade.
+**Por que importa:** A escalada de ataques pode elevar preços do petróleo, afetando inflação, juros e mercados globais.
 
-Nota 9/10 · InfoMoney · 02/01/2027, 07:00 · [Ler matéria](https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/)
+Nota 10/10 · G1 Economia · 02/01/2027, 08:25 · [Ler matéria](https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml)
 
-## 2. Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027
+## 2. GPA conclui recuperação extrajudicial (RE) e reduz dívida líquida em R$ 2,1 bi
 
-Novas regras de isenção e tributação das altas rendas terão impacto nos valores a pagar, nas restituições e no aproveitamento das deduções.
+A GPA concluiu recuperação extrajudicial, reduzindo a dívida líquida em R$ 2,1 bi e captando R$ 200 milhões em novos recursos via debêntures e linhas de crédito.
 
-**Por que importa:** Novas regras de isenção e tributação impactam diretamente o valor a pagar ou receber na declaração de IR 2027.
+**Por que importa:** Redução de dívida e captação de recursos afetam o mercado de crédito e a saúde financeira da empresa.
 
-Nota 8/10 · InfoMoney · 02/01/2027, 05:00 · [Ler matéria](https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/)
+Nota 9/10 · InfoMoney · 02/01/2027, 11:19 · [Ler matéria](https://www.infomoney.com.br/business/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/)
 
-## 3. Grupo assume estádio de 51 anos e investirá R$ 400 milhões para ampliar complexo esportivo
+## 3. Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras
 
-Grupo assume estádio de 51 anos e investirá R$400 milhões para ampliar complexo esportivo, com entrega prevista para julho de 2028.
+A Petrobras reduziu em 20,9% o preço médio de venda do querosene de aviação para distribuidoras, alterando a estrutura de custos do setor aéreo.
 
-**Por que importa:** Investimento de R$400 milhões em infraestrutura esportiva cria oportunidades de negócio e gera empregos locais.
+**Por que importa:** A queda no preço do querosene impacta custos de transporte e inflação para consumidores e empresas.
 
-Nota 7/10 · Exame · 02/01/2027, 03:00 · [Ler matéria](https://exame.com/negocios/grupo-assume-estadio-de-51-anos-e-investira-r-400-milhoes-para-ampliar-complexo-esportivo-2/)
+Nota 8/10 · G1 Economia · 02/01/2027, 09:12 · [Ler matéria](https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml)
