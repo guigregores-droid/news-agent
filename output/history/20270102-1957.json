@@ -1,0 +1,34 @@
+{
+  "geradoEm": "2027-01-02T19:57:12.555Z",
+  "modo": "agent",
+  "modelo": "openai/gpt-oss-20b",
+  "itens": [
+    {
+      "titulo": "Middle East conflict likely to renew pressure on energy prices",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Business",
+      "publicadoEm": "2027-01-02T19:49:26.000Z",
+      "resumo": "O conflito entre EUA, Israel e Irã pode aumentar os preços da energia, levando a custos de energia mais altos e a uma elevação quase inevitável das taxas de juros e dos preços de hipotecas.",
+      "porQueImporta": "A escalada no Oriente Médio pode elevar os preços da energia, impactando inflação, juros e custos de financiamento imobiliário no Brasil.",
+      "nota": 9
+    },
+    {
+      "titulo": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+      "url": "https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html",
+      "fonte": "NYT Business",
+      "publicadoEm": "2027-01-02T19:25:54.000Z",
+      "resumo": "Investidores perderam US$ 18 bilhões no colapso de fundos de investimento na Turquia, resultado de um esquema de manipulação de ações envolvendo reguladores e o partido governante.",
+      "porQueImporta": "A perda de US$ 18 bilhões em fundos turcos pode afetar investidores brasileiros que têm exposição a mercados emergentes e sinaliza risco sistêmico.",
+      "nota": 8
+    },
+    {
+      "titulo": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde",
+      "url": "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
+      "fonte": "G1 Economia",
+      "publicadoEm": "2027-01-02T03:00:00.000Z",
+      "resumo": "O governo pagou R$ 46,1 bilhões em emendas parlamentares em 2026, atingindo o valor nominal mais alto da história, o que pode impactar o orçamento e a política fiscal.",
+      "porQueImporta": "O recorde de emendas parlamentares pode aumentar a despesa pública e influenciar a alocação de recursos para projetos de infraestrutura e serviços sociais.",
+      "nota": 7
+    }
+  ]
+}

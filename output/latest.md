@@ -1,27 +1,27 @@
 # Top 3 — Negócios e Economia
 
-_Atualizado em 02/01/2027, 12:00 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
+_Atualizado em 02/01/2027, 16:57 (Brasília) · modo: agent · modelo: openai/gpt-oss-20b_
 
-## 1. Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100
+## 1. Middle East conflict likely to renew pressure on energy prices
 
-A nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100, com possíveis impactos nos preços globais e na economia mundial.
+O conflito entre EUA, Israel e Irã pode aumentar os preços da energia, levando a custos de energia mais altos e a uma elevação quase inevitável das taxas de juros e dos preços de hipotecas.
 
-**Por que importa:** A escalada de ataques pode elevar preços do petróleo, afetando inflação, juros e mercados globais.
+**Por que importa:** A escalada no Oriente Médio pode elevar os preços da energia, impactando inflação, juros e custos de financiamento imobiliário no Brasil.
 
-Nota 10/10 · G1 Economia · 02/01/2027, 08:25 · [Ler matéria](https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml)
+Nota 9/10 · BBC Business · 02/01/2027, 16:49 · [Ler matéria](https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss)
 
-## 2. GPA conclui recuperação extrajudicial (RE) e reduz dívida líquida em R$ 2,1 bi
+## 2. Turkish Investment Funds Collapse Creates a Headache for Erdogan
 
-A GPA concluiu recuperação extrajudicial, reduzindo a dívida líquida em R$ 2,1 bi e captando R$ 200 milhões em novos recursos via debêntures e linhas de crédito.
+Investidores perderam US$ 18 bilhões no colapso de fundos de investimento na Turquia, resultado de um esquema de manipulação de ações envolvendo reguladores e o partido governante.
 
-**Por que importa:** Redução de dívida e captação de recursos afetam o mercado de crédito e a saúde financeira da empresa.
+**Por que importa:** A perda de US$ 18 bilhões em fundos turcos pode afetar investidores brasileiros que têm exposição a mercados emergentes e sinaliza risco sistêmico.
 
-Nota 9/10 · InfoMoney · 02/01/2027, 11:19 · [Ler matéria](https://www.infomoney.com.br/business/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/)
+Nota 8/10 · NYT Business · 02/01/2027, 16:25 · [Ler matéria](https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html)
 
-## 3. Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras
+## 3. Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde
 
-A Petrobras reduziu em 20,9% o preço médio de venda do querosene de aviação para distribuidoras, alterando a estrutura de custos do setor aéreo.
+O governo pagou R$ 46,1 bilhões em emendas parlamentares em 2026, atingindo o valor nominal mais alto da história, o que pode impactar o orçamento e a política fiscal.
 
-**Por que importa:** A queda no preço do querosene impacta custos de transporte e inflação para consumidores e empresas.
+**Por que importa:** O recorde de emendas parlamentares pode aumentar a despesa pública e influenciar a alocação de recursos para projetos de infraestrutura e serviços sociais.
 
-Nota 8/10 · G1 Economia · 02/01/2027, 09:12 · [Ler matéria](https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml)
+Nota 7/10 · G1 Economia · 02/01/2027, 00:00 · [Ler matéria](https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml)
